@@ -1,5 +1,12 @@
 [
   {
+    "at": "2026-11-28",
+    "source": "Meta Newsroom",
+    "title": "Instagram for TV Comes to India, Introducing New Ways to Watch Reels Together",
+    "why": "Instagram TV launch in India; no AI search, crawling, or citation impact.",
+    "url": "https://about.fb.com/news/2026/11/instagram-for-tv-comes-to-india-introducing-new-ways-to-watch-reels-together/"
+  },
+  {
     "at": "2026-11-26",
     "source": "Perplexity Changelog",
     "title": "Perplexity API MCP Server: `perplexity_context` tool",
@@ -2091,12 +2098,5 @@
     "title": "Attention at Rest Stays at Rest: Breaking Visual Inertia to Mitigate Relation Hallucinations",
     "why": "Multimodal hallucination fix; pure model capability",
     "url": "https://arxiv.org/abs/2604.01989"
-  },
-  {
-    "at": "2026-10-08",
-    "source": "Perplexity Changelog",
-    "title": "Fast Search adoption across presets",
-    "why": "API features; no documented crawling or attribution changes",
-    "url": "https://docs.perplexity.ai/changelog"
   }
 ]
