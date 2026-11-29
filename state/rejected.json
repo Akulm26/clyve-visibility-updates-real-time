@@ -1,5 +1,19 @@
 [
   {
+    "at": "2026-11-29",
+    "source": "llms.txt specification",
+    "title": "Documentation changed: llms.txt specification",
+    "why": "llms.txt spec edit; proposal with no shown AI-product adoption or crawler behaviour.",
+    "url": "https://llmstxt.org/"
+  },
+  {
+    "at": "2026-11-29",
+    "source": "Perplexity Changelog",
+    "title": "GPT-6.2 Sol and GPT-6.2 Astra on the Agent API",
+    "why": "Model availability and pricing on Agent API; no retrieval or citation surface.",
+    "url": "https://docs.perplexity.ai/changelog"
+  },
+  {
     "at": "2026-11-28",
     "source": "Meta Newsroom",
     "title": "Instagram for TV Comes to India, Introducing New Ways to Watch Reels Together",
@@ -2084,19 +2098,5 @@
     "title": "Documentation changed: Google — Ranking updates log",
     "why": "Documentation update of past incidents, not new update announcement",
     "url": "https://developers.google.com/search/updates/ranking?hl=en"
-  },
-  {
-    "at": "2026-10-08",
-    "source": "arXiv — AI search & citation research",
-    "title": "LLM4Impact: Integrating Heterogeneous Information for Scientific Impact Prediction",
-    "why": "Citation prediction research; no crawling or attribution changes",
-    "url": "https://arxiv.org/abs/2610.10138"
-  },
-  {
-    "at": "2026-10-08",
-    "source": "arXiv — AI search & citation research",
-    "title": "Attention at Rest Stays at Rest: Breaking Visual Inertia to Mitigate Relation Hallucinations",
-    "why": "Multimodal hallucination fix; pure model capability",
-    "url": "https://arxiv.org/abs/2604.01989"
   }
 ]
