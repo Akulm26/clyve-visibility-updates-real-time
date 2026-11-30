@@ -1,5 +1,33 @@
 [
   {
+    "at": "2026-11-30",
+    "source": "arXiv — AI search & citation research",
+    "title": "Phantom Citations or Phantom Detectors? A Source-Level Re-Audit of Reference Integrity in AI Survey Papers",
+    "why": "Bibliography hallucination audit of LLM survey papers; no AI search or citation surface involved.",
+    "url": "https://arxiv.org/abs/2601.17431"
+  },
+  {
+    "at": "2026-11-30",
+    "source": "arXiv — AI search & citation research",
+    "title": "Usable Is Not Enough: Trust in Unchecked AI Synthesis in CoSLR, a Human-AI System for Systematic Literature Reviews",
+    "why": "Human-AI SLR tool trust study; no search, crawling, or content-surfacing relevance.",
+    "url": "https://arxiv.org/abs/2609.22248"
+  },
+  {
+    "at": "2026-11-30",
+    "source": "arXiv — AI search & citation research",
+    "title": "\"Please Reach Out\": Evaluating LLM Referrals to Professional Support After Mental Health Disclosures",
+    "why": "LLM mental-health referral evaluation; not about content surfacing or citation.",
+    "url": "https://arxiv.org/abs/2611.35227"
+  },
+  {
+    "at": "2026-11-30",
+    "source": "arXiv — AI search & citation research",
+    "title": "TS-RSI: Recursive Self-Improvement in Long-Term Time Series Forecasting",
+    "why": "Time-series forecasting self-improvement method; no retrieval or search relevance.",
+    "url": "https://arxiv.org/abs/2611.36174"
+  },
+  {
     "at": "2026-11-29",
     "source": "llms.txt specification",
     "title": "Documentation changed: llms.txt specification",
@@ -2070,33 +2098,5 @@
     "title": "Claude Sonnet 5.5",
     "why": "Model listing, no visibility impact",
     "url": "https://docs.perplexity.ai/docs/agent-api/models"
-  },
-  {
-    "at": "2026-10-09",
-    "source": "Perplexity Changelog",
-    "title": "xhigh preset update",
-    "why": "Preset update, no content strategy impact",
-    "url": "https://docs.perplexity.ai/changelog"
-  },
-  {
-    "at": "2026-10-09",
-    "source": "Perplexity Changelog",
-    "title": "GPT-6 for low/medium/high",
-    "why": "Model configuration, no visibility change",
-    "url": "https://docs.perplexity.ai/changelog"
-  },
-  {
-    "at": "2026-10-09",
-    "source": "Perplexity Changelog",
-    "title": "Fast preset uses Fast Search",
-    "why": "Static tool documentation, no announcement",
-    "url": "https://docs.perplexity.ai/docs/agent-api/tools/web-search"
-  },
-  {
-    "at": "2026-10-08",
-    "source": "Google — Ranking updates log",
-    "title": "Documentation changed: Google — Ranking updates log",
-    "why": "Documentation update of past incidents, not new update announcement",
-    "url": "https://developers.google.com/search/updates/ranking?hl=en"
   }
 ]

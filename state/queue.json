@@ -63,5 +63,31 @@
     "category": "ai-surface",
     "why": "Cloudflare launches a search product for agents; new surface, details thin.",
     "alsoSeenIn": []
+  },
+  {
+    "source": "arxiv-geo",
+    "sourceName": "arXiv — AI search & citation research",
+    "authority": 6,
+    "url": "https://arxiv.org/abs/2611.36697",
+    "title": "Measuring AI Search Visibility for AEO and GEO: What Citation Metrics from ChatGPT, Google AI Overviews and Perplexity Measure",
+    "published": "2026-11-30T05:00:00.000Z",
+    "summary": "arXiv:2611.36697v1 Announce Type: new Abstract: AI search visibility is now tracked by counting which sources AI answer engines such as ChatGPT, Google AI Overviews and Perplexity cite, often for answer engine optimization (AEO) and generative engine optimization (GEO). This paper explains what those citation numbers measure and when two of them can be compared. Every such number, whether a citation rate, a citation stability figure or a brand's AI visibility score, is an average of one underlying quantity: the probability that a source is shown for a query, through a given capture path, on a given occasion and draw. Two such numbers are rarely comparable, because each averages over different draws, occasions, queries, capture paths and engine sub-queries. We give a measurement model that separates a source missing from one draw from a source leaving the set the engine uses, define what citation stability and the admission stage of the citation funnel should mean, and prove what a study design can identify. Separating random noise from real change requires at least two draws of each query per occasion. Normalizing by that noise floor leaves a free-intercept decay fit unchanged. Intervals that resample only queries leave out between-occasion variance, so they cover the true value less often as more queries are added. We name five layers of averaging, including the engine's expansion of a user query into sub-queries, which no outside observer can condition on. The citation list…",
+    "score": 2,
+    "category": "measurement",
+    "why": "Preprint on what AI citation-share metrics measure and when they're comparable; informs how to read AEO numbers.",
+    "alsoSeenIn": []
+  },
+  {
+    "source": "arxiv-geo",
+    "sourceName": "arXiv — AI search & citation research",
+    "authority": 6,
+    "url": "https://arxiv.org/abs/2611.36714",
+    "title": "AI Crawler Access for AEO and GEO: How Startup Websites Treat AI Search and AI Training Crawlers in robots.txt",
+    "published": "2026-11-30T05:00:00.000Z",
+    "summary": "arXiv:2611.36714v1 Announce Type: new Abstract: AI search crawlers are rarely blocked in the robots.txt files of startup websites, and AI training crawlers are blocked more often, mostly by name. For answer engine optimization (AEO) and generative engine optimization (GEO), robots.txt is the file where a website tells AI crawlers whether they may read it. The major AI vendors now publish separate crawler names for search (for example OAI-SearchBot), for fetching a page at a user's request, and for collecting training data (for example GPTBot). Under a method fixed before data collection, we drew a stratified random sample of 600 websites of Y Combinator-backed B2B, fintech and developer-tool companies and read the robots.txt file of each main host on 7 October 2026, resolving the rule that applies to 22 crawler tokens on six common paths with an RFC 9309 parser. Of the 569 sites that gave a readable answer, 102 (17.9 percent; 95 percent interval 15.0 to 21.3) name at least one AI crawler and 467 (82.1 percent; 78.7 to 85.0) name none. Three of the 569 (0.5 percent; 0.2 to 1.5) block an AI search crawler, all three in the ambiguous category of our locked rules, and no site blocks an AI search crawler while leaving every AI training crawler open (0 of 569; 0.0 to 0.7). Eighteen of the 569 (3.2 percent; 2.0 to 4.9) block at least one AI training crawler, and in 15 of those 18 the file names the blocked crawler. Fifteen of the 569 (2.6 percent; 1.6 to 4.3) block an AI training cr…",
+    "score": 3,
+    "category": "crawling",
+    "why": "Original measurement of AI crawler tokens in robots.txt across 569 startup sites; shows real blocking rates.",
+    "alsoSeenIn": []
   }
 ]
