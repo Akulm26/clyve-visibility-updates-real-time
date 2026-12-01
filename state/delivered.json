@@ -75,7 +75,15 @@
     "5c2c2b387ab46c938736ed5864d2328e40e4ee3e47e2443396289354923d2f8e": 1795492787044,
     "3693f7821016a9cd9b760a07499d83f976d9ee1192ab4376b4b07500b72351dc": 1795518126468,
     "c8d90179d9d469d0019b5a5f18b3d9f89095eb2074d1d607cc4f3bc6bf6ecd98": 1795605136909,
-    "b0e6adc55cd788aadc21b3c84ad6be8f91d4341fc2de45faf06537475df19aa6": 1795605136909
+    "b0e6adc55cd788aadc21b3c84ad6be8f91d4341fc2de45faf06537475df19aa6": 1795605136909,
+    "5fe9f6dbefbcdb7c540593d4eeceff6cc7c30cb430511cab375eab81895fdad1": 1796103802696,
+    "95849ea2d659e7bec4ca48d21bde6f84e5729d4edddb457c4f9942847a1c71de": 1796103802696,
+    "536d91a30e90208ab90afd5018ea5e133645328fe9ca081d90b5ec99c7ae66fb": 1796103802696,
+    "2b0e2eb2982707089f24fa7cb5cd837a2b7f0ba743c7e86b75a3df998e248fed": 1796103802696,
+    "812f3622012aa1c750e82cb5baa8f8fe58f15b2075ed4b9c744575a85d8ccc4e": 1796103802696,
+    "7013060808c1a409ae161a1869ce860355985c60ce18e904d49bbd7b99c21cf1": 1796103802696,
+    "6b9a96f2f8ad52bb01f9616ac4847c909874d5a55b83ee3606096af2258ce0f3": 1796103802696,
+    "c68bc6af201a4e4f5bac17bdcd13f27c722226a998b77af16c5547e1c5f63840": 1796103802696
   },
   "urls": {
     "blog.cloudflare.com/accountable-mixed-use-ai-crawlers": 1790683636693,
@@ -141,15 +149,28 @@
     "arxiv.org/abs/2611.20045": 1795492787044,
     "arxiv.org/abs/2611.23530": 1795492787044,
     "arxiv.org/abs/2611.30546": 1795518126468,
-    "status.search.google.com/incidents/axrqxxxdtsjj3672ux7x": 1795605136909
+    "status.search.google.com/incidents/axrqxxxdtsjj3672ux7x": 1795605136909,
+    "blog.cloudflare.com/search-for-agents": 1796103802696,
+    "arxiv.org/abs/2611.30819": 1796103802696,
+    "arxiv.org/abs/2603.09296": 1796103802696,
+    "arxiv.org/abs/2611.36714": 1796103802696,
+    "arxiv.org/abs/2605.12887": 1796103802696,
+    "arxiv.org/abs/2611.33627": 1796103802696,
+    "arxiv.org/abs/2611.36697": 1796103802696
   },
   "last": {
-    "subject": "⚡ AEO radar · Breaking · 2 items · Nov 25, 3:11 AM",
-    "at": "2026-11-25T11:12:16.909Z",
-    "kind": "breaking alert",
+    "subject": "AEO radar · Weekly digest · week of November 30, 2026",
+    "at": "2026-12-01T05:43:22.696Z",
+    "kind": "weekly digest",
     "headlines": [
-      "Documentation changed: Google — Common crawlers (Google-Extended etc.)",
-      "Google Search: December 2026 core update"
+      "Introducing Search for Agents",
+      "Ask Again: Answer-List Instability in Generative Engines",
+      "Diagnosing and Repairing Citation Failures in Generative Engine Optimization",
+      "AI Crawler Access for AEO and GEO: How Startup Websites Treat AI Search and AI Training Crawlers in robots.txt",
+      "Documentation changed: IETF — AI Preferences working group",
+      "EcoGEO: Trajectory-Aware Evidence Ecosystems for Web-Enabled LLM Search Agents",
+      "Welfare-Enhancing Mechanism Design for Agent Ecosystems",
+      "Measuring AI Search Visibility for AEO and GEO: What Citation Metrics from ChatGPT, Google AI Overviews and Perplexity Measure"
     ]
   }
 }

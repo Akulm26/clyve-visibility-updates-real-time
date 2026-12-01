@@ -1,5 +1,68 @@
 [
   {
+    "at": "2026-12-01",
+    "source": "Google — Ranking updates log",
+    "title": "Documentation changed: Google — Ranking updates log",
+    "why": "Ranking log re-rendered; diff only repeats past updates, no new rollout.",
+    "url": "https://developers.google.com/search/updates/ranking?hl=en"
+  },
+  {
+    "at": "2026-12-01",
+    "source": "Google — The Keyword (Search)",
+    "title": "What this year’s Black Friday trends say about how people shop",
+    "why": "Black Friday shopping trends recap; no AI visibility change.",
+    "url": "https://blog.google/products-and-platforms/products/shopping/black-friday-trends-2026/"
+  },
+  {
+    "at": "2026-12-01",
+    "source": "Google — The Keyword (Search)",
+    "title": "We're rolling out a new model training control for Search Services History.",
+    "why": "Opts out AI training on user Search history; not site content or crawling.",
+    "url": "https://blog.google/products-and-platforms/products/search/search-services-history-controls/"
+  },
+  {
+    "at": "2026-12-01",
+    "source": "Google — The Keyword (Gemini)",
+    "title": "What this year’s Black Friday trends say about how people shop",
+    "why": "Syndicated copy of item 1; same non-relevant recap.",
+    "url": "https://blog.google/products-and-platforms/products/shopping/black-friday-trends-2026/"
+  },
+  {
+    "at": "2026-12-01",
+    "source": "Google — The Keyword (AI)",
+    "title": "How agents are reshaping software engineering",
+    "why": "Interview on agentic software engineering; no search or citation surface.",
+    "url": "https://blog.google/innovation-and-ai/technology/developers-tools/google-antigravity-varun-mohan/"
+  },
+  {
+    "at": "2026-12-01",
+    "source": "Google — The Keyword (Gemini)",
+    "title": "How agents are reshaping software engineering",
+    "why": "Syndicated copy of item 4; same non-relevant interview.",
+    "url": "https://blog.google/innovation-and-ai/technology/developers-tools/google-antigravity-varun-mohan/"
+  },
+  {
+    "at": "2026-12-01",
+    "source": "Google — The Keyword (AI)",
+    "title": "We're rolling out a new model training control for Search Services History.",
+    "why": "Syndicated copy of item 2; user-data training opt-out, not content crawling.",
+    "url": "https://blog.google/products-and-platforms/products/search/search-services-history-controls/"
+  },
+  {
+    "at": "2026-12-01",
+    "source": "Perplexity Changelog",
+    "title": "Time Machine: request limits",
+    "why": "API request limits for Time Machine snapshots; pricing/API, no surface change.",
+    "url": "https://docs.perplexity.ai/changelog"
+  },
+  {
+    "at": "2026-12-01",
+    "source": "Cloudflare Blog (AI)",
+    "title": "Post-quantum cryptography is still safe",
+    "why": "Post-quantum cryptography research; unrelated to AI visibility.",
+    "url": "https://blog.cloudflare.com/pq-is-still-safe/"
+  },
+  {
     "at": "2026-11-30",
     "source": "arXiv — AI search & citation research",
     "title": "Phantom Citations or Phantom Detectors? A Source-Level Re-Audit of Reference Integrity in AI Survey Papers",
@@ -2035,68 +2098,5 @@
     "title": "Disrupting AI-enabled “false front” operations",
     "why": "Threat report, not content strategy announcement",
     "url": "https://openai.com/index/disrupting-ai-enabled-false-front-operations"
-  },
-  {
-    "at": "2026-10-09",
-    "source": "Perplexity Changelog",
-    "title": "Claude Haiku 5.5",
-    "why": "Model availability announcement, no visibility impact",
-    "url": "https://docs.perplexity.ai/docs/agent-api/models"
-  },
-  {
-    "at": "2026-10-09",
-    "source": "Perplexity Changelog",
-    "title": "Decisions API: pplx-decider-v1.1-27b",
-    "why": "API pricing update, no visibility impact",
-    "url": "https://docs.perplexity.ai/docs/decisions/quickstart"
-  },
-  {
-    "at": "2026-10-09",
-    "source": "Perplexity Changelog",
-    "title": "Sandbox extraction usage",
-    "why": "API changelog content, no visibility impact",
-    "url": "https://docs.perplexity.ai/changelog"
-  },
-  {
-    "at": "2026-10-09",
-    "source": "Meta Newsroom",
-    "title": "Debunking the Biggest Data Center Myths",
-    "why": "Data center operations, not search-relevant",
-    "url": "https://about.fb.com/news/2026/10/debunking-the-biggest-data-center-myths/"
-  },
-  {
-    "at": "2026-10-09",
-    "source": "arXiv — AI search & citation research",
-    "title": "H2CE: Modeling Geo-Semantic Interactions for POI Reranking with Heterogeneous Two-Stage Cross-Encoders",
-    "why": "Academic paper, not org product announcement",
-    "url": "https://arxiv.org/abs/2610.11277"
-  },
-  {
-    "at": "2026-10-09",
-    "source": "arXiv — AI search & citation research",
-    "title": "BridgeGuard: Explicit Safety Drift for Diffusion-based Autonomous Driving",
-    "why": "Autonomous driving, unrelated to search visibility",
-    "url": "https://arxiv.org/abs/2610.11483"
-  },
-  {
-    "at": "2026-10-09",
-    "source": "Perplexity Changelog",
-    "title": "Fast Search for presets",
-    "why": "Tool documentation, no behavior change announced",
-    "url": "https://docs.perplexity.ai/docs/agent-api/tools/web-search"
-  },
-  {
-    "at": "2026-10-09",
-    "source": "Perplexity Changelog",
-    "title": "GPT-6.1 Sol",
-    "why": "Model listing, no visibility impact",
-    "url": "https://docs.perplexity.ai/docs/agent-api/models"
-  },
-  {
-    "at": "2026-10-09",
-    "source": "Perplexity Changelog",
-    "title": "Claude Sonnet 5.5",
-    "why": "Model listing, no visibility impact",
-    "url": "https://docs.perplexity.ai/docs/agent-api/models"
   }
 ]
