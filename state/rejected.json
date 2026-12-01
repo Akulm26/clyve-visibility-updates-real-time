@@ -1,6 +1,41 @@
 [
   {
     "at": "2026-12-01",
+    "source": "Google — The Keyword (Search)",
+    "title": "Build your audience and measure performance with new Search updates",
+    "why": "Same Search Console reporting announcement as id 1, covered there.",
+    "url": "https://blog.google/products-and-platforms/products/search/discovery-updates-insights/"
+  },
+  {
+    "at": "2026-12-01",
+    "source": "arXiv — AI search & citation research",
+    "title": "CLEAR: Converting PDFs Locally into Enriched, Agent-Ready Markdown for Reliable Retrieval",
+    "why": "Local PDF-to-Markdown RAG pipeline for enterprise documents; no web AI citation surface.",
+    "url": "https://arxiv.org/abs/2611.38876"
+  },
+  {
+    "at": "2026-12-01",
+    "source": "arXiv — AI search & citation research",
+    "title": "How Are Citations Wrong? A Taxonomy, Dataset, and LLM Analysis for Scientific Citation Misrepresentation",
+    "why": "Scientific citation error taxonomy; not about AI search citing or surfacing web sources.",
+    "url": "https://arxiv.org/abs/2611.38957"
+  },
+  {
+    "at": "2026-12-01",
+    "source": "arXiv — AI search & citation research",
+    "title": "Does an LLM Need the Citation Sentence? A Field-Ablation Study of Zero- and Few-Shot Citation Intent Classification",
+    "why": "Citation intent classification with LLMs; not about AI search source selection.",
+    "url": "https://arxiv.org/abs/2611.39517"
+  },
+  {
+    "at": "2026-12-01",
+    "source": "arXiv — AI search & citation research",
+    "title": "Where Should the Vectors Live? Locality-Aware Retrieval for RAG on Geo-Distributed SQL",
+    "why": "Vector placement for enterprise RAG on geo-distributed SQL; no public search surface.",
+    "url": "https://arxiv.org/abs/2611.38297"
+  },
+  {
+    "at": "2026-12-01",
     "source": "Google — Ranking updates log",
     "title": "Documentation changed: Google — Ranking updates log",
     "why": "Ranking log re-rendered; diff only repeats past updates, no new rollout.",
@@ -2063,40 +2098,5 @@
     "title": "Sandbox Extraction Usage Reporting",
     "why": "API pricing and model documentation only",
     "url": "https://docs.perplexity.ai/docs/agent-api/models"
-  },
-  {
-    "at": "2026-10-12",
-    "source": "Perplexity Changelog",
-    "title": "Fast Search for Standard Presets",
-    "why": "Web search tool documentation, existing functionality",
-    "url": "https://docs.perplexity.ai/docs/agent-api/tools/web-search"
-  },
-  {
-    "at": "2026-10-10",
-    "source": "OpenAI Status",
-    "title": "Some ChatGPT content may be unavailable on Android",
-    "why": "Temporary service outage, resolved. No content visibility impact.",
-    "url": "https://status.openai.com//incidents/01M4H7FKXDA425TDNP2CRGEYA3"
-  },
-  {
-    "at": "2026-10-09",
-    "source": "Perplexity Changelog",
-    "title": "OpenAI model retirements",
-    "why": "Model availability/pricing, not content visibility",
-    "url": "https://docs.perplexity.ai/changelog"
-  },
-  {
-    "at": "2026-10-09",
-    "source": "OpenAI News",
-    "title": "Sophos cuts threat investigation time by 96% with OpenAI Daybreak",
-    "why": "Product case study, no search/citation impact",
-    "url": "https://openai.com/index/sophos"
-  },
-  {
-    "at": "2026-10-09",
-    "source": "OpenAI News",
-    "title": "Disrupting AI-enabled “false front” operations",
-    "why": "Threat report, not content strategy announcement",
-    "url": "https://openai.com/index/disrupting-ai-enabled-false-front-operations"
   }
 ]

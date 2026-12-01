@@ -1,1 +1,15 @@
-[]
+[
+  {
+    "source": "google-search-central",
+    "sourceName": "Google Search Central Blog",
+    "authority": 10,
+    "url": "https://developers.google.com/search/blog/2026/12/the-ai-search-conversation",
+    "title": "How to be heard within the AI search conversation",
+    "published": "2026-12-01T00:00:00.000Z",
+    "summary": "As the way people are searching changes, we know website owners, businesses, creators and others are wondering what new things they should be doing to succeed in Google Search and its AI features. Our generative AI search features (such as AI Overviews and AI Mode) are built on our core Search ranking and quality systems, so the SEO guidance we've given over the years remains valid.",
+    "score": 3,
+    "category": "ai-surface",
+    "why": "Google's own guidance: AI Overviews/AI Mode built on core ranking; SEO basics still apply.",
+    "alsoSeenIn": []
+  }
+]

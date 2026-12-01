@@ -83,7 +83,8 @@
     "812f3622012aa1c750e82cb5baa8f8fe58f15b2075ed4b9c744575a85d8ccc4e": 1796103802696,
     "7013060808c1a409ae161a1869ce860355985c60ce18e904d49bbd7b99c21cf1": 1796103802696,
     "6b9a96f2f8ad52bb01f9616ac4847c909874d5a55b83ee3606096af2258ce0f3": 1796103802696,
-    "c68bc6af201a4e4f5bac17bdcd13f27c722226a998b77af16c5547e1c5f63840": 1796103802696
+    "c68bc6af201a4e4f5bac17bdcd13f27c722226a998b77af16c5547e1c5f63840": 1796103802696,
+    "5557342a3297b63e7d0996408e4ab54ccba0570d75b726565d43611c8243d22b": 1796140581176
   },
   "urls": {
     "blog.cloudflare.com/accountable-mixed-use-ai-crawlers": 1790683636693,
@@ -156,21 +157,15 @@
     "arxiv.org/abs/2611.36714": 1796103802696,
     "arxiv.org/abs/2605.12887": 1796103802696,
     "arxiv.org/abs/2611.33627": 1796103802696,
-    "arxiv.org/abs/2611.36697": 1796103802696
+    "arxiv.org/abs/2611.36697": 1796103802696,
+    "developers.google.com/search/blog/2026/12/search-generative-ai-insights": 1796140581176
   },
   "last": {
-    "subject": "AEO radar · Weekly digest · week of November 30, 2026",
-    "at": "2026-12-01T05:43:22.696Z",
-    "kind": "weekly digest",
+    "subject": "⚡ AEO radar · Breaking · 1 item · Dec 1, 7:55 AM",
+    "at": "2026-12-01T15:56:21.176Z",
+    "kind": "breaking alert",
     "headlines": [
-      "Introducing Search for Agents",
-      "Ask Again: Answer-List Instability in Generative Engines",
-      "Diagnosing and Repairing Citation Failures in Generative Engine Optimization",
-      "AI Crawler Access for AEO and GEO: How Startup Websites Treat AI Search and AI Training Crawlers in robots.txt",
-      "Documentation changed: IETF — AI Preferences working group",
-      "EcoGEO: Trajectory-Aware Evidence Ecosystems for Web-Enabled LLM Search Agents",
-      "Welfare-Enhancing Mechanism Design for Agent Ecosystems",
-      "Measuring AI Search Visibility for AEO and GEO: What Citation Metrics from ChatGPT, Google AI Overviews and Perplexity Measure"
+      "Deeper insights into your Search generative AI and property group performance in Search Console"
     ]
   }
 }
