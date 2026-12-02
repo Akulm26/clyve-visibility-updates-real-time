@@ -1,5 +1,47 @@
 [
   {
+    "at": "2026-12-02",
+    "source": "Anthropic — ClaudeBot, Claude-User & Claude-SearchBot",
+    "title": "Documentation changed: Anthropic — ClaudeBot, Claude-User & Claude-SearchBot",
+    "why": "Timestamp-only doc churn; no crawler behaviour or robots change stated.",
+    "url": "https://support.claude.com/en/articles/8896518-does-anthropic-crawl-data-from-the-web-and-how-can-site-owners-block-the-crawler"
+  },
+  {
+    "at": "2026-12-02",
+    "source": "llms.txt specification",
+    "title": "Documentation changed: llms.txt specification",
+    "why": "Third-party llms.txt proposal page; no AI product adoption or behaviour change.",
+    "url": "https://llmstxt.org/"
+  },
+  {
+    "at": "2026-12-02",
+    "source": "Google — The Keyword (Gemini)",
+    "title": "Ask Family Link makes managing parental controls easier",
+    "why": "Gemini parental-controls feature; no search, citation, or crawl surface.",
+    "url": "https://blog.google/innovation-and-ai/technology/families/ask-family-link-parental-controls/"
+  },
+  {
+    "at": "2026-12-02",
+    "source": "Perplexity Changelog",
+    "title": "Agent API: Code Mode",
+    "why": "Developer API tool-calling feature; no retrieval, citation, or web-search surface.",
+    "url": "https://docs.perplexity.ai/changelog"
+  },
+  {
+    "at": "2026-12-02",
+    "source": "Perplexity Changelog",
+    "title": "Pricing for GPT-5.6 Sol, Gemini 4 Argon, and Gemini 4 Carbon",
+    "why": "API model pricing only; no retrieval or citation change.",
+    "url": "https://docs.perplexity.ai/changelog"
+  },
+  {
+    "at": "2026-12-02",
+    "source": "Perplexity Changelog",
+    "title": "$0.00 rates for DeepSeek V4.1 Flash and GLM 5.3 Flash on the Orchestrator API",
+    "why": "Changelog roundup of API features and pricing; no search or citation impact.",
+    "url": "https://docs.perplexity.ai/changelog"
+  },
+  {
     "at": "2026-12-01",
     "source": "Google — The Keyword (Search)",
     "title": "Build your audience and measure performance with new Search updates",
@@ -2056,47 +2098,5 @@
     "title": "Claude Haiku 5.5",
     "why": "Model capability news, no AI visibility impact",
     "url": "https://docs.perplexity.ai/changelog"
-  },
-  {
-    "at": "2026-10-13",
-    "source": "Perplexity Changelog",
-    "title": "Decisions API: pplx-decider-v1.1-27b replaces v1",
-    "why": "API pricing/model versioning, not search/citation/crawling",
-    "url": "https://docs.perplexity.ai/changelog"
-  },
-  {
-    "at": "2026-10-12",
-    "source": "arXiv — AI search & citation research",
-    "title": "GeoFitBench-LLM: A Benchmark for Assessing Large Language Models' Capabilities in Geospatial Data Requirements Elicitation for Geo-Analytic Tasks",
-    "why": "Pure LLM capability benchmark; no content visibility impact",
-    "url": "https://arxiv.org/abs/2610.12669"
-  },
-  {
-    "at": "2026-10-12",
-    "source": "Perplexity Changelog",
-    "title": "Decisions API: pplx-decider-v1.1-27b Model Release",
-    "why": "API classifier, not content discovery or surfacing",
-    "url": "https://docs.perplexity.ai/docs/decisions/quickstart"
-  },
-  {
-    "at": "2026-10-12",
-    "source": "Perplexity Changelog",
-    "title": "Decisions API Launch",
-    "why": "API classifier, not content discovery or surfacing",
-    "url": "https://docs.perplexity.ai/docs/decisions/quickstart"
-  },
-  {
-    "at": "2026-10-12",
-    "source": "Perplexity Changelog",
-    "title": "Native Document Input Support",
-    "why": "API input format feature, not content discovery",
-    "url": "https://docs.perplexity.ai/docs/agent-api/working-with-files"
-  },
-  {
-    "at": "2026-10-12",
-    "source": "Perplexity Changelog",
-    "title": "Sandbox Extraction Usage Reporting",
-    "why": "API pricing and model documentation only",
-    "url": "https://docs.perplexity.ai/docs/agent-api/models"
   }
 ]
