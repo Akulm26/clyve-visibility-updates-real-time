@@ -1,5 +1,75 @@
 [
   {
+    "at": "2026-12-03",
+    "source": "OpenAI News",
+    "title": "The demand for frontier intelligence",
+    "why": "Enterprise model usage economics; no retrieval, citation, or search surface.",
+    "url": "https://openai.com/index/the-demand-for-frontier-intelligence"
+  },
+  {
+    "at": "2026-12-03",
+    "source": "OpenAI News",
+    "title": "How Leave a Nest’s CIO caught an outdated slide with his dot",
+    "why": "Customer story about an internal AI agent; no search or content surfacing.",
+    "url": "https://openai.com/business/customer-stories/leave-a-nest"
+  },
+  {
+    "at": "2026-12-03",
+    "source": "Google — The Keyword (Search)",
+    "title": "Introducing Gemini 4 Live and Gemini 4 Live Translate",
+    "why": "Voice model launch; no web search, citation, or crawling surface involved.",
+    "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-4-live-gemini-4-live-translate/"
+  },
+  {
+    "at": "2026-12-03",
+    "source": "Google — The Keyword (Gemini)",
+    "title": "Introducing Gemini 4 Live and Gemini 4 Live Translate",
+    "why": "Duplicate of the Gemini 4 Live announcement; no search surface.",
+    "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-4-live-gemini-4-live-translate/"
+  },
+  {
+    "at": "2026-12-03",
+    "source": "Google — The Keyword (Gemini)",
+    "title": "See what 14 builders are making with Gemini 4 models",
+    "why": "Builder showcase for Gemini 4 models; no search or citation change.",
+    "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-4-builders-projects/"
+  },
+  {
+    "at": "2026-12-03",
+    "source": "Perplexity Changelog",
+    "title": "AI Content Marking & Detection documentation",
+    "why": "AI output marking for EU AI Act; does not affect content surfacing.",
+    "url": "https://docs.perplexity.ai/changelog"
+  },
+  {
+    "at": "2026-12-03",
+    "source": "Perplexity Changelog",
+    "title": "xhigh and ultra now use Code Mode",
+    "why": "API effort-level and Code Mode change; no retrieval or citation surface.",
+    "url": "https://docs.perplexity.ai/changelog"
+  },
+  {
+    "at": "2026-12-03",
+    "source": "Perplexity Changelog",
+    "title": "OpenAI shuts down three GPT-5 models on December 11, 2026",
+    "why": "Third-party API model deprecation notice; no search or citation surface.",
+    "url": "https://docs.perplexity.ai/changelog"
+  },
+  {
+    "at": "2026-12-03",
+    "source": "Perplexity Changelog",
+    "title": "Amazon Ergo 1.0 on the Orchestrator API",
+    "why": "Model availability and pricing on an API; no search or citation surface.",
+    "url": "https://docs.perplexity.ai/changelog"
+  },
+  {
+    "at": "2026-12-03",
+    "source": "arXiv — AI search & citation research",
+    "title": "MobSys1-Bench: Benchmarking Decision Models for Next-Location Prediction",
+    "why": "Next-location prediction benchmark; unrelated to AI search or citation.",
+    "url": "https://arxiv.org/abs/2612.01275"
+  },
+  {
     "at": "2026-12-02",
     "source": "Anthropic — ClaudeBot, Claude-User & Claude-SearchBot",
     "title": "Documentation changed: Anthropic — ClaudeBot, Claude-User & Claude-SearchBot",
@@ -2028,75 +2098,5 @@
     "title": "Claude Sonnet 5.5 Support",
     "why": "Model support; no visibility impact",
     "url": "https://docs.perplexity.ai/docs/agent-api/models"
-  },
-  {
-    "at": "2026-10-14",
-    "source": "Apple — Applebot & Applebot-Extended",
-    "title": "Documentation changed: Apple — Applebot & Applebot-Extended",
-    "why": "Documentation edit; no substantive crawler behavior change evident",
-    "url": "https://support.apple.com/en-us/119829"
-  },
-  {
-    "at": "2026-10-14",
-    "source": "Anthropic — ClaudeBot, Claude-User & Claude-SearchBot",
-    "title": "Documentation changed: Anthropic — ClaudeBot, Claude-User & Claude-SearchBot",
-    "why": "Page edits shown are navigation only; blocking/policy mechanics unclear",
-    "url": "https://support.claude.com/en/articles/8896518-does-anthropic-crawl-data-from-the-web-and-how-can-site-owners-block-the-crawler"
-  },
-  {
-    "at": "2026-10-14",
-    "source": "Google — The Keyword (Gemini)",
-    "title": "Developing Gemini 4 Argon responsibly and safely",
-    "why": "Model safety work; no impact on crawling, citation, or content surfacing",
-    "url": "https://blog.google/innovation-and-ai/technology/safety-security/gemini-4-model-safety-security/"
-  },
-  {
-    "at": "2026-10-14",
-    "source": "Google — The Keyword (AI)",
-    "title": "Gemini 4 Argon: Built to solve your hardest problems",
-    "why": "Model capability release; no change to how content gets surfaced or cited",
-    "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-4-argon/"
-  },
-  {
-    "at": "2026-10-14",
-    "source": "Google — The Keyword (Gemini)",
-    "title": "Gemini 4 Argon comes to the Gemini app.",
-    "why": "Model availability in app; no documented change to search or citation behavior",
-    "url": "https://blog.google/innovation-and-ai/products/gemini-app/gemini-4-argon-availability/"
-  },
-  {
-    "at": "2026-10-14",
-    "source": "Google — The Keyword (Gemini)",
-    "title": "Gemini 4 Argon is now available for developers.",
-    "why": "API capability release; no visibility or crawling implications disclosed",
-    "url": "https://blog.google/innovation-and-ai/technology/developers-tools/build-with-gemini-4-argon/"
-  },
-  {
-    "at": "2026-10-14",
-    "source": "Google — The Keyword (Gemini)",
-    "title": "Gemini 4 Argon: Built to solve your hardest problems",
-    "why": "Duplicate of ID 3",
-    "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-4-argon/"
-  },
-  {
-    "at": "2026-10-14",
-    "source": "Reddit Inc. Blog",
-    "title": "Supporting Civic Knowledge and Participation for the 2026 US Elections",
-    "why": "Civic engagement; no AI crawling, citation, or licensing policy change",
-    "url": "https://redditinc.com/news/supporting-civic-knowledge-and-participation-for-the-2026-us-elections"
-  },
-  {
-    "at": "2026-10-14",
-    "source": "Perplexity Changelog",
-    "title": "Decisions API: pplx-decider-v1.1-27b Model",
-    "why": "API pricing/model update; no crawling, citation, or search surface changes",
-    "url": "https://docs.perplexity.ai/changelog"
-  },
-  {
-    "at": "2026-10-13",
-    "source": "Perplexity Changelog",
-    "title": "Claude Haiku 5.5",
-    "why": "Model capability news, no AI visibility impact",
-    "url": "https://docs.perplexity.ai/changelog"
   }
 ]

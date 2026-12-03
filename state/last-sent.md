@@ -1,43 +1,37 @@
-<!-- breaking alert · 2026-12-01T15:56:21.173Z -->
+<!-- breaking alert · 2026-12-03T04:05:09.902Z -->
 
-*⚡ AEO radar · Breaking · 1 item · Dec 1, 7:55 AM*
+*⚡ AEO radar · Breaking · 1 item · Dec 2, 8:04 PM*
 
-Google added AI-specific reporting to Search Console, so you can now see how often and where your content shows up in its AI answers.
+🚨 Google quietly rewrote its official guide to AI search for site owners, and dropped its "no special optimizations needed" line.
 
 ———
 
-*🟠 Google adds AI clicks and query groups reporting*
-_Google Search Central Blog · December 1, 2026_
+*🟠 Google rewrites its AI search guide, drops key line*
+_Google — AI features & your site · December 3, 2026_
 
 *Synopsis*
-Google announced four Search Console updates that show how your content performs in its AI search features.
-· AI query groups: lists of similar searches that led to your site's appearance in AI answers, each with impressions and impression share.
-· AI clicks and CTR: clicks from AI features in Search and Discover, shown next to impressions and click-through rate.
-· Your YouTube, Instagram, TikTok and X content now gets AI reporting too, via platform properties.
-· A unified overview combines website, social and video traffic and AI performance in one place, using property groups.
-· Google won't show individual queries, because AI searches are long and often unique to one person. It cites privacy.
+Google edited its own Search Central guide on AI features, with no announcement.
+· The page is retitled "Optimizing your website for generative AI features on Google Search". It was "AI features and your website".
+· Removed: the line saying there are "no additional requirements" and no "special optimizations necessary" for AI features.
+· Google still says normal SEO best practices apply, because these AI features are rooted in its core ranking and quality systems.
+· The page now names two techniques: grounding (RAG) and query fan-out. The example is "how to fix a lawn that's full of weeds".
+· Google frames AI search as a chance to reach people who may engage longer, subscribe or buy.
 
 *What the terms mean*
-Search Console — Google's free dashboard showing how your site performs in Google Search
 AI Overviews — the AI-written answer Google puts above the blue links
-AI Mode — Google's chat-style search where AI answers your question
-Generative AI features — Google's umbrella term for AI answers like AI Overviews and AI Mode
-Discover — Google's personalised feed of suggested content
-Impressions — the number of times your content was shown
-CTR (click-through rate) — the share of impressions that turned into clicks
-Query groups — similar searches bundled together, because single queries are hidden
-Impression share — a per-group visibility measure. The source excerpt cuts off before defining it exactly.
-Platform properties — social and video accounts (YouTube, Instagram, TikTok, X) tracked inside Search Console
-Property groups — related websites and channels viewed together as one unit
-Search Console Insights report — the simplified Search Console report where the new query-group card appears
+AI Mode — Google's chat-style search where AI answers your question in a conversation
+SEO — search engine optimization, the work of making pages rank in search
+Search index — Google's giant catalogue of web pages it has read
+RAG (retrieval-augmented generation, also called grounding) — the AI first pulls relevant pages from Google's index, then writes its answer from them and links to them
+Query fan-out — Google secretly runs several related searches behind your one question
 
 *Why it matters for your content*
-Until now, AI answers were a blind spot. You could not see which topics earned you visibility there, or whether it produced clicks. Query groups show the themes you appear for. AI clicks and CTR show whether that visibility brings visitors. Social and video reporting lets you judge your whole presence, not just the website.
+Google is now telling you how these AI answers are built. They pull pages from the normal index, then link to them. Your page has to be found for the related questions, not just the headline one. Being cited in the answer is the new way to get discovered.
 
 *Example*
-_Illustrative only._ A skincare brand has a guide on building a night routine for oily skin. Before, it saw total Google clicks and nothing about AI answers. Now the Generative AI features card might show a group like "oily skin night routine" with many impressions but a low CTR. That would tell the team the guide is being surfaced but not clicked. They could then work on the title and opening answer.
+Illustrative only. A shopper asks "best running shoes for flat feet". The AI may also search "arch support running shoes" and "cushioned shoes for overpronation". Before: your page covers only the headline query and is skipped for the others. After: the page also answers arch support and cushioning, so it can be pulled in by several of those searches.
 
 *Do this*
-Open Search Console, find the new Generative AI features card, and record your top query groups, AI clicks and CTR as a baseline.
+Take your top 5 pages and list the follow-up questions a buyer would ask. Check each page answers them in its own text.
 
-https://developers.google.com/search/blog/2026/12/search-generative-ai-insights
+https://developers.google.com/search/docs/appearance/ai-features?hl=en
