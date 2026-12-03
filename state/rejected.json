@@ -1,6 +1,13 @@
 [
   {
     "at": "2026-12-03",
+    "source": "arXiv — AI search & citation research",
+    "title": "ReviewGuard: Aligning LLM-Assisted Peer Review with Long-Term Scientific Impact",
+    "why": "LLM peer-review alignment study; no search, crawling, or citation surface.",
+    "url": "https://arxiv.org/abs/2606.24892"
+  },
+  {
+    "at": "2026-12-03",
     "source": "OpenAI News",
     "title": "The demand for frontier intelligence",
     "why": "Enterprise model usage economics; no retrieval, citation, or search surface.",
@@ -2091,12 +2098,5 @@
     "title": "HALLMARK: How to Diagnose LLM Citation Verifiers and When to Deploy Them",
     "why": "Citation verification tool; quality control, not visibility strategy",
     "url": "https://arxiv.org/abs/2607.18360"
-  },
-  {
-    "at": "2026-10-14",
-    "source": "Perplexity Changelog",
-    "title": "Claude Sonnet 5.5 Support",
-    "why": "Model support; no visibility impact",
-    "url": "https://docs.perplexity.ai/docs/agent-api/models"
   }
 ]
