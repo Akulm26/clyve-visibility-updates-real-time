@@ -1,5 +1,82 @@
 [
   {
+    "at": "2026-12-05",
+    "source": "Anthropic — ClaudeBot, Claude-User & Claude-SearchBot",
+    "title": "Documentation changed: Anthropic — ClaudeBot, Claude-User & Claude-SearchBot",
+    "why": "Only the date changed; no crawler or robots.txt content change.",
+    "url": "https://support.claude.com/en/articles/8896518-does-anthropic-crawl-data-from-the-web-and-how-can-site-owners-block-the-crawler"
+  },
+  {
+    "at": "2026-12-05",
+    "source": "Google — The Keyword (AI)",
+    "title": "Introducing mid-conversation instructions in the Gemini API",
+    "why": "Gemini API feature; no retrieval, citation, or crawl surface.",
+    "url": "https://blog.google/innovation-and-ai/technology/developers-tools/gemini-api-mid-conversation-updates/"
+  },
+  {
+    "at": "2026-12-05",
+    "source": "Google — The Keyword (AI)",
+    "title": "The latest AI news we announced in November 2026",
+    "why": "Monthly company news roundup; not a specific visibility change.",
+    "url": "https://blog.google/innovation-and-ai/technology/ai/google-ai-updates-november-2026/"
+  },
+  {
+    "at": "2026-12-05",
+    "source": "Google — The Keyword (Gemini)",
+    "title": "The latest AI news we announced in November 2026",
+    "why": "Duplicate of the November AI news roundup.",
+    "url": "https://blog.google/innovation-and-ai/technology/ai/google-ai-updates-november-2026/"
+  },
+  {
+    "at": "2026-12-05",
+    "source": "Google — The Keyword (AI)",
+    "title": "3 Gemini holiday trends — and prompts to try",
+    "why": "Consumer holiday trends marketing post; no search surface change.",
+    "url": "https://blog.google/innovation-and-ai/products/gemini-app/holiday-trends-tips-prompts-2026/"
+  },
+  {
+    "at": "2026-12-05",
+    "source": "Google — The Keyword (Gemini)",
+    "title": "3 Gemini holiday trends — and prompts to try",
+    "why": "Duplicate of the Gemini holiday trends post.",
+    "url": "https://blog.google/innovation-and-ai/products/gemini-app/holiday-trends-tips-prompts-2026/"
+  },
+  {
+    "at": "2026-12-05",
+    "source": "Perplexity Changelog",
+    "title": "high now uses Code Mode",
+    "why": "Code Mode and tool-call limit change; no web-search surface mentioned.",
+    "url": "https://docs.perplexity.ai/changelog"
+  },
+  {
+    "at": "2026-12-05",
+    "source": "Perplexity Changelog",
+    "title": "Gemini 4 Carbon on the Orchestrator API",
+    "why": "Model availability and pricing on an API; no retrieval or citation change.",
+    "url": "https://docs.perplexity.ai/changelog"
+  },
+  {
+    "at": "2026-12-05",
+    "source": "IETF — AI Preferences working group",
+    "title": "Documentation changed: IETF — AI Preferences working group",
+    "why": "Only page layout changed; no substantive aipref opt-out change.",
+    "url": "https://datatracker.ietf.org/wg/aipref/documents/"
+  },
+  {
+    "at": "2026-12-05",
+    "source": "Claude Release Notes",
+    "title": "Claude Platform release notes — December 3, 2026",
+    "why": "Terraform provider beta; infrastructure tooling, not AI visibility.",
+    "url": "https://platform.claude.com/docs/en/release-notes/overview#terraform-provider"
+  },
+  {
+    "at": "2026-12-05",
+    "source": "arXiv — AI search & citation research",
+    "title": "Deciding before AI advice: Greater perceived ownership, no later advantage in health-claim verification",
+    "why": "Human-AI decision study on health claims; not about content surfacing.",
+    "url": "https://arxiv.org/abs/2612.05758"
+  },
+  {
     "at": "2026-12-03",
     "source": "arXiv — AI search & citation research",
     "title": "ReviewGuard: Aligning LLM-Assisted Peer Review with Long-Term Scientific Impact",
@@ -2021,82 +2098,5 @@
     "title": "6 ways to trick-or-treat yourself to the ultimate Halloween with Search",
     "why": "User tips content; no content strategy or AI visibility change.",
     "url": "https://blog.google/products-and-platforms/products/search/halloween-tips-2026/"
-  },
-  {
-    "at": "2026-10-14",
-    "source": "Meta Newsroom",
-    "title": "Farah Khan at Edits Film Festival: &#8220;Content breakthroughs come from spontaneity, relatability and realness&#8221;",
-    "why": "Event coverage; no AI visibility implications.",
-    "url": "https://about.fb.com/news/2026/10/farah-khan-at-edits-film-festival-content-breakthroughs-come-from-spontaneity-relatability-and-realness/"
-  },
-  {
-    "at": "2026-10-14",
-    "source": "arXiv — AI search & citation research",
-    "title": "FractalNet-Based Heterogeneous Federated Learning for Orbital Edge Intelligence in Satellite Mega-Constellations: A Wildfire Case Study",
-    "why": "Federated learning architecture research; no web search or citation surface.",
-    "url": "https://arxiv.org/abs/2609.00875"
-  },
-  {
-    "at": "2026-10-14",
-    "source": "Perplexity Changelog",
-    "title": "OpenAI Model Retirement",
-    "why": "API model support; no visibility impact shown",
-    "url": "https://docs.perplexity.ai/docs/agent-api/models"
-  },
-  {
-    "at": "2026-10-14",
-    "source": "arXiv — AI search & citation research",
-    "title": "Encoding Context into LLM Weights: What Makes It Context?",
-    "why": "LLM context encoding; not visibility-relevant",
-    "url": "https://arxiv.org/abs/2610.17686"
-  },
-  {
-    "at": "2026-10-14",
-    "source": "Perplexity Changelog",
-    "title": "Decisions API Model Update",
-    "why": "Internal API feature; no visibility impact",
-    "url": "https://docs.perplexity.ai/docs/decisions/quickstart"
-  },
-  {
-    "at": "2026-10-14",
-    "source": "Perplexity Changelog",
-    "title": "Sandbox Extraction Usage",
-    "why": "Unclear summary; no visibility impact shown",
-    "url": "https://docs.perplexity.ai/docs/agent-api/models"
-  },
-  {
-    "at": "2026-10-14",
-    "source": "Perplexity Changelog",
-    "title": "GPT-6.1 Sol Support",
-    "why": "Model support; no visibility impact",
-    "url": "https://docs.perplexity.ai/docs/agent-api/models"
-  },
-  {
-    "at": "2026-10-14",
-    "source": "arXiv — AI search & citation research",
-    "title": "Auditing a KB Elicitation of Frontier LLM Knowledge: A Multi-dimensional Analysis of GPTKB v1.5",
-    "why": "LLM knowledge audit; not visibility-relevant",
-    "url": "https://arxiv.org/abs/2510.07024"
-  },
-  {
-    "at": "2026-10-14",
-    "source": "arXiv — AI search & citation research",
-    "title": "Structure Liberates: How Constrained Sensemaking Produces More Novel Research Output",
-    "why": "LLM research agent behavior; not visibility-relevant",
-    "url": "https://arxiv.org/abs/2605.00557"
-  },
-  {
-    "at": "2026-10-14",
-    "source": "arXiv — AI search & citation research",
-    "title": "Source or It Didn't Happen: A Multi-Agent Framework for Citation Hallucination Detection",
-    "why": "Citation hallucination detection; quality tool, not strategy",
-    "url": "https://arxiv.org/abs/2605.08583"
-  },
-  {
-    "at": "2026-10-14",
-    "source": "arXiv — AI search & citation research",
-    "title": "HALLMARK: How to Diagnose LLM Citation Verifiers and When to Deploy Them",
-    "why": "Citation verification tool; quality control, not visibility strategy",
-    "url": "https://arxiv.org/abs/2607.18360"
   }
 ]

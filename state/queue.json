@@ -37,5 +37,33 @@
     "category": "research",
     "why": "Original paired measurements: AI crawlers refetch pages far slower than Googlebot.",
     "alsoSeenIn": []
+  },
+  {
+    "source": "google-crawlers",
+    "sourceName": "Google — Common crawlers (Google-Extended etc.)",
+    "authority": 10,
+    "url": "https://developers.google.com/search/docs/crawling-indexing/google-common-crawlers?hl=en",
+    "title": "Documentation changed: Google — Common crawlers (Google-Extended etc.)",
+    "published": "2026-12-05T04:57:00.064Z",
+    "isDocChange": true,
+    "dedupeKey": "doc|google-crawlers|0aa54b647518185820cf2b8c01fe6ce2ccf7825113cd19cf2c30e4011f0b8feb",
+    "summary": "This documentation page was edited with no announcement.\nADDED:\nLast updated 2026-12-04 UTC.\n[[[\"Easy to understand\",\"easyToUnderstand\",\"thumb-up\"],[\"Solved my problem\",\"solvedMyProblem\",\"thumb-up\"],[\"Other\",\"otherUp\",\"thumb-up\"]],[[\"Missing the information I need\",\"missingTheInformationINeed\",\"thumb-down\"],[\"Too complicated / too many steps\",\"tooComplicatedTooManySteps\",\"thumb-down\"],[\"Out of date\",\"outOfDate\",\"thumb-down\"],[\"Samples / code issue\",\"samplesCodeIssue\",\"thumb-down\"],[\"Other\",\"otherDown\",\"thumb-down\"]],[\"Last updated 2026-12-04 UTC.\"],[],[]]\nREMOVED:\nGoogle StoreBot User-Agent in HTTP requests Desktop agent Mozilla/5.0 (X11; Linux x86_64; Storebot-Google/1.0) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/ W.X.Y.Z Safari/537.36 Mobile agent Mozilla/5.0 (Linux; Android 8.0; Pixel 2 Build/OPD3.170816.012; Storebot-Google/1.0) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/ W.X.Y.Z Mobile Safari/537.36 robots.txt User-agent token in robots.txt Storebot-Google Example robots.txt group user-agent:\n/archive/konbini Affected products Crawling preferences addressed to the Storebot-Google user agent affect all surfaces of Google Shopping (for example, the Shopping tab in Google Search and Google Shopping ).\nLast updated 2026-11-24 UTC.\n[[[\"Easy to understand\",\"easyToUnderstand\",\"thumb-up\"],[\"Solved my problem\",\"solvedMyProblem\",\"thumb-up\"],[\"Other\",\"otherUp\",\"thumb-up\"]],[[\"Missing the information I need\",\"missingTheInformationINeed\",\"thumb-down\"],[\"Too complicated / too many steps\",\"tooComplicatedTooManySteps\",\"thumb-down\"],[\"Out of date\",\"outOfDate\",\"thumb-down\"],[\"Samples / code issue\",\"samplesCodeIssue\",\"thumb-down\"],[\"Other\",\"otherDown\",\"thumb-down\"]],[\"Last updated 2026-11-24 UTC.\"],[],[]]",
+    "score": 2,
+    "category": "crawling",
+    "why": "Storebot-Google crawler docs removed; affects only Google Shopping surfaces.",
+    "alsoSeenIn": []
+  },
+  {
+    "source": "arxiv-geo",
+    "sourceName": "arXiv — AI search & citation research",
+    "authority": 6,
+    "url": "https://arxiv.org/abs/2612.05157",
+    "title": "How soon AI crawlers fetch new pages: a paired comparison with Googlebot",
+    "published": "2026-12-04T05:00:00.000Z",
+    "summary": "arXiv:2612.05157v1 Announce Type: cross Abstract: A new page on a website, such as a product or an article, can enter an AI system's own index or training corpus only after the system's crawler has fetched it. How AI crawlers find and choose pages is undocumented, and the only published measurement of how soon they fetch new pages covers a single website. In this work, we measure whether and when eight AI crawlers and two search crawlers fetch a site's new pages, using a Kaplan-Meier analysis of the time to first fetch, paired with smartphone Googlebot on the same pages, on 2,677 Prerender customer accounts from February 2025 to September 2026. Within 30 days, the AI search crawlers reach 28 to 47% of the new pages on the median site and the training crawlers 31 to 65%, against 80 to 97% for Googlebot on the same pages, and the user-triggered fetcher ChatGPT-User reaches 22%. Most of what a crawler reaches, it reaches on the first day; by day 180 it adds 12 to 17 points, but the gap to Googlebot remains. The gap is not specific to new pages: each crawler reaches a site's established pages about as often as its new ones, it favors the pages Googlebot fetches most, and its reach does not grow on the same sites over 20 months. A bootstrap and a sign test over accounts find every gap significant. We conclude that AI crawlers fetch a smaller share of each site, chosen by importance, rather than reaching new pages late. Therefore, a page that is not among a site's most-fetched page…",
+    "score": 3,
+    "category": "research",
+    "why": "Original measurement: AI crawlers reach far fewer new pages than Googlebot.",
+    "alsoSeenIn": []
   }
 ]
