@@ -1,10 +1,10 @@
 {
   "scan": {
     "since": "2026-10-04T02:58:13.528Z",
-    "lastAttempt": "2026-12-03T15:25:03.203Z",
+    "lastAttempt": "2026-12-05T03:11:39.359Z",
     "lastSuccess": "2026-12-03T15:26:00.386Z",
-    "lastProblem": "the Mac was asleep (background wake only)",
-    "staleNotified": false
+    "lastProblem": "blind run: 18 of 36 sources unreachable (fetch failed: UND_ERR_CONNECT_TIMEOUT)",
+    "staleNotified": true
   },
   "digest": {
     "owed": false,
