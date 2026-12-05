@@ -1,6 +1,13 @@
 [
   {
     "at": "2026-12-05",
+    "source": "Perplexity Changelog",
+    "title": "Context API: two new result statuses and a time budget for the whole request",
+    "why": "Developer API error statuses and timeouts; no change to consumer citation, crawling, or visibility.",
+    "url": "https://docs.perplexity.ai/changelog"
+  },
+  {
+    "at": "2026-12-05",
     "source": "Anthropic — ClaudeBot, Claude-User & Claude-SearchBot",
     "title": "Documentation changed: Anthropic — ClaudeBot, Claude-User & Claude-SearchBot",
     "why": "Only the date changed; no crawler or robots.txt content change.",
@@ -2091,12 +2098,5 @@
     "title": "Check out this year’s buzziest Halloween trends.",
     "why": "Consumer product feature; no crawling, ranking, or citation impact.",
     "url": "https://blog.google/products-and-platforms/products/search/frightgeist-halloween-trends-2026/"
-  },
-  {
-    "at": "2026-10-14",
-    "source": "Google — The Keyword (Search)",
-    "title": "6 ways to trick-or-treat yourself to the ultimate Halloween with Search",
-    "why": "User tips content; no content strategy or AI visibility change.",
-    "url": "https://blog.google/products-and-platforms/products/search/halloween-tips-2026/"
   }
 ]
