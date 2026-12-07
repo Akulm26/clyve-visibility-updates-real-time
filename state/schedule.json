@@ -1,9 +1,9 @@
 {
   "scan": {
     "since": "2026-10-04T02:58:13.528Z",
-    "lastAttempt": "2026-12-05T15:18:14.703Z",
-    "lastSuccess": "2026-12-05T15:19:31.727Z",
-    "lastProblem": "the Mac was asleep (background wake only)",
+    "lastAttempt": "2026-12-07T03:12:28.089Z",
+    "lastSuccess": "2026-12-07T03:13:22.312Z",
+    "lastProblem": null,
     "staleNotified": false
   },
   "digest": {
