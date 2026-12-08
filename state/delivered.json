@@ -85,7 +85,14 @@
     "6b9a96f2f8ad52bb01f9616ac4847c909874d5a55b83ee3606096af2258ce0f3": 1796103802696,
     "c68bc6af201a4e4f5bac17bdcd13f27c722226a998b77af16c5547e1c5f63840": 1796103802696,
     "5557342a3297b63e7d0996408e4ab54ccba0570d75b726565d43611c8243d22b": 1796140581176,
-    "c5a5784688351ffe22882334a9373c3bbb7e902070de62ce2582c1b96f4ee0d3": 1796270709905
+    "c5a5784688351ffe22882334a9373c3bbb7e902070de62ce2582c1b96f4ee0d3": 1796270709905,
+    "6d4f2c65caa3e9b1652df1bcc07d0e5a9b83d2e7601e21794becde430ca65922": 1796706735181,
+    "55a8d0c07fa1a830bef72f726a8f303e4cda878f28afef339f7364d72867f09f": 1796706735181,
+    "395ca79415099495ecd250134d35d356a38239f1868b94d04d9f0c2cf3e71e78": 1796706735181,
+    "8bfe7753f7dba1c7166ef998d3f758c2c7c79a4a23ba9028c66a196468d2f5dc": 1796706735181,
+    "ab97e842cb7a0213585d057f547ac85f01586ce5bb582669b825c6dfcaa61428": 1796706735181,
+    "bc093e0871c911e827ffa2339fa3b3448dfc9de375251f52508aa7a3dd74cdb6": 1796706735181,
+    "eb71a2fe944af3b0d0af818cf335d0d9a38b2af7701b6b3356e2c777033f9ee5": 1796706735181
   },
   "urls": {
     "blog.cloudflare.com/accountable-mixed-use-ai-crawlers": 1790683636693,
@@ -159,14 +166,25 @@
     "arxiv.org/abs/2605.12887": 1796103802696,
     "arxiv.org/abs/2611.33627": 1796103802696,
     "arxiv.org/abs/2611.36697": 1796103802696,
-    "developers.google.com/search/blog/2026/12/search-generative-ai-insights": 1796140581176
+    "developers.google.com/search/blog/2026/12/search-generative-ai-insights": 1796140581176,
+    "developers.google.com/search/blog/2026/12/the-ai-search-conversation": 1796706735181,
+    "arxiv.org/abs/2612.00972": 1796706735181,
+    "arxiv.org/abs/2612.02670": 1796706735181,
+    "arxiv.org/abs/2612.05157": 1796706735181,
+    "help.openai.com/en/articles/6825453-chatgpt-release-notes": 1796706735181
   },
   "last": {
-    "subject": "⚡ AEO radar · Breaking · 1 item · Dec 2, 8:04 PM",
-    "at": "2026-12-03T04:05:09.905Z",
-    "kind": "breaking alert",
+    "subject": "AEO radar · Weekly digest · week of December 7, 2026",
+    "at": "2026-12-08T05:12:15.181Z",
+    "kind": "weekly digest",
     "headlines": [
-      "Documentation changed: Google — AI features & your site"
+      "How to be heard within the AI search conversation",
+      "Who Gets Cited? A Game-Theoretic Approach to Generative Engine Optimization",
+      "Refetch times of AI crawlers: a paired comparison with Googlebot",
+      "How soon AI crawlers fetch new pages: a paired comparison with Googlebot",
+      "Documentation changed: Google — Common crawlers (Google-Extended etc.)",
+      "Movie and showtime search, gift card purchases",
+      "Documentation changed: OpenAI — Web search & citation behaviour"
     ]
   }
 }

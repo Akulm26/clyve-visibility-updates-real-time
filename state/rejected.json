@@ -1,5 +1,47 @@
 [
   {
+    "at": "2026-12-08",
+    "source": "arXiv — AI search & citation research",
+    "title": "Reranking Misses the Bridge: Diagnosing Multi-Hop RAG Failures with Grounded-Bridge Reranking",
+    "why": "Internal RAG reranker for multi-hop QA; no public search or citation surface.",
+    "url": "https://arxiv.org/abs/2612.06892"
+  },
+  {
+    "at": "2026-12-08",
+    "source": "arXiv — AI search & citation research",
+    "title": "Emergent Misaligned Communication in Long-Horizon Multi-Agent LLM Commerce",
+    "why": "Agent safety study on simulated commerce emails; no content surfacing impact.",
+    "url": "https://arxiv.org/abs/2608.14825"
+  },
+  {
+    "at": "2026-12-08",
+    "source": "Google — The Keyword (AI)",
+    "title": "Join Google and Kaggle’s new AI Evaluation Intensive",
+    "why": "Kaggle AI evaluation course registration; event announcement, not visibility-relevant.",
+    "url": "https://blog.google/innovation-and-ai/technology/developers-tools/kaggle-ai-evaluation-intensive-course-january-2027/"
+  },
+  {
+    "at": "2026-12-08",
+    "source": "Google — The Keyword (Gemini)",
+    "title": "Join Google and Kaggle’s new AI Evaluation Intensive",
+    "why": "Same Kaggle course announcement, duplicate of id 4.",
+    "url": "https://blog.google/innovation-and-ai/technology/developers-tools/kaggle-ai-evaluation-intensive-course-january-2027/"
+  },
+  {
+    "at": "2026-12-08",
+    "source": "Reddit Inc. Blog",
+    "title": "Expanding Safeguards for Teens on Reddit",
+    "why": "Reddit teen feature restrictions; no search, crawling, or citation impact.",
+    "url": "https://redditinc.com/news/expanding-safeguards-for-teens-on-reddit"
+  },
+  {
+    "at": "2026-12-08",
+    "source": "arXiv — AI search & citation research",
+    "title": "Failures Reveal What Metrics Miss: An Evidence-Driven Agent for Recursive Refinement of ECG Classifiers",
+    "why": "ECG classifier design agent; unrelated to AI search visibility.",
+    "url": "https://arxiv.org/abs/2607.24419"
+  },
+  {
     "at": "2026-12-05",
     "source": "Perplexity Changelog",
     "title": "Context API: two new result statuses and a time budget for the whole request",
@@ -2056,47 +2098,5 @@
     "title": "Claude Platform release notes — October 15, 2026",
     "why": "",
     "url": "https://platform.claude.com/docs/en/release-notes/overview#october-15-2026-5"
-  },
-  {
-    "at": "2026-10-16",
-    "source": "Meta Newsroom",
-    "title": "Meta, Milan’s Pinacoteca di Brera, and EssilorLuxottica Expand Access to Art Through AI Glasses",
-    "why": "",
-    "url": "https://about.fb.com/news/2026/10/meta-milans-pinacoteca-di-brera-and-essilorluxottica-expand-access-to-art-through-ai-glasses/"
-  },
-  {
-    "at": "2026-10-15",
-    "source": "arXiv — AI search & citation research",
-    "title": "Gap Detection: Mitigating Homogenization through Demand and Defensibility",
-    "why": "Model output diversity, not content visibility or retrieval strategy",
-    "url": "https://arxiv.org/abs/2610.20162"
-  },
-  {
-    "at": "2026-10-15",
-    "source": "OpenAI News",
-    "title": "Amp puts AI agents to work beyond code with OpenAI models",
-    "why": "Model capability and API usage case study; no crawling or citation changes.",
-    "url": "https://openai.com/index/amp-beyond-coding"
-  },
-  {
-    "at": "2026-10-15",
-    "source": "OpenAI News",
-    "title": "How Third Moment Research runs 10,000 agents for 36+ hours",
-    "why": "Agent architecture case study; no content visibility or search surface changes.",
-    "url": "https://openai.com/index/third-moment-research"
-  },
-  {
-    "at": "2026-10-15",
-    "source": "Meta Newsroom",
-    "title": "More Than Three Quarters of Small Business Owners Say AI Makes Them More Productive, But Most Need More Guidance",
-    "why": "Business sentiment survey; no product changes affecting AI visibility or crawling.",
-    "url": "https://about.fb.com/news/2026/10/more-than-three-quarters-of-small-business-owners-say-ai-makes-them-more-productive-but-most-need-more-guidance/"
-  },
-  {
-    "at": "2026-10-14",
-    "source": "Google — The Keyword (Search)",
-    "title": "Check out this year’s buzziest Halloween trends.",
-    "why": "Consumer product feature; no crawling, ranking, or citation impact.",
-    "url": "https://blog.google/products-and-platforms/products/search/frightgeist-halloween-trends-2026/"
   }
 ]
