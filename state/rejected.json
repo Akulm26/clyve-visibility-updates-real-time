@@ -1,6 +1,41 @@
 [
   {
     "at": "2026-12-09",
+    "source": "Google — The Keyword (Search)",
+    "title": "How people searched in new ways in 2026",
+    "why": "Year-end recap of how people searched; no change to AI visibility or content strategy.",
+    "url": "https://blog.google/products-and-platforms/products/search/search-ai-transformation-2026/"
+  },
+  {
+    "at": "2026-12-09",
+    "source": "Google — The Keyword (Search)",
+    "title": "Year in Search 2026: Explore this year’s top trending searches.",
+    "why": "Year-end trending-searches recap; no action for content or SEO teams.",
+    "url": "https://blog.google/products-and-platforms/products/search/year-in-search-2026/"
+  },
+  {
+    "at": "2026-12-09",
+    "source": "Perplexity Changelog",
+    "title": "Context API: new result statuses and a whole-request time budget",
+    "why": "Context API error statuses and timeouts; developer plumbing, no coverage or citation change.",
+    "url": "https://docs.perplexity.ai/changelog"
+  },
+  {
+    "at": "2026-12-09",
+    "source": "arXiv — AI search & citation research",
+    "title": "Mathematics as a Search Space: Discovering Algorithms for Visual Token Reduction",
+    "why": "Visual-token selection for VLMs; no search, crawling, or citation surface involved.",
+    "url": "https://arxiv.org/abs/2612.13312"
+  },
+  {
+    "at": "2026-12-09",
+    "source": "OpenAI Status",
+    "title": "Elevated errors with ChatGPT conversations",
+    "why": "Resolved incident; Search reported operational, no degradation a site owner would notice.",
+    "url": "https://status.openai.com//incidents/01M9A77Y1ESXC8R0B0SV7Q3M8F"
+  },
+  {
+    "at": "2026-12-09",
     "source": "Google — Ranking updates log",
     "title": "Documentation changed: Google — Ranking updates log",
     "why": "Duplicate of id 1: December 2026 spam update, covered by the primary status entry.",
@@ -2063,40 +2098,5 @@
     "title": "Uber brings ChatGPT Work to all employees with OpenAI",
     "why": "Enterprise adoption announcement. No crawler, ranking, or citation change.",
     "url": "https://openai.com/index/uber-chatgpt-work-rollout"
-  },
-  {
-    "at": "2026-10-23",
-    "source": "OpenAI — ChatGPT release notes",
-    "title": "Decisions API general availability",
-    "why": "ChatGPT product features. No impact on crawling or content discovery.",
-    "url": "https://help.openai.com/en/articles/6825453-chatgpt-release-notes"
-  },
-  {
-    "at": "2026-10-22",
-    "source": "arXiv — AI search & citation research",
-    "title": "Zero-Cost Detection of Fabricated Citations: A Staged Heuristic Approach for Computing Dissertation Assessment",
-    "why": "Dissertation fabrication detection; unrelated to AI content surfacing or visibility",
-    "url": "https://arxiv.org/abs/2610.28649"
-  },
-  {
-    "at": "2026-10-22",
-    "source": "arXiv — AI search & citation research",
-    "title": "TAGR: Task-Adaptive Geo-Semantic Retrieval across Heterogeneous Urban Delivery Tasks",
-    "why": "Urban delivery optimization with LLM retrieval; unrelated to content visibility or ranking",
-    "url": "https://arxiv.org/abs/2610.28638"
-  },
-  {
-    "at": "2026-10-22",
-    "source": "arXiv — AI search & citation research",
-    "title": "The End of Consensus Research?",
-    "why": "AI-discovered consensus protocol for distributed systems; unrelated to search or content surfacing",
-    "url": "https://arxiv.org/abs/2610.30114"
-  },
-  {
-    "at": "2026-10-22",
-    "source": "OpenAI News",
-    "title": "Cloudflare links vulnerability discovery to defense with OpenAI",
-    "why": "Security partnership, not content visibility or crawler behavior",
-    "url": "https://openai.com/index/cloudflare-cyber"
   }
 ]
