@@ -1,1 +1,15 @@
-[]
+[
+  {
+    "source": "cloudflare-ai",
+    "sourceName": "Cloudflare Blog (AI)",
+    "authority": 7,
+    "url": "https://blog.cloudflare.com/ai-discovery/",
+    "title": "Making sites using Cloudflare easier to find",
+    "published": "2026-12-08T19:06:08.000Z",
+    "summary": "Blog AI AI Search Bots +2 Show 2 more tags 5 Tags Show 5 tags Post Tags AI AI Search Bots Crawlers Discovery All tags Matching tags No tags found 1.1.1.1 2FA Abuse Access Access Control Lists (ACLs) Accessibility Account Takeover Acquisitions Addressing Advanced Certificate Manager Advanced DDoS Advertising Aegis AEO Africa Afroflare Agent Cloud Agent Development Lifecycle Agent Readiness Agents Agents Week Agents Week 2026 AI AI Bots AI Gateway AI Search AI WAF AI Week AI-SPM Alertmanager Always Online AMD AMP Analytics Anonymous Anti Malware Anycast API API Gateway API Security API Shield APJC Apple Application Security Application Services Area 1 Security Argo Smart Routing ASCII Asia Athenian Project Atlassian Attacks Audit Logs Austin Australia Authentication Authy Auto Rag Automatic HTTPS Automatic Platform Optimization Automation AutoMinify Awards AWS Baidu Bandwidth Alliance Bandwidth Costs Best Practices Beta Better Internet BGP Billing Birthday Week Black Friday Blackbird Bot Fight Mode Bot Management Botnet Bots BPF Brand Brand Protection Brazil Browser Insights Browser Rendering Browser Run Bug Bounty Bugs BYOIP Cache Cache Purge Cache Reserve Cache Rules California Canada Cap'n Proto CAPTCHA Careers CASB Categories CDN CDNJS Certificate Authority Certificate Pinning Certificate Transparency Certification CFSSL Challenge Page ChatGPT China China Network Christmas Chrome CIO Week CISA Claire CLI ClickHouse Clientless Clientless Web Isolation Cloud Connector Cloud E…",
+    "score": 3,
+    "category": "ai-surface",
+    "why": "Cloudflare AI discovery feature; body truncated, details need verification.",
+    "alsoSeenIn": []
+  }
+]

@@ -1,40 +1,33 @@
-<!-- weekly digest · 2026-12-08T05:12:15.176Z -->
+<!-- breaking alert · 2026-12-09T06:35:19.734Z -->
 
-*AEO radar · Weekly digest · week of December 7, 2026*
+*⚡ AEO radar · Breaking · 1 item · Dec 8, 10:35 PM*
 
-The usual write-up could not be produced (claude timed out after 300000ms), so here are the items as they are.
+Google started a global spam update on December 8, 2026, and it may take up to a week to finish.
+
 ———
-*🟡 How to be heard within the AI search conversation*
-_Google Search Central Blog · November 30, 2026_
-Google's own guidance: AI Overviews/AI Mode built on core ranking; SEO basics still apply.
-https://developers.google.com/search/blog/2026/12/the-ai-search-conversation
-———
-*🟡 Who Gets Cited? A Game-Theoretic Approach to Generative Engine Optimization*
-_arXiv — AI search & citation research · December 1, 2026_
-Preprint with original measurements on how generative engines cite publisher sources.
-https://arxiv.org/abs/2612.00972
-———
-*🟡 Refetch times of AI crawlers: a paired comparison with Googlebot*
-_arXiv — AI search & citation research · December 2, 2026_
-Original paired measurements: AI crawlers refetch pages far slower than Googlebot.
-https://arxiv.org/abs/2612.02670
-———
-*🟡 How soon AI crawlers fetch new pages: a paired comparison with Googlebot*
-_arXiv — AI search & citation research · December 3, 2026_
-Original measurement: AI crawlers reach far fewer new pages than Googlebot.
-https://arxiv.org/abs/2612.05157
-———
-*⚪ Documentation changed: Google — Common crawlers (Google-Extended etc.)*
-_Google — Common crawlers (Google-Extended etc.) · December 4, 2026_
-Storebot-Google crawler docs removed; affects only Google Shopping surfaces.
-https://developers.google.com/search/docs/crawling-indexing/google-common-crawlers?hl=en
-———
-*⚪ Movie and showtime search, gift card purchases*
-_OpenAI — ChatGPT release notes · November 30, 2026_
-ChatGPT notes add showtime search; rest unrelated. Summary truncated, unverified.
-https://help.openai.com/en/articles/6825453-chatgpt-release-notes
-———
-*⚪ Documentation changed: OpenAI — Web search & citation behaviour*
-_OpenAI — Web search & citation behaviour · December 7, 2026_
-OpenAI web search docs: image dimension fields and user-location docs changed silently.
-https://platform.openai.com/docs/guides/tools-web-search
+
+*🔴 Google rolls out December spam update worldwide*
+_Google Search Status Dashboard · December 8, 2026_
+
+*Synopsis*
+Google posted on its official status page that it released the December 2026 spam update.
+· Google released it on December 8, 2026, at 12:29 AM US Pacific time.
+· It applies globally and to all languages.
+· The rollout may take up to a week to complete.
+· The notice says nothing about what it targets. Google's page gives no details.
+
+*What the terms mean*
+Spam update — a change to Google's ranking system that aims to push down pages it judges to be spam
+Rollout — the gradual release of a change, so results can keep shifting until it finishes
+Google Search Status Dashboard — Google's official page for announcing changes and problems in Search
+
+*Why it matters for your content*
+Rankings can move during the next week, and so can the organic traffic that depends on them. Pages that slip may be harder for customers to find. Because the update is global and covers all languages, every market you publish in is exposed.
+
+*Example*
+Say your "best CRM for small agencies" comparison page gets 800 visits a week from Google. Mid-week it drops to 500. Without a baseline, you can't tell whether this update or a seasonal dip caused it. With last week's numbers noted down, you can see the drop lines up with the rollout.
+
+*Do this*
+Write down this week's organic traffic and top-ranking pages now, then compare daily until the rollout ends, and hold off on big content changes until it does.
+
+https://status.search.google.com/incidents/heo3hA3QQ3rnMjqxFW5z

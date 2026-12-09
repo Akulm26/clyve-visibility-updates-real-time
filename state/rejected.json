@@ -3,6 +3,90 @@
     "at": "2026-12-09",
     "source": "Google — Ranking updates log",
     "title": "Documentation changed: Google — Ranking updates log",
+    "why": "Duplicate of id 1: December 2026 spam update, covered by the primary status entry.",
+    "url": "https://developers.google.com/search/updates/ranking?hl=en"
+  },
+  {
+    "at": "2026-12-09",
+    "source": "OpenAI News",
+    "title": "Millennium expands access to OpenAI models and expertise",
+    "why": "OpenAI enterprise partnership announcement; no search or citation impact.",
+    "url": "https://openai.com/index/millennium-expands-openai-access"
+  },
+  {
+    "at": "2026-12-09",
+    "source": "Google — The Keyword (Search)",
+    "title": "Create and edit images in Search with Nano Banana 3, our best image model yet.",
+    "why": "Image generation in Search; no retrieval, citation, or crawling change.",
+    "url": "https://blog.google/products-and-platforms/products/search/nano-banana-3-search/"
+  },
+  {
+    "at": "2026-12-09",
+    "source": "OpenAI News",
+    "title": "Perplexity builds and secures AI search with Codex and Daybreak",
+    "why": "Customer story about Perplexity using OpenAI models; no visibility impact.",
+    "url": "https://openai.com/business/customer-stories/perplexity-builds-and-secures-codex"
+  },
+  {
+    "at": "2026-12-09",
+    "source": "Google — The Keyword (AI)",
+    "title": "Create and edit images in Search with Nano Banana 3, our best image model yet.",
+    "why": "Duplicate of Nano Banana 3 image-creation news; no visibility impact.",
+    "url": "https://blog.google/products-and-platforms/products/search/nano-banana-3-search/"
+  },
+  {
+    "at": "2026-12-09",
+    "source": "Google — The Keyword (AI)",
+    "title": "See what worked in 2026 before you plan 2027, with Ask Advisor in Google Analytics.",
+    "why": "Google Analytics AI feature; not Search Console or search reporting.",
+    "url": "https://blog.google/products/marketingplatform/analytics/end-of-year-analytics/"
+  },
+  {
+    "at": "2026-12-09",
+    "source": "Google — The Keyword (Gemini)",
+    "title": "Bringing Nano Banana 3 to Google Flow",
+    "why": "Image model in Google Flow; no search or citation surface.",
+    "url": "https://blog.google/innovation-and-ai/models-and-research/google-labs/google-flow-nano-banana-3/"
+  },
+  {
+    "at": "2026-12-09",
+    "source": "Google — The Keyword (Gemini)",
+    "title": "Introducing Nano Banana 3 and a fresh new image experience in Gemini",
+    "why": "Image model in Gemini app; no web-search or citation change.",
+    "url": "https://blog.google/innovation-and-ai/products/gemini-app/nano-banana-3-gemini-app/"
+  },
+  {
+    "at": "2026-12-09",
+    "source": "Google — The Keyword (Gemini)",
+    "title": "Nano Banana 3 brings precise creative control to your images",
+    "why": "Image model capability announcement; no retrieval or citation impact.",
+    "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/nano-banana-3/"
+  },
+  {
+    "at": "2026-12-09",
+    "source": "Perplexity Changelog",
+    "title": "Context API: subqueries for highlights",
+    "why": "Same Perplexity Context API changelog; passage-selection tweak, no site-owner impact.",
+    "url": "https://docs.perplexity.ai/changelog"
+  },
+  {
+    "at": "2026-12-09",
+    "source": "Perplexity Changelog",
+    "title": "DeepSeek V4 Pro 0813 rejects structured output",
+    "why": "Developer API model rejects structured output; no search or citation impact.",
+    "url": "https://docs.perplexity.ai/changelog"
+  },
+  {
+    "at": "2026-12-09",
+    "source": "Meta Newsroom",
+    "title": "Continuing Our Fight Against Sextortion: Educating Teens and Empowering Parents",
+    "why": "Teen sextortion safety alerts; unrelated to AI content surfacing.",
+    "url": "https://about.fb.com/news/2026/12/meta-continues-fight-against-sextortion-educating-teens-and-empowering-parents/"
+  },
+  {
+    "at": "2026-12-09",
+    "source": "Google — Ranking updates log",
+    "title": "Documentation changed: Google — Ranking updates log",
     "why": "Changelog entry duplicating item 1's spam update announcement.",
     "url": "https://developers.google.com/search/updates/ranking?hl=en"
   },
@@ -2014,89 +2098,5 @@
     "title": "Cloudflare links vulnerability discovery to defense with OpenAI",
     "why": "Security partnership, not content visibility or crawler behavior",
     "url": "https://openai.com/index/cloudflare-cyber"
-  },
-  {
-    "at": "2026-10-22",
-    "source": "OpenAI News",
-    "title": "Patch the Planet: global response coordination as agents uncover critical vulnerabilities",
-    "why": "Security vulnerability disclosure. No impact on content visibility strategy.",
-    "url": "https://openai.com/index/coordinated-disclosure-of-critical-vulnerabilities"
-  },
-  {
-    "at": "2026-10-22",
-    "source": "OpenAI News",
-    "title": "Using thousands of AI agents to uncover new leads in biological data",
-    "why": "Model capability and research application. Not content visibility or strategy.",
-    "url": "https://openai.com/index/scaling-ai-research-for-complex-biological-data"
-  },
-  {
-    "at": "2026-10-22",
-    "source": "Cloudflare Blog (AI)",
-    "title": "How Commerce.com and Cloudflare are getting storefronts ready for AI agents",
-    "why": "Title suggests WebMCP enablement for AI agents, but summary too thin to confirm.",
-    "url": "https://blog.cloudflare.com/webmcp-commerce/"
-  },
-  {
-    "at": "2026-10-21",
-    "source": "OpenAI News",
-    "title": "OpenAI models are coming to Google Cloud",
-    "why": "Infrastructure partnership. No web search, crawling, citation, or content-surfacing change.",
-    "url": "https://openai.com/index/openai-models-google-cloud"
-  },
-  {
-    "at": "2026-10-21",
-    "source": "arXiv — AI search & citation research",
-    "title": "Hearsay or Fact? How Framing and Elicitation Shape LLM Probability Updates",
-    "why": "LLM probability updating mechanics; no content visibility surface involved",
-    "url": "https://arxiv.org/abs/2610.27745"
-  },
-  {
-    "at": "2026-10-21",
-    "source": "OpenAI — ChatGPT release notes",
-    "title": "Locked Chats",
-    "why": "User privacy feature; no content discovery or visibility impact",
-    "url": "https://help.openai.com/en/articles/6825453-chatgpt-release-notes"
-  },
-  {
-    "at": "2026-10-21",
-    "source": "Google — The Keyword (AI)",
-    "title": "Southeast Asia’s digital economy to hit $368 billion",
-    "why": "Market commentary on Southeast Asia digital economy; no behavior change",
-    "url": "https://blog.google/company-news/inside-google/around-the-globe/google-asia/e-conomy-sea-report-2026/"
-  },
-  {
-    "at": "2026-10-21",
-    "source": "arXiv — AI search & citation research",
-    "title": "GRaSP: Latency-Aware Optimization for Geo-Distributed Retrieval-Augmented Generation",
-    "why": "RAG infrastructure optimization; no content discovery or crawling change",
-    "url": "https://arxiv.org/abs/2610.26938"
-  },
-  {
-    "at": "2026-10-21",
-    "source": "OpenAI Status",
-    "title": "Degraded performance in ChatGPT, Codex, and APIs",
-    "why": "Resolved service incident; no search or crawling surface affected",
-    "url": "https://status.openai.com//incidents/01M5E4G39TD1BW1QWHZG6RFA5H"
-  },
-  {
-    "at": "2026-10-21",
-    "source": "arXiv — AI search & citation research",
-    "title": "Opening Knowledge Gaps Drives Scientific Progress",
-    "why": "Scientific paper impact patterns, not AI content visibility or surfacing",
-    "url": "https://arxiv.org/abs/2509.21899"
-  },
-  {
-    "at": "2026-10-21",
-    "source": "Google — The Keyword (Search)",
-    "title": "See the top style searches from people in big fashion capitals.",
-    "why": "Search trend reporting, no change to visibility mechanisms",
-    "url": "https://blog.google/products-and-platforms/products/search/fashion-capital-style-searches/"
-  },
-  {
-    "at": "2026-10-21",
-    "source": "Google — The Keyword (Gemini)",
-    "title": "New Gemini tools for small business owners",
-    "why": "Generic feature announcement lacks specifics on content discovery implications",
-    "url": "https://blog.google/innovation-and-ai/products/gemini-app/new-tools-small-business-owners/"
   }
 ]

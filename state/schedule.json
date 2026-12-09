@@ -1,9 +1,9 @@
 {
   "scan": {
     "since": "2026-10-04T02:58:13.528Z",
-    "lastAttempt": "2026-12-09T03:24:28.919Z",
-    "lastSuccess": "2026-12-08T04:52:17.169Z",
-    "lastProblem": "Greeting never received",
+    "lastAttempt": "2026-12-09T06:33:00.741Z",
+    "lastSuccess": "2026-12-09T06:35:19.763Z",
+    "lastProblem": null,
     "staleNotified": false
   },
   "digest": {
