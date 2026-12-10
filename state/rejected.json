@@ -1,5 +1,61 @@
 [
   {
+    "at": "2026-12-10",
+    "source": "arXiv — AI search & citation research",
+    "title": "How blind is blind review? Evaluating techniques for deanonymizing reviews",
+    "why": "Peer-review deanonymization study; no AI search or citation surface.",
+    "url": "https://arxiv.org/abs/2612.15282"
+  },
+  {
+    "at": "2026-12-10",
+    "source": "Google — The Keyword (Search)",
+    "title": "Discover 2026’s top movies and shows on Google TV",
+    "why": "Google TV annual recap; no search or AI visibility impact.",
+    "url": "https://blog.google/products-and-platforms/platforms/google-tv/google-tv-annual-recap-2026/"
+  },
+  {
+    "at": "2026-12-10",
+    "source": "OpenAI News",
+    "title": "How Mazda and OpenAI are rethinking automotive design with Astra",
+    "why": "OpenAI automotive design case study; no retrieval or citation change.",
+    "url": "https://openai.com/index/mazda-openai-automotive-design-astra"
+  },
+  {
+    "at": "2026-12-10",
+    "source": "OpenAI News",
+    "title": "How much water and electricity does AI use?",
+    "why": "OpenAI resource-use report; no crawling, search, or citation surface.",
+    "url": "https://openai.com/index/how-much-water-and-electricity-does-ai-use"
+  },
+  {
+    "at": "2026-12-10",
+    "source": "Google — The Keyword (AI)",
+    "title": "Try your Google AI Ultra plan in eligible coding agents",
+    "why": "AI Ultra coding-agent availability; no search or visibility impact.",
+    "url": "https://blog.google/innovation-and-ai/technology/developers-tools/google-ai-ultra-eligible-coding-agents/"
+  },
+  {
+    "at": "2026-12-10",
+    "source": "Google — The Keyword (Gemini)",
+    "title": "Try your Google AI Ultra plan in eligible coding agents",
+    "why": "Duplicate of id 6; no search or visibility impact.",
+    "url": "https://blog.google/innovation-and-ai/technology/developers-tools/google-ai-ultra-eligible-coding-agents/"
+  },
+  {
+    "at": "2026-12-10",
+    "source": "Google — The Keyword (AI)",
+    "title": "We’re co-designing an AI research assistant for policymakers.",
+    "why": "Policy research assistant pilot; no content surfacing impact.",
+    "url": "https://blog.google/innovation-and-ai/models-and-research/google-research/policy-compass-south-africa-ai-research/"
+  },
+  {
+    "at": "2026-12-10",
+    "source": "Google — The Keyword (Gemini)",
+    "title": "7 ways to take the stress out of wedding planning with Gemini",
+    "why": "Gemini wedding planning tips; consumer feature, no visibility impact.",
+    "url": "https://blog.google/products-and-platforms/products/gemini/wedding-planning-gemini/"
+  },
+  {
     "at": "2026-12-09",
     "source": "Google — The Keyword (Search)",
     "title": "How people searched in new ways in 2026",
@@ -2042,61 +2098,5 @@
     "title": "15 college students share their favorite Gemini features",
     "why": "User testimonial post. No feature, behavior, or policy change to content visibility.",
     "url": "https://blog.google/products-and-platforms/products/gemini/college-student-favorite-features/"
-  },
-  {
-    "at": "2026-10-26",
-    "source": "Anthropic — ClaudeBot, Claude-User & Claude-SearchBot",
-    "title": "Documentation changed: Anthropic — ClaudeBot, Claude-User & Claude-SearchBot",
-    "why": "Documentation nav only, no crawler behavior change evident.",
-    "url": "https://support.claude.com/en/articles/8896518-does-anthropic-crawl-data-from-the-web-and-how-can-site-owners-block-the-crawler"
-  },
-  {
-    "at": "2026-10-26",
-    "source": "Perplexity — Crawlers",
-    "title": "Documentation changed: Perplexity — Crawlers",
-    "why": "Documentation restructuring, changes unclear, no new crawler features.",
-    "url": "https://docs.perplexity.ai/guides/bots"
-  },
-  {
-    "at": "2026-10-26",
-    "source": "arXiv — AI search & citation research",
-    "title": "An Agentic Approach with Evidence-Grounded Verification for Multimodal Emotion Reasoning in Conversation",
-    "why": "Emotion reasoning system, not external content visibility or citation.",
-    "url": "https://arxiv.org/abs/2610.31685"
-  },
-  {
-    "at": "2026-10-25",
-    "source": "IETF — AI Preferences working group",
-    "title": "Documentation changed: IETF — AI Preferences working group",
-    "why": "IETF draft standards reorganized; no AI system implements or announces support.",
-    "url": "https://datatracker.ietf.org/wg/aipref/documents/"
-  },
-  {
-    "at": "2026-10-24",
-    "source": "OpenAI News",
-    "title": "Rapidly scaling online storage to serve over 1 billion ChatGPT users (Part II)",
-    "why": "Infrastructure scaling. No retrieval, citation, or search-surface impact",
-    "url": "https://openai.com/index/scaling-storage-one-billion-users-part-two"
-  },
-  {
-    "at": "2026-10-24",
-    "source": "Google — The Keyword (Gemini)",
-    "title": "See what 5 builders are making with Gemini 4 Argon",
-    "why": "Promotional showcase. No documented change to Gemini visibility behavior",
-    "url": "https://blog.google/products-and-platforms/products/gemini/gemini-4-argon-builders/"
-  },
-  {
-    "at": "2026-10-23",
-    "source": "OpenAI News",
-    "title": "OpenAI and Poland’s NASK partner to advance AI safety and security",
-    "why": "AI safety research partnership. No content surfacing impact.",
-    "url": "https://openai.com/index/openai-nask-ai-safety-security-partnership"
-  },
-  {
-    "at": "2026-10-23",
-    "source": "OpenAI News",
-    "title": "Uber brings ChatGPT Work to all employees with OpenAI",
-    "why": "Enterprise adoption announcement. No crawler, ranking, or citation change.",
-    "url": "https://openai.com/index/uber-chatgpt-work-rollout"
   }
 ]
