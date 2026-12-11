@@ -3,7 +3,7 @@
     "since": "2026-10-04T02:58:13.528Z",
     "lastAttempt": "2026-12-11T02:06:45.737Z",
     "lastSuccess": "2026-12-10T08:16:00.739Z",
-    "lastProblem": "claude timed out after 180000ms",
+    "lastProblem": "the Mac was asleep (background wake only)",
     "staleNotified": false
   },
   "digest": {
