@@ -11,5 +11,33 @@
     "category": "ai-surface",
     "why": "Cloudflare AI discovery feature; body truncated, details need verification.",
     "alsoSeenIn": []
+  },
+  {
+    "source": "openai-web-search",
+    "sourceName": "OpenAI — Web search & citation behaviour",
+    "authority": 8,
+    "url": "https://platform.openai.com/docs/guides/tools-web-search",
+    "title": "Documentation changed: OpenAI — Web search & citation behaviour",
+    "published": "2026-12-11T16:48:41.313Z",
+    "isDocChange": true,
+    "dedupeKey": "doc|openai-web-search|65754b714c2697856b780b87164dc49db707cf3a565ac656fd2a15704ae40ab8",
+    "summary": "This documentation page was edited with no announcement.\nADDED:\nTo limit tool calls in one response, set max_tool_calls alongside tools at the top level of your Responses API request .\nAll built-in tools share the limit.\nFor example, with \"max_tool_calls\":\n4 , one call to file search leaves at most three calls to web search.\nIf a task spans multiple responses, track the remaining calls in your application.\nTo estimate web search costs , account for both tool calls and token usage.\nREMOVED:\n(nothing)",
+    "score": 2,
+    "category": "ai-surface",
+    "why": "OpenAI docs: new max_tool_calls cap on web search calls; narrow API change.",
+    "alsoSeenIn": []
+  },
+  {
+    "source": "arxiv-geo",
+    "sourceName": "arXiv — AI search & citation research",
+    "authority": 6,
+    "url": "https://arxiv.org/abs/2602.05205",
+    "title": "Toward Aligning Large Language Model Behavior with Human Citation Preferences",
+    "published": "2026-12-11T05:00:00.000Z",
+    "summary": "arXiv:2602.05205v2 Announce Type: replace Abstract: Most services built on powerful large language models (LLMs) add citations to their outputs to enhance credibility. Recent research has paid increasing attention to the question of which reference documents to link to an output. However, how LLMs recognize cite-worthiness and how this behavior should be controlled remain insufficiently explored. In this study, we focus on what kinds of content LLMs currently tend to flag as cite-worthy and how well that behavior aligns with human preferences. We mainly use assistant responses from real user-LLM interactions, approximating the setting in which citation decisions arise in deployed LLM services. Human annotators mark which individual sentences in each response require citations, and we compare model selections with the human vote distribution across topics and sentence features. In the paragraph setting, model-human agreement varies substantially by topic and feature. At the topic level, casual chat responses rarely require citations according to humans, yet models often mark them as citation-worthy. At the sentence-feature level, subjective language and AI self-disclosure sentences show a similar pattern: humans often do not require citations for them, while models tend to over-assign citations. Furthermore, majority-label SFT and an annotator-distribution variant that retains sentence-level vote ratios both improve citation selection. Our dataset and code are publicly availab…",
+    "score": 2,
+    "category": "research",
+    "why": "Own arXiv study on LLM citation-worthiness; tangential to search citation surfacing.",
+    "alsoSeenIn": []
   }
 ]

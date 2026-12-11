@@ -1,6 +1,13 @@
 [
   {
     "at": "2026-12-11",
+    "source": "arXiv — AI search & citation research",
+    "title": "AutoMind-DCAD: Precise Geometric Question Answering on Engineering Drawings with DXF-Native Geometric Understanding",
+    "why": "Engineering-drawing VQA; no search, citation, or crawling relevance.",
+    "url": "https://arxiv.org/abs/2612.16158"
+  },
+  {
+    "at": "2026-12-11",
     "source": "OpenAI — Web search & citation behaviour",
     "title": "Documentation changed: OpenAI — Web search & citation behaviour",
     "why": "Docs page reworded without announcement; no behaviour change",
@@ -2090,13 +2097,6 @@
     "source": "Perplexity Changelog",
     "title": "Gemini 4 Argon",
     "why": "API model addition in changelog; no search or citation surface.",
-    "url": "https://docs.perplexity.ai/changelog"
-  },
-  {
-    "at": "2026-10-28",
-    "source": "Perplexity Changelog",
-    "title": "NVIDIA Nemotron 3.5 Super",
-    "why": "Third-party model addition in API changelog; no search surface.",
     "url": "https://docs.perplexity.ai/changelog"
   }
 ]
