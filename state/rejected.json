@@ -1,5 +1,68 @@
 [
   {
+    "at": "2026-12-11",
+    "source": "OpenAI — Web search & citation behaviour",
+    "title": "Documentation changed: OpenAI — Web search & citation behaviour",
+    "why": "Docs page reworded without announcement; no behaviour change",
+    "url": "https://platform.openai.com/docs/guides/tools-web-search"
+  },
+  {
+    "at": "2026-12-11",
+    "source": "OpenAI News",
+    "title": "Honoring human rights defenders",
+    "why": "Human rights resources; no search or crawling surface",
+    "url": "https://openai.com/index/honoring-human-rights-defenders"
+  },
+  {
+    "at": "2026-12-11",
+    "source": "Google — The Keyword (Gemini)",
+    "title": "Get more done in Chrome with 3 updates to skills",
+    "why": "Chrome Gemini skills feature; no web search or citation surface",
+    "url": "https://blog.google/products-and-platforms/products/chrome/gemini-chrome-skills-update/"
+  },
+  {
+    "at": "2026-12-11",
+    "source": "Google — The Keyword (AI)",
+    "title": "New updates to SynthID Detector",
+    "why": "SynthID provenance tooling; does not affect content surfacing",
+    "url": "https://blog.google/innovation-and-ai/technology/ai/new-updates-to-synthid-detector/"
+  },
+  {
+    "at": "2026-12-11",
+    "source": "Google — The Keyword (AI)",
+    "title": "Playground is expanding to more countries and languages around the world.",
+    "why": "Playground app expansion; no search or retrieval surface",
+    "url": "https://blog.google/innovation-and-ai/technology/ai/playground-expansion/"
+  },
+  {
+    "at": "2026-12-11",
+    "source": "Google — The Keyword (AI)",
+    "title": "Search Live adds new visual responses for your voice conversations.",
+    "why": "Duplicate of item 1, same Search Live announcement",
+    "url": "https://blog.google/products-and-platforms/products/search/search-live-visual-responses-gemini-4-live/"
+  },
+  {
+    "at": "2026-12-11",
+    "source": "Google — The Keyword (Gemini)",
+    "title": "Hand off more to-dos with new connected apps in Gemini.",
+    "why": "Gemini connected apps; no web search or citation surface",
+    "url": "https://blog.google/innovation-and-ai/products/gemini-app/connected-apps/"
+  },
+  {
+    "at": "2026-12-11",
+    "source": "Google — The Keyword (Gemini)",
+    "title": "Accurate, robust transcription for real-world audio",
+    "why": "Transcription model news; no retrieval or citation surface",
+    "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-transcribe-1/"
+  },
+  {
+    "at": "2026-12-11",
+    "source": "Google — The Keyword (AI)",
+    "title": "Our work with the Farm Bureau to support U.S. farmers",
+    "why": "Farm Bureau partnership; not an AI visibility change",
+    "url": "https://blog.google/innovation-and-ai/infrastructure-and-cloud/global-network/american-farm-bureau-federation-partnership/"
+  },
+  {
     "at": "2026-12-10",
     "source": "arXiv — AI search & citation research",
     "title": "How blind is blind review? Evaluating techniques for deanonymizing reviews",
@@ -2035,68 +2098,5 @@
     "title": "NVIDIA Nemotron 3.5 Super",
     "why": "Third-party model addition in API changelog; no search surface.",
     "url": "https://docs.perplexity.ai/changelog"
-  },
-  {
-    "at": "2026-10-28",
-    "source": "Perplexity Changelog",
-    "title": "xhigh preset output budget raised to 512,000 tokens",
-    "why": "Output token budget change in API; no retrieval or citation impact.",
-    "url": "https://docs.perplexity.ai/changelog"
-  },
-  {
-    "at": "2026-10-28",
-    "source": "Perplexity Changelog",
-    "title": "Decisions API: pplx-decider-v1.2 and pplx-decider-flash-v1.2",
-    "why": "Decisions API model versions; no search, crawling, or citation surface.",
-    "url": "https://docs.perplexity.ai/changelog"
-  },
-  {
-    "at": "2026-10-27",
-    "source": "arXiv — AI search & citation research",
-    "title": "Jointly Modeling Preferences and Imperfect Decision-Making in Large Language Models",
-    "why": "LLM decision-making behavior; no content visibility, crawling, or citation impact",
-    "url": "https://arxiv.org/abs/2610.33651"
-  },
-  {
-    "at": "2026-10-27",
-    "source": "arXiv — AI search & citation research",
-    "title": "Strategic Calibration in LLM Multi-Agent Systems: Audited Pivot Scoring for Truthful Elicitation",
-    "why": "Multi-agent system calibration; internal model behavior, no search surface involved",
-    "url": "https://arxiv.org/abs/2610.33728"
-  },
-  {
-    "at": "2026-10-27",
-    "source": "arXiv — AI search & citation research",
-    "title": "Context Is Not Free: Carbon-Aware LLM Routing for Multi-Turn LLM Web Services across Geo-Distributed Data Centers",
-    "why": "Infrastructure optimization; no impact on crawling, citation, or content discoverability",
-    "url": "https://arxiv.org/abs/2610.35230"
-  },
-  {
-    "at": "2026-10-27",
-    "source": "arXiv — AI search & citation research",
-    "title": "OmicsLM: A Multimodal Large Language Model for Multi-Sample Omics Reasoning",
-    "why": "Specialized domain model capability; no search surface, crawling, or citation policy change",
-    "url": "https://arxiv.org/abs/2605.06728"
-  },
-  {
-    "at": "2026-10-27",
-    "source": "OpenAI News",
-    "title": "Working with academic communities to build scientific understanding",
-    "why": "Academic research release strategy. No crawling, ranking, or citation surface changes.",
-    "url": "https://openai.com/index/building-scientific-understanding-with-academic-communities"
-  },
-  {
-    "at": "2026-10-27",
-    "source": "Google — The Keyword (AI)",
-    "title": "Our newest AI Quest: Mapping the human brain",
-    "why": "Educational content announcement. No AI visibility or search surface impact.",
-    "url": "https://blog.google/products-and-platforms/products/education/ai-quests-polar-peaks/"
-  },
-  {
-    "at": "2026-10-27",
-    "source": "Google — The Keyword (Gemini)",
-    "title": "15 college students share their favorite Gemini features",
-    "why": "User testimonial post. No feature, behavior, or policy change to content visibility.",
-    "url": "https://blog.google/products-and-platforms/products/gemini/college-student-favorite-features/"
   }
 ]

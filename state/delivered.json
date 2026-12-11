@@ -95,7 +95,8 @@
     "eb71a2fe944af3b0d0af818cf335d0d9a38b2af7701b6b3356e2c777033f9ee5": 1796706735181,
     "2a3762d20c75f49e6e7109cac4b4cd7887829ae883825695c219302dee3f99b5": 1796798119737,
     "0ca7298d4ec18bddb092d527d2f8ace9103c7526fe4452a8dee37a13f420a36e": 1796882801408,
-    "c32d0a51e587b22286f55a34643ea29b010d6dfb56f3ceeef2358ee675622654": 1796882801408
+    "c32d0a51e587b22286f55a34643ea29b010d6dfb56f3ceeef2358ee675622654": 1796882801408,
+    "7a78e314e4217dea7cafd3a2cebe6b401c99a9f2b24f79d8bf6d11a1b02b6d5d": 1796960237229
   },
   "urls": {
     "blog.cloudflare.com/accountable-mixed-use-ai-crawlers": 1790683636693,
@@ -176,15 +177,15 @@
     "arxiv.org/abs/2612.05157": 1796706735181,
     "help.openai.com/en/articles/6825453-chatgpt-release-notes": 1796706735181,
     "status.search.google.com/incidents/heo3ha3qq3rnmjqxfw5z": 1796798119737,
-    "developers.google.com/search/blog/2026/12/search-console-api-ai-platforms": 1796882801408
+    "developers.google.com/search/blog/2026/12/search-console-api-ai-platforms": 1796882801408,
+    "blog.google/products-and-platforms/products/search/search-live-visual-responses-gemini-4-live": 1796960237229
   },
   "last": {
-    "subject": "⚡ AEO radar · Breaking · 2 items · Dec 9, 10:06 PM",
-    "at": "2026-12-10T06:06:41.408Z",
+    "subject": "⚡ AEO radar · Breaking · 1 item · Dec 10, 7:36 PM",
+    "at": "2026-12-11T03:37:17.229Z",
     "kind": "breaking alert",
     "headlines": [
-      "Documentation changed: Google — Ranking updates log",
-      "Generative AI performance data and platform properties in the Search Console API"
+      "Search Live adds new visual responses for your voice conversations."
     ]
   }
 }
