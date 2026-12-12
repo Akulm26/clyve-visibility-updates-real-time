@@ -1,6 +1,13 @@
 [
   {
     "at": "2026-12-12",
+    "source": "Perplexity Changelog",
+    "title": "Context API: two new result statuses and a time budget",
+    "why": "Developer API plumbing: result statuses, billing, timeouts. No change to how content is found or cited.",
+    "url": "https://docs.perplexity.ai/changelog"
+  },
+  {
+    "at": "2026-12-12",
     "source": "OpenAI — ChatGPT release notes",
     "title": "ChatGPT for iOS updates: read aloud, file sharing, Cloud tasks",
     "why": "Release notes on shopping, Codex, and app features; no search or crawling change.",
@@ -2091,12 +2098,5 @@
     "title": "Elevated errors affecting the Gmail connector",
     "why": "Gmail connector outage; no web search or crawling surface affected.",
     "url": "https://status.claude.com/incidents/9ftx658xtd5z"
-  },
-  {
-    "at": "2026-10-28",
-    "source": "OpenAI News",
-    "title": "Retell uses OpenAI models to help power 100M monthly calls",
-    "why": "Customer story about voice agent models; no retrieval or citation surface.",
-    "url": "https://openai.com/index/retell-ai"
   }
 ]
