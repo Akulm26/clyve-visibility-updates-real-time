@@ -1,5 +1,12 @@
 [
   {
+    "at": "2026-12-13",
+    "source": "OpenAI — Web search & citation behaviour",
+    "title": "Documentation changed: OpenAI — Web search & citation behaviour",
+    "why": "Developer API migration and model deprecations only; no site-visibility or citation change.",
+    "url": "https://platform.openai.com/docs/guides/tools-web-search"
+  },
+  {
     "at": "2026-12-12",
     "source": "Perplexity Changelog",
     "title": "Context API: two new result statuses and a time budget",
@@ -2091,12 +2098,5 @@
     "title": "GPT-6.1 Sol",
     "why": "Model release notice; no retrieval or citation change.",
     "url": "https://docs.perplexity.ai/changelog"
-  },
-  {
-    "at": "2026-10-28",
-    "source": "Anthropic Status",
-    "title": "Elevated errors affecting the Gmail connector",
-    "why": "Gmail connector outage; no web search or crawling surface affected.",
-    "url": "https://status.claude.com/incidents/9ftx658xtd5z"
   }
 ]
