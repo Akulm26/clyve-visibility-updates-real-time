@@ -1,5 +1,19 @@
 [
   {
+    "at": "2026-12-14",
+    "source": "arXiv — AI search & citation research",
+    "title": "Disentangling Answer Correctness and Evidence Provenance in Retrieval-Augmented Generation for Engineering Standards",
+    "why": "Enterprise RAG citation integrity on internal documents; no public search or AI citation surface.",
+    "url": "https://arxiv.org/abs/2612.17422"
+  },
+  {
+    "at": "2026-12-14",
+    "source": "arXiv — AI search & citation research",
+    "title": "REGENUI-BENCH: Evaluating Elicitation and Revision in Generative Interfaces",
+    "why": "GenUI interface benchmark; no retrieval, citation, or search surface.",
+    "url": "https://arxiv.org/abs/2612.18589"
+  },
+  {
     "at": "2026-12-13",
     "source": "OpenAI — Web search & citation behaviour",
     "title": "Documentation changed: OpenAI — Web search & citation behaviour",
@@ -2083,20 +2097,6 @@
     "source": "Perplexity Changelog",
     "title": "Older models removed from the model docs; GPT-6 Astra and DeepSeek V4 Pro added",
     "why": "Perplexity API model and effort-preset changes; no search or citation impact.",
-    "url": "https://docs.perplexity.ai/changelog"
-  },
-  {
-    "at": "2026-10-28",
-    "source": "arXiv — AI search & citation research",
-    "title": "SpectRAG: Weighted Chunk Graphs for Token-Budgeted Context Selection in Multi-Hop Retrieval-Augmented Generation",
-    "why": "RAG context-selection method for own pipelines; not how AI engines cite web sources.",
-    "url": "https://arxiv.org/abs/2610.36991"
-  },
-  {
-    "at": "2026-10-28",
-    "source": "Perplexity Changelog",
-    "title": "GPT-6.1 Sol",
-    "why": "Model release notice; no retrieval or citation change.",
     "url": "https://docs.perplexity.ai/changelog"
   }
 ]

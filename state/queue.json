@@ -54,5 +54,31 @@
     "category": "ai-surface",
     "why": "OpenAI API web search docs silently changed; recommends gpt-6.3-astra for multi-source questions.",
     "alsoSeenIn": []
+  },
+  {
+    "source": "arxiv-geo",
+    "sourceName": "arXiv — AI search & citation research",
+    "authority": 6,
+    "url": "https://arxiv.org/abs/2612.18447",
+    "title": "Temporal Dynamics of Topical Relevance",
+    "published": "2026-12-14T05:00:00.000Z",
+    "summary": "arXiv:2612.18447v1 Announce Type: new Abstract: Information needs on dynamic topics, which require up-to-date answers, challenge information access systems. Static LLMs and search systems cannot keep pace with rapidly evolving information and relevance. Empirical evidence on temporal changes in relevance and how dynamic topics are handled by search engines is limited. We present a longitudinal study of human relevance assessments for web search results, retrieved for 20 dynamic and 10 stable topics at three points in time. We find that search engine result pages for dynamic topics change substantially more often than those for stable topics: after only one day, an average of 47.5\\% of their results have been replaced. They also differ structurally, for example, only 27\\% contain an AI Overview, compared with 73\\% for stable topics. Human relevance assessments for dynamic topics are likewise less stable: 60\\% of the assessed items change relevance grade at least once and show considerably lower inter-assessor agreement compared to static topics. Finally, synthetic relevance assessments from three LLMs do not reproduce the temporal label changes observed on human assessors, even when the underlying web pages change. Our findings show that relevance judgments for dynamic topics are often not temporally robust and that synthetic assessments do not capture this instability by default. Therefore, special care is required when assessing dynamic information needs.",
+    "score": 3,
+    "category": "measurement",
+    "why": "Original measurement: AI Overview presence and SERP churn for dynamic topics.",
+    "alsoSeenIn": []
+  },
+  {
+    "source": "arxiv-geo",
+    "sourceName": "arXiv — AI search & citation research",
+    "authority": 6,
+    "url": "https://arxiv.org/abs/2602.16942",
+    "title": "SourceBench: Can AI Answers Reference Quality Web Sources?",
+    "published": "2026-12-14T05:00:00.000Z",
+    "summary": "arXiv:2602.16942v2 Announce Type: replace Abstract: Large language models (LLMs) increasingly answer queries by citing web sources, but existing evaluations emphasize answer correctness rather than evidence quality. We introduce SourceBench, a benchmark for measuring the quality of cited web sources across 100 real-world queries spanning informational, factual, argumentative, social, and shopping intents. SourceBench uses an eight-metric framework covering content quality (content relevance, factual accuracy, objectivity) and page-level signals (e.g., freshness, authority/accountability, clarity), and includes a human-labeled dataset with a calibrated LLM-based evaluator that matches expert judgments closely. We evaluate eight LLMs, Google Search, and three AI search tools over 3996 cited sources using SourceBench and conduct further experiments to understand the evaluation results. Overall, our work reveals four key new insights that can guide future research in the direction of GenAI and web search.",
+    "score": 3,
+    "category": "research",
+    "why": "Original benchmark of source quality cited by AI answers and Google Search.",
+    "alsoSeenIn": []
   }
 ]
