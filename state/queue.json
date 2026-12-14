@@ -80,5 +80,20 @@
     "category": "research",
     "why": "Original benchmark of source quality cited by AI answers and Google Search.",
     "alsoSeenIn": []
+  },
+  {
+    "source": "ietf-aipref",
+    "sourceName": "IETF — AI Preferences working group",
+    "authority": 7,
+    "url": "https://datatracker.ietf.org/wg/aipref/documents/",
+    "title": "Documentation changed: IETF — AI Preferences working group",
+    "published": "2026-12-14T16:11:15.108Z",
+    "isDocChange": true,
+    "dedupeKey": "doc|ietf-aipref|6200b06770117857f69bc5cd1a649351b6761b7c170a332f47f31a2d383355f7",
+    "summary": "This documentation page was edited with no announcement.\nADDED:\nProposed Standard Aug 2026 16 pages draft-ietf-aipref-vocab-09 A Vocabulary For Expressing AI Usage Preferences 2026-12-14 New I-D Exists WG Document :\nREMOVED:\nProposed Standard Aug 2026 15 pages draft-ietf-aipref-vocab-08 A Vocabulary For Expressing AI Usage Preferences 2026-09-13 I-D Exists WG Document :",
+    "score": 2,
+    "category": "crawling",
+    "why": "IETF AI-preferences vocab draft bumped to -09; draft only, not yet adopted",
+    "alsoSeenIn": []
   }
 ]
