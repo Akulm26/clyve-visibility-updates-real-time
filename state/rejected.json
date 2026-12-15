@@ -1,5 +1,68 @@
 [
   {
+    "at": "2026-12-15",
+    "source": "OpenAI News",
+    "title": "Is insurance the answer?",
+    "why": "Governance essay on third-party assessment; no search or crawling impact.",
+    "url": "https://openai.com/index/is-insurance-the-answer"
+  },
+  {
+    "at": "2026-12-15",
+    "source": "OpenAI News",
+    "title": "Preserving human understanding in the age of superintelligence",
+    "why": "Alignment philosophy post; no content surfacing impact.",
+    "url": "https://openai.com/index/preserving-human-understanding"
+  },
+  {
+    "at": "2026-12-15",
+    "source": "Google — The Keyword (Gemini)",
+    "title": "Meet the new Gemini agent, built to stay steps ahead",
+    "why": "Gemini agent product launch; no web search or citation surface change stated.",
+    "url": "https://blog.google/innovation-and-ai/products/gemini-app/new-gemini-agent/"
+  },
+  {
+    "at": "2026-12-15",
+    "source": "Google — The Keyword (Gemini)",
+    "title": "The biggest upgrade to Gemini Live yet",
+    "why": "Gemini Live agent upgrade; no search, citation, or crawling change.",
+    "url": "https://blog.google/innovation-and-ai/products/gemini-app/new-gemini-live-agent/"
+  },
+  {
+    "at": "2026-12-15",
+    "source": "Perplexity Changelog",
+    "title": "DeepSeek V4.1 Flash 1214 on the Orchestrator API",
+    "why": "Model availability and pricing for Orchestrator API; no retrieval surface change.",
+    "url": "https://docs.perplexity.ai/changelog"
+  },
+  {
+    "at": "2026-12-15",
+    "source": "Perplexity Changelog",
+    "title": "Decisions API: pplx-decider-flash-v1.2 sunset",
+    "why": "Decisions API model sunset; not related to content discovery or citation.",
+    "url": "https://docs.perplexity.ai/changelog"
+  },
+  {
+    "at": "2026-12-15",
+    "source": "Perplexity Changelog",
+    "title": "Context API: new result statuses and a request time budget",
+    "why": "Developer API status codes and budgets; no site-owner or citation impact.",
+    "url": "https://docs.perplexity.ai/changelog"
+  },
+  {
+    "at": "2026-12-15",
+    "source": "Claude Release Notes",
+    "title": "Claude Platform release notes — December 14, 2026",
+    "why": "Claude Plugins API beta exit; no search, crawling, or citation impact.",
+    "url": "https://platform.claude.com/docs/en/release-notes/overview#plugins-api-out-of-beta"
+  },
+  {
+    "at": "2026-12-15",
+    "source": "OpenAI Status",
+    "title": "Elevated error rates across ChatGPT, Codex",
+    "why": "Resolved incident; all search components returned to operational status.",
+    "url": "https://status.openai.com//incidents/01M9VJT5YX934SDTK57YZT3N62"
+  },
+  {
     "at": "2026-12-14",
     "source": "arXiv — AI search & citation research",
     "title": "Disentangling Answer Correctness and Evidence Provenance in Retrieval-Augmented Generation for Engineering Standards",
@@ -2035,68 +2098,5 @@
     "title": "Dive into new topics with immersive explorations in the Gemini app.",
     "why": "Gemini student-hub feature; no web-search or citation change.",
     "url": "https://blog.google/innovation-and-ai/products/gemini-app/immersive-explorations-student-hub/"
-  },
-  {
-    "at": "2026-10-29",
-    "source": "Google — The Keyword (Gemini)",
-    "title": "Gemini 4 Carbon: our next frontier model",
-    "why": "Model capability launch; no retrieval or citation surface.",
-    "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-4-carbon/"
-  },
-  {
-    "at": "2026-10-29",
-    "source": "Google — The Keyword (Gemini)",
-    "title": "XREAL AURA: Wired XR glasses to watch, work, and play",
-    "why": "Hardware product launch; no search or crawl relevance.",
-    "url": "https://blog.google/products-and-platforms/platforms/android/xreal-aura/"
-  },
-  {
-    "at": "2026-10-29",
-    "source": "Google — The Keyword (Gemini)",
-    "title": "Build and manage Connected Apps in one place",
-    "why": "Duplicate of id 2; rejected.",
-    "url": "https://blog.google/innovation-and-ai/technology/developers-tools/connected-apps-one-place/"
-  },
-  {
-    "at": "2026-10-29",
-    "source": "Reddit Inc. Blog",
-    "title": "Explore More Communities with Reddit’s New Feed Updates",
-    "why": "Reddit feed UX change; not AI search or crawling.",
-    "url": "https://redditinc.com/news/explore-more-communities-with-reddits-new-feed-updates"
-  },
-  {
-    "at": "2026-10-29",
-    "source": "Meta Newsroom",
-    "title": "Meta Partners With Five US Universities to Accelerate Medical and Scientific Breakthroughs",
-    "why": "University partnership and funding; no content surfacing change.",
-    "url": "https://about.fb.com/news/2026/10/meta-partners-with-five-us-universities-to-accelerate-medical-and-scientific-breakthroughs/"
-  },
-  {
-    "at": "2026-10-29",
-    "source": "Anthropic Status",
-    "title": "Elevated errors affecting the Google Calendar connector",
-    "why": "Connector outage; routine status incident, no search surface.",
-    "url": "https://status.claude.com/incidents/phg1y2yh07n2"
-  },
-  {
-    "at": "2026-10-28",
-    "source": "OpenAI News",
-    "title": "Legora is building the agentic operating system for legal work",
-    "why": "Customer story about Legora's own use of OpenAI models; no search, crawling, or citation surface.",
-    "url": "https://openai.com/index/legora-agentic-operating-system-for-legal-work"
-  },
-  {
-    "at": "2026-10-28",
-    "source": "Perplexity Changelog",
-    "title": "Older models removed from docs; GPT-6 Astra and DeepSeek V4 Pro added",
-    "why": "API model list and pricing changes only; no retrieval, citation, or search surface.",
-    "url": "https://docs.perplexity.ai/changelog"
-  },
-  {
-    "at": "2026-10-28",
-    "source": "Perplexity Changelog",
-    "title": "Older models removed from the model docs; GPT-6 Astra and DeepSeek V4 Pro added",
-    "why": "Perplexity API model and effort-preset changes; no search or citation impact.",
-    "url": "https://docs.perplexity.ai/changelog"
   }
 ]

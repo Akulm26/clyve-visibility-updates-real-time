@@ -96,7 +96,16 @@
     "2a3762d20c75f49e6e7109cac4b4cd7887829ae883825695c219302dee3f99b5": 1796798119737,
     "0ca7298d4ec18bddb092d527d2f8ace9103c7526fe4452a8dee37a13f420a36e": 1796882801408,
     "c32d0a51e587b22286f55a34643ea29b010d6dfb56f3ceeef2358ee675622654": 1796882801408,
-    "7a78e314e4217dea7cafd3a2cebe6b401c99a9f2b24f79d8bf6d11a1b02b6d5d": 1796960237229
+    "7a78e314e4217dea7cafd3a2cebe6b401c99a9f2b24f79d8bf6d11a1b02b6d5d": 1796960237229,
+    "b45d7828295dad66179228dcd376477e0cc605b3442c617fb9009cd54bb06677": 1797309291831,
+    "bf41099b9952cabd2ca6ed558395fe2f06730d5a3f91c9aed48cf900373cfcaa": 1797309338729,
+    "a2110acc753000f98b46265c8fbaf2894b66d9690bc442c8231cead3b3d24710": 1797309338729,
+    "0187cf292f8b1d2adb4891f414c9e1f8f07b47ad303bb1e8a5d1b452f110a60a": 1797309338729,
+    "d691b4daf7a155be706abff31d2b9ccf5b7f0be8130fdcb346eca9d12a35ed56": 1797309338729,
+    "35b49f1ed0ee03eab546af4e4fd20bdf55d8519ec2f96eba9cda8d0dfeec6665": 1797309338729,
+    "e96d051c0af733283a11d242891fdc942a474ffb282aaa6df3b3f6877fce4c03": 1797309338729,
+    "ed38327cf7d5a3da84338ed733586a8632da3e995574ed7611e9d89ecf06ae71": 1797309338729,
+    "2b44b92715703ee387cd28653b1979fd2283b58e8f8068452cd5e5de88ca88df": 1797309338729
   },
   "urls": {
     "blog.cloudflare.com/accountable-mixed-use-ai-crawlers": 1790683636693,
@@ -178,14 +187,25 @@
     "help.openai.com/en/articles/6825453-chatgpt-release-notes": 1796706735181,
     "status.search.google.com/incidents/heo3ha3qq3rnmjqxfw5z": 1796798119737,
     "developers.google.com/search/blog/2026/12/search-console-api-ai-platforms": 1796882801408,
-    "blog.google/products-and-platforms/products/search/search-live-visual-responses-gemini-4-live": 1796960237229
+    "blog.google/products-and-platforms/products/search/search-live-visual-responses-gemini-4-live": 1796960237229,
+    "blog.cloudflare.com/ai-discovery": 1797309338729,
+    "arxiv.org/abs/2612.18447": 1797309338729,
+    "arxiv.org/abs/2602.16942": 1797309338729,
+    "arxiv.org/abs/2602.05205": 1797309338729
   },
   "last": {
-    "subject": "⚡ AEO radar · Breaking · 1 item · Dec 10, 7:36 PM",
-    "at": "2026-12-11T03:37:17.229Z",
-    "kind": "breaking alert",
+    "subject": "AEO radar · Weekly digest · week of December 14, 2026",
+    "at": "2026-12-15T04:35:38.729Z",
+    "kind": "weekly digest",
     "headlines": [
-      "Search Live adds new visual responses for your voice conversations."
+      "Making sites using Cloudflare easier to find",
+      "Temporal Dynamics of Topical Relevance",
+      "SourceBench: Can AI Answers Reference Quality Web Sources?",
+      "Documentation changed: OpenAI — Web search & citation behaviour",
+      "Documentation changed: OpenAI — Web search & citation behaviour",
+      "Documentation changed: OpenAI — Web search & citation behaviour",
+      "Documentation changed: IETF — AI Preferences working group",
+      "Toward Aligning Large Language Model Behavior with Human Citation Preferences"
     ]
   }
 }
