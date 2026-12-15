@@ -1,6 +1,13 @@
 [
   {
     "at": "2026-12-15",
+    "source": "Perplexity Changelog",
+    "title": "high effort level now uses Code Mode",
+    "why": "Developer API tool-mode change; no site visibility, crawling, or citation impact.",
+    "url": "https://docs.perplexity.ai/changelog"
+  },
+  {
+    "at": "2026-12-15",
     "source": "OpenAI News",
     "title": "Is insurance the answer?",
     "why": "Governance essay on third-party assessment; no search or crawling impact.",
@@ -2091,12 +2098,5 @@
     "title": "Ai For Science Expands Foundations Research Institutions",
     "why": "Free research credits program; no content surfacing change.",
     "url": "https://www.anthropic.com/news/ai-for-science-expands-foundations-research-institutions"
-  },
-  {
-    "at": "2026-10-29",
-    "source": "Google — The Keyword (Gemini)",
-    "title": "Dive into new topics with immersive explorations in the Gemini app.",
-    "why": "Gemini student-hub feature; no web-search or citation change.",
-    "url": "https://blog.google/innovation-and-ai/products/gemini-app/immersive-explorations-student-hub/"
   }
 ]
