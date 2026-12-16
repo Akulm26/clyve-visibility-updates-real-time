@@ -1,1 +1,43 @@
-[]
+[
+  {
+    "source": "arxiv-geo",
+    "sourceName": "arXiv — AI search & citation research",
+    "authority": 6,
+    "url": "https://arxiv.org/abs/2612.22548",
+    "title": "Query Trees: A Measurement Theory for Auditing Brands in Generative Answers",
+    "published": "2026-12-15T05:00:00.000Z",
+    "summary": "arXiv:2612.22548v1 Announce Type: new Abstract: Brands are now audited by asking generative engines questions and counting which names the answers contain, but such audits lack a structure that says which questions to ask, which may be treated as the same question, and at which level of aggregation a number can be trusted. We propose the query tree for this purpose: semantic business levels at the top, data-driven facet levels below them, and groups of interchangeable phrasings at the leaves, together with its measurement theory. Phrasings are compared by the distance between their expected answer profiles; by an exact identity, this distance measures how much more two phrasings' answers disagree than reruns of one phrasing do, which yields a rerun-calibrated tolerance. A query group is a set of phrasings within this tolerance on every monitored engine, hosted by one tree node. Within a group every Lipschitz KPI agrees to within the tolerance and every sufficiently clear optimisation decision is the same; complete linkage computes such groups, while the minimum-cardinality version is NP-hard. The tree is a laminar family: placement is unique when edges are subsumptions and siblings exclusive, multi-intent phrasings are placed by the entity type they ask for, orthogonal facets belong in tags, KPIs roll up without residual, repetitions cannot push a group's error below a between-phrasing floor, demand-weighted precision never decreases towards the root, and the value of a split…",
+    "score": 2,
+    "category": "measurement",
+    "why": "Preprint measurement theory for auditing brand mentions in generative answers.",
+    "alsoSeenIn": []
+  },
+  {
+    "source": "ms-copilot-web-access",
+    "sourceName": "Microsoft — How Copilot accesses the public web",
+    "authority": 8,
+    "url": "https://learn.microsoft.com/en-us/microsoft-365/copilot/manage-public-web-access",
+    "title": "Documentation changed: Microsoft — How Copilot accesses the public web",
+    "published": "2026-12-16T03:19:00.841Z",
+    "isDocChange": true,
+    "dedupeKey": "doc|ms-copilot-web-access|dff18575d80f3c3ef8a6e1edf7e4801ce7bffbfef9c6cac8e0f63fd1dd4270d1",
+    "summary": "This documentation page was edited with no announcement.\nADDED:\nAlso, if both web search and the BrowsingEnabled policy are enabled, users can open links from Copilot responses and search for websites in the browsing pane within the Microsoft Copilot app.\nAdditional resources Last updated on 2026-12-15\nREMOVED:\nAdditional resources Last updated on 2026-11-03",
+    "score": 2,
+    "category": "ai-surface",
+    "why": "Unannounced Copilot doc edit: links open in browsing pane when enabled.",
+    "alsoSeenIn": []
+  },
+  {
+    "source": "arxiv-geo",
+    "sourceName": "arXiv — AI search & citation research",
+    "authority": 6,
+    "url": "https://arxiv.org/abs/2612.20318",
+    "title": "What Does an AI Visibility Score Measure? Separating the Brand from the Noise in GEO",
+    "published": "2026-12-15T05:00:00.000Z",
+    "summary": "arXiv:2612.20318v1 Announce Type: new Abstract: AI visibility tools report how often ChatGPT, Claude or Gemini names a brand when buyers ask about its category, usually as a score that moves from week to week. Our earlier study, GEO at Scale (arXiv:2606.20065), measured 102,025 such answers from five AI engines and found global brands named in 73% of unbranded answers and niche brands in 11%. Here we ask how much of a visibility score is real. We tested Ranqo's own tracker on Claude in an experiment whose analysis was fixed before any answer came in: 2,016 answers to 96 buyer questions in 12 categories, each checked for its category's 30 brands (60,480 brand checks in all), under seven tracker setups over three days. About half of the variation in whether an answer names a brand comes from the brand itself (51.4%). Another 29.6% comes from how the brand fits the particular questions on the list, and the day of the run adds only 3.0%. With 20 questions, a brand named in 20 to 40% of answers has to move about 18.1 points before the change is real, and about 30.6 points if the question list changed, so two tools with different lists can disagree by that much about a brand that has not changed. Adding questions buys more precision than repeating them. We found no evidence that web search helps little-known brands more than famous ones ($p = 0.137$). The tracker's own settings matter: moving from Claude Sonnet 5 to Sonnet 5.5 reordered brands more than a rerun did (Kendall's $\\tau…",
+    "score": 3,
+    "category": "measurement",
+    "why": "Original brand-visibility measurement; quantifies noise in AI visibility scores.",
+    "alsoSeenIn": []
+  }
+]

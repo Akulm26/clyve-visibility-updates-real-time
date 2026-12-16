@@ -1,5 +1,68 @@
 [
   {
+    "at": "2026-12-16",
+    "source": "arXiv — AI search & citation research",
+    "title": "Narratives as Guidance Paths: Interest Elicitation for Proactive Recommendation",
+    "why": "Recommendation paradigm; no AI search, citation, or crawl surface.",
+    "url": "https://arxiv.org/abs/2612.19667"
+  },
+  {
+    "at": "2026-12-16",
+    "source": "Google — The Keyword (Gemini)",
+    "title": "Gemini Decision 2: A frontier decision model",
+    "why": "Model/API launch; no search, retrieval, or citation surface.",
+    "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-decision-2/"
+  },
+  {
+    "at": "2026-12-16",
+    "source": "Google — The Keyword (AI)",
+    "title": "A more helpful creative agent in Google Flow",
+    "why": "Video creation agent; no search or citation surface.",
+    "url": "https://blog.google/innovation-and-ai/models-and-research/google-labs/google-flow-agent-preview/"
+  },
+  {
+    "at": "2026-12-16",
+    "source": "Google — The Keyword (Gemini)",
+    "title": "A more helpful creative agent in Google Flow",
+    "why": "Duplicate of id 4.",
+    "url": "https://blog.google/innovation-and-ai/models-and-research/google-labs/google-flow-agent-preview/"
+  },
+  {
+    "at": "2026-12-16",
+    "source": "Google — The Keyword (AI)",
+    "title": "How Gemini 4 is helping scientists accelerate their research",
+    "why": "Science-discovery model showcase; no search or citation surface.",
+    "url": "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/gemini-4-accelerating-science/"
+  },
+  {
+    "at": "2026-12-16",
+    "source": "Google — The Keyword (Gemini)",
+    "title": "How Gemini 4 is helping scientists accelerate their research",
+    "why": "Duplicate of id 6.",
+    "url": "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/gemini-4-accelerating-science/"
+  },
+  {
+    "at": "2026-12-16",
+    "source": "Google — The Keyword (AI)",
+    "title": "How scientists really use AI, according to new data",
+    "why": "Scientist AI-usage study; no search, crawl, or citation surface.",
+    "url": "https://blog.google/innovation-and-ai/technology/ai/ai-science-research-december-2026/"
+  },
+  {
+    "at": "2026-12-16",
+    "source": "Google — The Keyword (Gemini)",
+    "title": "How scientists really use AI, according to new data",
+    "why": "Duplicate of id 8.",
+    "url": "https://blog.google/innovation-and-ai/technology/ai/ai-science-research-december-2026/"
+  },
+  {
+    "at": "2026-12-16",
+    "source": "Google — The Keyword (AI)",
+    "title": "3 things we learned from 60 million AI interactions",
+    "why": "Workforce usage data; no search or citation surface.",
+    "url": "https://blog.google/innovation-and-ai/technology/ai/ai-economy-atlas-december-2026/"
+  },
+  {
     "at": "2026-12-15",
     "source": "Perplexity Changelog",
     "title": "high effort level now uses Code Mode",
@@ -2035,68 +2098,5 @@
     "title": "Elevated errors with search in Dots, ChatGPT Work, and certain ChatGPT thinking experiences",
     "why": "Resolved routine incident; no crawl or search degradation site owners would notice",
     "url": "https://status.openai.com//incidents/01M6754SR14HCQ3E9FX426E2N7"
-  },
-  {
-    "at": "2026-10-31",
-    "source": "arXiv — AI search & citation research",
-    "title": "Executable Schema Contracts: From Automatic Ingestion to Multi-Source Retrieval",
-    "why": "Enterprise knowledge-graph and schema system; no web visibility or citation surface",
-    "url": "https://arxiv.org/abs/2606.05415"
-  },
-  {
-    "at": "2026-10-30",
-    "source": "Microsoft — How Copilot accesses the public web",
-    "title": "Documentation changed: Microsoft — How Copilot accesses the public web",
-    "why": "Copilot web-search data-handling doc covers privacy of query data, not content surfacing.",
-    "url": "https://learn.microsoft.com/en-us/microsoft-365/copilot/manage-public-web-access"
-  },
-  {
-    "at": "2026-10-30",
-    "source": "Google — The Keyword (Gemini)",
-    "title": "You can now generate, preview, and edit documents, PDFs, presentations, spreadsheets, and more directly in Gemini.",
-    "why": "Gemini file generation and editing feature; no search or crawl surface.",
-    "url": "https://blog.google/innovation-and-ai/products/gemini-app/edit-files-directly/"
-  },
-  {
-    "at": "2026-10-30",
-    "source": "Google — The Keyword (Gemini)",
-    "title": "How to use Gemini to update your resume",
-    "why": "Gemini resume-writing tip; no search or citation relevance.",
-    "url": "https://blog.google/innovation-and-ai/products/gemini-app/update-resume-with-gemini/"
-  },
-  {
-    "at": "2026-10-30",
-    "source": "Meta Newsroom",
-    "title": "The Future Is for Everyone: Meta and CNIB Partner to Support Canadians Who Are Blind, Deafblind or Have Low Vision",
-    "why": "Meta accessibility partnership with CNIB; not AI visibility.",
-    "url": "https://about.fb.com/news/2026/10/the-future-is-for-everyone-meta-and-cnib-partner-to-support-canadians-who-are-blind-deafblind-or-have-low-vision/"
-  },
-  {
-    "at": "2026-10-29",
-    "source": "OpenAI News",
-    "title": "OpenAI and ServiceNow expand partnership across enterprise workflows",
-    "why": "Enterprise partnership announcement; no search, crawl, or citation surface.",
-    "url": "https://openai.com/index/openai-servicenow-partnership-expansion"
-  },
-  {
-    "at": "2026-10-29",
-    "source": "OpenAI News",
-    "title": "Legora is building the agentic operating system for legal work",
-    "why": "Customer case study; no AI visibility impact.",
-    "url": "https://openai.com/index/legora"
-  },
-  {
-    "at": "2026-10-29",
-    "source": "Google — The Keyword (Search)",
-    "title": "Build and manage Connected Apps in one place",
-    "why": "Developer connected-apps platform; no search or crawl change.",
-    "url": "https://blog.google/innovation-and-ai/technology/developers-tools/connected-apps-one-place/"
-  },
-  {
-    "at": "2026-10-29",
-    "source": "Anthropic News",
-    "title": "Ai For Science Expands Foundations Research Institutions",
-    "why": "Free research credits program; no content surfacing change.",
-    "url": "https://www.anthropic.com/news/ai-for-science-expands-foundations-research-institutions"
   }
 ]
