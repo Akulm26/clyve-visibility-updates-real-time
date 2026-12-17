@@ -1,6 +1,13 @@
 [
   {
     "at": "2026-12-17",
+    "source": "Perplexity Changelog",
+    "title": "Guardian 1 Decider on the Decisions API",
+    "why": "Security decision model API pricing; no search, crawling, or citation surface involved.",
+    "url": "https://docs.perplexity.ai/changelog"
+  },
+  {
+    "at": "2026-12-17",
     "source": "OpenAI News",
     "title": "How Deutsche Telekom turns conversation into connection",
     "why": "Customer story; no retrieval, citation, or crawling change.",
@@ -2091,12 +2098,5 @@
     "title": "Heimstaden is changing residential real estate management with AI",
     "why": "Customer story on property management; no search or citation relevance.",
     "url": "https://openai.com/index/heimstaden"
-  },
-  {
-    "at": "2026-11-04",
-    "source": "OpenAI News",
-    "title": "Rewarding defenders with bigger bug bounties",
-    "why": "Security bug bounty payouts; no search or crawling impact.",
-    "url": "https://openai.com/index/rewarding-defenders-with-bigger-bug-bounties"
   }
 ]
