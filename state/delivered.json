@@ -105,7 +105,9 @@
     "35b49f1ed0ee03eab546af4e4fd20bdf55d8519ec2f96eba9cda8d0dfeec6665": 1797309338729,
     "e96d051c0af733283a11d242891fdc942a474ffb282aaa6df3b3f6877fce4c03": 1797309338729,
     "ed38327cf7d5a3da84338ed733586a8632da3e995574ed7611e9d89ecf06ae71": 1797309338729,
-    "2b44b92715703ee387cd28653b1979fd2283b58e8f8068452cd5e5de88ca88df": 1797309338729
+    "2b44b92715703ee387cd28653b1979fd2283b58e8f8068452cd5e5de88ca88df": 1797309338729,
+    "61d830a0bb176e934ff4887bd02fc1243651ef171b6f170a0aea6ea15db7d684": 1797488956019,
+    "96f8bf6d33fdb01cfa8b63840bbfbc15fd3a175f4475289fb1ef9901fb16dad6": 1797488956019
   },
   "urls": {
     "blog.cloudflare.com/accountable-mixed-use-ai-crawlers": 1790683636693,
@@ -191,21 +193,16 @@
     "blog.cloudflare.com/ai-discovery": 1797309338729,
     "arxiv.org/abs/2612.18447": 1797309338729,
     "arxiv.org/abs/2602.16942": 1797309338729,
-    "arxiv.org/abs/2602.05205": 1797309338729
+    "arxiv.org/abs/2602.05205": 1797309338729,
+    "status.search.google.com/incidents/fu879n8nogsgvaqh2dqp": 1797488956019
   },
   "last": {
-    "subject": "AEO radar · Weekly digest · week of December 14, 2026",
-    "at": "2026-12-15T04:35:38.729Z",
-    "kind": "weekly digest",
+    "subject": "⚡ AEO radar · Breaking · 2 items · Dec 16, 10:28 PM",
+    "at": "2026-12-17T06:29:16.019Z",
+    "kind": "breaking alert",
     "headlines": [
-      "Making sites using Cloudflare easier to find",
-      "Temporal Dynamics of Topical Relevance",
-      "SourceBench: Can AI Answers Reference Quality Web Sources?",
-      "Documentation changed: OpenAI — Web search & citation behaviour",
-      "Documentation changed: OpenAI — Web search & citation behaviour",
-      "Documentation changed: OpenAI — Web search & citation behaviour",
-      "Documentation changed: IETF — AI Preferences working group",
-      "Toward Aligning Large Language Model Behavior with Human Citation Preferences"
+      "Documentation changed: Google — Ranking updates log",
+      "Google Search: January 2027 core update"
     ]
   }
 }

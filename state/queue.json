@@ -39,5 +39,48 @@
     "category": "measurement",
     "why": "Original brand-visibility measurement; quantifies noise in AI visibility scores.",
     "alsoSeenIn": []
+  },
+  {
+    "source": "ms-copilot-web-access",
+    "sourceName": "Microsoft — How Copilot accesses the public web",
+    "authority": 8,
+    "url": "https://learn.microsoft.com/en-us/microsoft-365/copilot/manage-public-web-access",
+    "title": "Documentation changed: Microsoft — How Copilot accesses the public web",
+    "published": "2026-12-17T06:27:17.410Z",
+    "isDocChange": true,
+    "dedupeKey": "doc|ms-copilot-web-access|db20f327c63443f7633d456870841a086eda1efcc722703ab1218cb795fa0f6a",
+    "summary": "This documentation page was edited with no announcement.\nADDED:\nhttps://learn.microsoft.com/llms.txt Table of contents Exit editor mode Ask Learn Ask Learn Reading mode Table of contents Read in English Add Add to Plans Copy Markdown Print Note Access to this page requires authorization.\nREMOVED:\nTable of contents Exit editor mode Ask Learn Ask Learn Reading mode Table of contents Read in English Add Add to Plans Copy Markdown Print Note Access to this page requires authorization.",
+    "score": 2,
+    "category": "crawling",
+    "why": "Copilot web-access doc adds llms.txt link; no behaviour change stated.",
+    "alsoSeenIn": [
+      "Microsoft — Public websites in Copilot generative answers"
+    ]
+  },
+  {
+    "source": "cloudflare-ai",
+    "sourceName": "Cloudflare Blog (AI)",
+    "authority": 7,
+    "url": "https://blog.cloudflare.com/crawler-waste-freshness/",
+    "title": "So much crawling goes to waste. We looked at how to make it smarter.",
+    "published": "2026-12-16T14:00:00.000Z",
+    "summary": "Blog AI AI Search Bots +1 Show 1 more tags 4 Tags Show 4 tags Post Tags AI AI Search Bots Crawlers All tags Matching tags No tags found 1.1.1.1 2FA Abuse Access Access Control Lists (ACLs) Accessibility Account Takeover Acquisitions Addressing Advanced Certificate Manager Advanced DDoS Advertising Aegis AEO Africa Afroflare Agent Cloud Agent Development Lifecycle Agent Readiness Agents Agents Week Agents Week 2026 AI AI Bots AI Gateway AI Search AI WAF AI Week AI-SPM Alertmanager Always Online AMD AMP Analytics Anonymous Anti Malware Anycast API API Gateway API Security API Shield APJC Apple Application Security Application Services Area 1 Security Argo Smart Routing ASCII Asia Athenian Project Atlassian Attacks Audit Logs Austin Australia Authentication Authy Auto Rag Automatic HTTPS Automatic Platform Optimization Automation AutoMinify Awards AWS Baidu Bandwidth Alliance Bandwidth Costs Best Practices Beta Better Internet BGP Billing Birthday Week Black Friday Blackbird Bot Fight Mode Bot Management Botnet Bots BPF Brand Brand Protection Brazil Browser Insights Browser Rendering Browser Run Bug Bounty Bugs BYOIP Cache Cache Purge Cache Reserve Cache Rules California Canada Cap'n Proto CAPTCHA Careers CASB Categories CDN CDNJS Certificate Authority Certificate Pinning Certificate Transparency Certification CFSSL Challenge Page ChatGPT China China Network Christmas Chrome CIO Week CISA Claire CLI ClickHouse Clientless Clientless Web Isolation Cloud Connector Cloud Email Secur…",
+    "score": 3,
+    "category": "crawling",
+    "why": "Cloudflare analysis of wasted AI crawling and crawl-efficiency approach.",
+    "alsoSeenIn": []
+  },
+  {
+    "source": "cloudflare-ai",
+    "sourceName": "Cloudflare Blog (AI)",
+    "authority": 7,
+    "url": "https://blog.cloudflare.com/radar-2026-year-in-review/",
+    "title": "A year in milliseconds: 2026 Radar Year in Review",
+    "published": "2026-12-16T14:01:07.000Z",
+    "summary": "Bots became the majority of HTML requests, a World Cup final moved global traffic, Starlink reached remote corners of the map, and the Internet got more secure. Here's what Cloudflare Radar saw in 2026.",
+    "score": 3,
+    "category": "measurement",
+    "why": "Cloudflare network data: bots now majority of HTML requests.",
+    "alsoSeenIn": []
   }
 ]

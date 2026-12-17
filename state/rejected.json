@@ -1,5 +1,75 @@
 [
   {
+    "at": "2026-12-17",
+    "source": "OpenAI News",
+    "title": "How Deutsche Telekom turns conversation into connection",
+    "why": "Customer story; no retrieval, citation, or crawling change.",
+    "url": "https://openai.com/business/customer-stories/deutsche-telekom-iaw"
+  },
+  {
+    "at": "2026-12-17",
+    "source": "Microsoft — Public websites in Copilot generative answers",
+    "title": "Documentation changed: Microsoft — Public websites in Copilot generative answers",
+    "why": "Duplicate of id 4 llms.txt doc edit.",
+    "url": "https://learn.microsoft.com/en-us/microsoft-copilot-studio/guidance/generative-ai-public-websites"
+  },
+  {
+    "at": "2026-12-17",
+    "source": "Google — The Keyword (Gemini)",
+    "title": "Pushing the frontier of natural conversations with Gemini Live 1 and Gemini Live Duplex 1",
+    "why": "Gemini model launch; no search or citation surface.",
+    "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-live-duplex-1/"
+  },
+  {
+    "at": "2026-12-17",
+    "source": "Google — The Keyword (AI)",
+    "title": "Advancing frontier cyber defense with Gemini Titanium",
+    "why": "Cyber-defense model launch; no search surface.",
+    "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-titanium-frontier-cyber-defense/"
+  },
+  {
+    "at": "2026-12-17",
+    "source": "Google — The Keyword (Gemini)",
+    "title": "Advancing frontier cyber defense with Gemini Titanium",
+    "why": "Duplicate of id 7 announcement.",
+    "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-titanium-frontier-cyber-defense/"
+  },
+  {
+    "at": "2026-12-17",
+    "source": "Perplexity Changelog",
+    "title": "List prices for DeepSeek V4.1 Flash and GLM 5.3 Flash on the Orchestrator API",
+    "why": "API list pricing change; no retrieval or citation surface.",
+    "url": "https://docs.perplexity.ai/changelog"
+  },
+  {
+    "at": "2026-12-17",
+    "source": "Perplexity Changelog",
+    "title": "Orchestrator API: default output limit for perplexity/ models is 32,000 tokens",
+    "why": "API default output token limit; no retrieval surface.",
+    "url": "https://docs.perplexity.ai/changelog"
+  },
+  {
+    "at": "2026-12-17",
+    "source": "Perplexity Changelog",
+    "title": "Decisions API image limit is 8 on three models",
+    "why": "Decisions API image limit; no search or citation surface.",
+    "url": "https://docs.perplexity.ai/changelog"
+  },
+  {
+    "at": "2026-12-17",
+    "source": "Perplexity Changelog",
+    "title": "Perplexity Hydra 1 Flash on the Agent API and Orchestrator API",
+    "why": "Model availability on APIs; no retrieval change documented.",
+    "url": "https://docs.perplexity.ai/changelog"
+  },
+  {
+    "at": "2026-12-17",
+    "source": "Perplexity Changelog",
+    "title": "Decisions requests in the Batch API",
+    "why": "Batch API for Decisions requests; no search or citation surface.",
+    "url": "https://docs.perplexity.ai/changelog"
+  },
+  {
     "at": "2026-12-16",
     "source": "arXiv — AI search & citation research",
     "title": "Narratives as Guidance Paths: Interest Elicitation for Proactive Recommendation",
@@ -2028,75 +2098,5 @@
     "title": "Rewarding defenders with bigger bug bounties",
     "why": "Security bug bounty payouts; no search or crawling impact.",
     "url": "https://openai.com/index/rewarding-defenders-with-bigger-bug-bounties"
-  },
-  {
-    "at": "2026-11-04",
-    "source": "OpenAI — ChatGPT release notes",
-    "title": "GPT-6 Rosalind Research for life sciences",
-    "why": "Enterprise life-sciences model access; no web search or citation surface.",
-    "url": "https://help.openai.com/en/articles/20001193-gpt-rosalind-for-life-sciences-research"
-  },
-  {
-    "at": "2026-11-04",
-    "source": "Microsoft — How Copilot accesses the public web",
-    "title": "Documentation changed: Microsoft — How Copilot accesses the public web",
-    "why": "Copilot web-access page changed only in last-updated date; no substance.",
-    "url": "https://learn.microsoft.com/en-us/microsoft-365/copilot/manage-public-web-access"
-  },
-  {
-    "at": "2026-11-04",
-    "source": "Reddit Inc. Blog",
-    "title": "We Are Testing Ad Placements in Reddit Search Pages",
-    "why": "Reddit ad testing in search; advertising, not AI content surfacing.",
-    "url": "https://redditinc.com/news/we-are-testing-ad-placements-in-reddit-search-pages"
-  },
-  {
-    "at": "2026-11-04",
-    "source": "Google — The Keyword (AI)",
-    "title": "The latest AI news we announced in October 2026",
-    "why": "Monthly Google AI news recap; roundup, not a primary change announcement.",
-    "url": "https://blog.google/innovation-and-ai/technology/ai/google-ai-updates-october-2026/"
-  },
-  {
-    "at": "2026-11-04",
-    "source": "Google — The Keyword (Gemini)",
-    "title": "The latest AI news we announced in October 2026",
-    "why": "Duplicate of the Google October AI recap; roundup only.",
-    "url": "https://blog.google/innovation-and-ai/technology/ai/google-ai-updates-october-2026/"
-  },
-  {
-    "at": "2026-11-04",
-    "source": "Perplexity Changelog",
-    "title": "Analytics API: credit-usage response update",
-    "why": "Perplexity analytics API credit-usage change; no search or citation impact.",
-    "url": "https://docs.perplexity.ai/changelog"
-  },
-  {
-    "at": "2026-10-31",
-    "source": "Google — Common crawlers (Google-Extended etc.)",
-    "title": "Documentation changed: Google — Common crawlers (Google-Extended etc.)",
-    "why": "Same AIPREF training-control event as id 4; covered by primary blog",
-    "url": "https://developers.google.com/search/docs/crawling-indexing/google-common-crawlers?hl=en"
-  },
-  {
-    "at": "2026-10-31",
-    "source": "arXiv — AI search & citation research",
-    "title": "Attribution Gradients: Incrementally Unfolding Citations for Critical Examination of Attributed AI Answers",
-    "why": "HCI interface study on citation reading; no change to AI retrieval or citation behavior",
-    "url": "https://arxiv.org/abs/2510.00361"
-  },
-  {
-    "at": "2026-10-31",
-    "source": "IETF — AI Preferences working group",
-    "title": "Documentation changed: IETF — AI Preferences working group",
-    "why": "Only lists IETF drafts; no product behavior or site-facing change",
-    "url": "https://datatracker.ietf.org/wg/aipref/documents/"
-  },
-  {
-    "at": "2026-10-31",
-    "source": "OpenAI Status",
-    "title": "Elevated errors with search in Dots, ChatGPT Work, and certain ChatGPT thinking experiences",
-    "why": "Resolved routine incident; no crawl or search degradation site owners would notice",
-    "url": "https://status.openai.com//incidents/01M6754SR14HCQ3E9FX426E2N7"
   }
 ]
