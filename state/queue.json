@@ -82,5 +82,33 @@
     "category": "measurement",
     "why": "Cloudflare network data: bots now majority of HTML requests.",
     "alsoSeenIn": []
+  },
+  {
+    "source": "openai-web-search",
+    "sourceName": "OpenAI — Web search & citation behaviour",
+    "authority": 8,
+    "url": "https://platform.openai.com/docs/guides/tools-web-search",
+    "title": "Documentation changed: OpenAI — Web search & citation behaviour",
+    "published": "2026-12-18T06:38:29.116Z",
+    "isDocChange": true,
+    "dedupeKey": "doc|openai-web-search|0f33b39094b8fae8eb3c17af723680fd9412bbdde7d9245521bbfa135d6e5a68",
+    "summary": "This documentation page was edited with no announcement.\nADDED:\n\"web_search\" , search_content_types:\nREMOVED:\n\"web_search\" , // @ts-expect-error The published SDK omits the documented image-search options.",
+    "score": 2,
+    "category": "ai-surface",
+    "why": "OpenAI's own web search docs edited silently; image search options changed.",
+    "alsoSeenIn": []
+  },
+  {
+    "source": "reddit-inc",
+    "sourceName": "Reddit Inc. Blog",
+    "authority": 8,
+    "url": "https://redditinc.com/news/data-licensing-update",
+    "title": "Data Licensing Update",
+    "published": "2026-12-17T21:30:21.000Z",
+    "summary": "<div class=\"hs-featured-image-wrapper\"> <a href=\"https://redditinc.com/news/data-licensing-update?hsLang=en\" title=\"\" class=\"hs-featured-image-link\"> <img src=\"https://redditinc.com/hubfs/BlogHeader_Icons_004@2x.png\" alt=\"Data Licensing Update\" class=\"hs-featured-image\" style=\"width:auto !important; max-width:50%; float:left; margin:0 15px 15px 0;\"> </a> </div> <p>As we come towards the end of the year, we've gotten some questions about our data partnership with Google, so we’re sharing a quick update.&nbsp;<br><br>We're about to enter a final 120-day period under the existing agreement. The terms of the agreement remain in effect during that window, and Google will continue to pay Reddit.<br><br>Reddit and Google have been partners for many years across many areas, and our conversations are ongoing.</p>",
+    "score": 3,
+    "category": "policy",
+    "why": "Reddit says Google data deal enters final 120-day window; licensing direction signal.",
+    "alsoSeenIn": []
   }
 ]

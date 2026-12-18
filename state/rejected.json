@@ -1,5 +1,75 @@
 [
   {
+    "at": "2026-12-18",
+    "source": "arXiv — AI search & citation research",
+    "title": "LR-AI: Evaluating an End-to-End LLM Pipeline from Search to Reading List for Systematic Reviews",
+    "why": "LLM pipeline for systematic reviews; no web search or citation surface.",
+    "url": "https://arxiv.org/abs/2612.27586"
+  },
+  {
+    "at": "2026-12-18",
+    "source": "Google — The Keyword (Search)",
+    "title": "Try the new Google Finance app on iOS for real-time market data and instant insights.",
+    "why": "Google Finance iOS app launch; no search or AI visibility impact.",
+    "url": "https://blog.google/products-and-platforms/products/search/google-finance-ios-app/"
+  },
+  {
+    "at": "2026-12-18",
+    "source": "OpenAI News",
+    "title": "PerfectTed is making AI everyone’s advantage",
+    "why": "OpenAI customer story; marketing, no visibility change.",
+    "url": "https://openai.com/business/customer-stories/perfectted"
+  },
+  {
+    "at": "2026-12-18",
+    "source": "Google — The Keyword (AI)",
+    "title": "Introducing EmbeddingGemma for Biomedicine",
+    "why": "Embedding model release for biomedicine; no web search or citation surface.",
+    "url": "https://blog.google/innovation-and-ai/technology/health/embeddinggemma-biomed/"
+  },
+  {
+    "at": "2026-12-18",
+    "source": "Google — The Keyword (AI)",
+    "title": "Try the new Google Finance app on iOS for real-time market data and instant insights.",
+    "why": "Duplicate of id 2 (same Google Finance iOS announcement).",
+    "url": "https://blog.google/products-and-platforms/products/search/google-finance-ios-app/"
+  },
+  {
+    "at": "2026-12-18",
+    "source": "Google — The Keyword (Gemini)",
+    "title": "A new fund to help scientists validate AI-generated ideas",
+    "why": "Research funding announcement; not a visibility change.",
+    "url": "https://blog.google/company-news/outreach-and-initiatives/google-org/research-activation-fund/"
+  },
+  {
+    "at": "2026-12-18",
+    "source": "Google — The Keyword (AI)",
+    "title": "What artists taught us about creative tools in 2026",
+    "why": "Creative tools retrospective; no search or citation impact.",
+    "url": "https://blog.google/innovation-and-ai/technology/ai/ai-creativity-artists-lessons-2026/"
+  },
+  {
+    "at": "2026-12-18",
+    "source": "Google — The Keyword (Gemini)",
+    "title": "What artists taught us about creative tools in 2026",
+    "why": "Duplicate of id 8 (same creative tools retrospective).",
+    "url": "https://blog.google/innovation-and-ai/technology/ai/ai-creativity-artists-lessons-2026/"
+  },
+  {
+    "at": "2026-12-18",
+    "source": "arXiv — AI search & citation research",
+    "title": "ARGO: A Regional-Global Joint Method for Region-Flexible Weather Forecasting",
+    "why": "Weather forecasting model; no retrieval or citation surface.",
+    "url": "https://arxiv.org/abs/2612.28822"
+  },
+  {
+    "at": "2026-12-18",
+    "source": "arXiv — AI search & citation research",
+    "title": "Street to Earth: Image Geo-localization with Earth Embedding Fields",
+    "why": "Image geo-localization method; no web search or citation surface.",
+    "url": "https://arxiv.org/abs/2612.28734"
+  },
+  {
     "at": "2026-12-17",
     "source": "Perplexity Changelog",
     "title": "Guardian 1 Decider on the Decisions API",
@@ -2028,75 +2098,5 @@
     "title": "Agents aren’t humans (but they kinda are)",
     "why": "Early proposal for agent identification; no shipped change.",
     "url": "https://blog.cloudflare.com/trusted-agent-delegation/"
-  },
-  {
-    "at": "2026-11-05",
-    "source": "Google Search Central Blog",
-    "title": "Search Central Live in Zurich is back!",
-    "why": "Event announcement for Search Central Live Zurich; no visibility change.",
-    "url": "https://developers.google.com/search/blog/2026/11/search-central-live-zurich-2026"
-  },
-  {
-    "at": "2026-11-05",
-    "source": "OpenAI News",
-    "title": "Evernote turns AI-driven discovery into paid subscriptions",
-    "why": "Customer case study for paid ChatGPT Ads; no organic visibility change.",
-    "url": "https://openai.com/ads/customers/evernote"
-  },
-  {
-    "at": "2026-11-05",
-    "source": "Microsoft — Public websites in Copilot generative answers",
-    "title": "Documentation changed: Microsoft — Public websites in Copilot generative answers",
-    "why": "Copilot Studio docs reworded with a scope note; no behaviour change.",
-    "url": "https://learn.microsoft.com/en-us/microsoft-copilot-studio/guidance/generative-ai-public-websites"
-  },
-  {
-    "at": "2026-11-05",
-    "source": "Perplexity Changelog",
-    "title": "Decisions API: web grounding",
-    "why": "Same Decisions API release as id 4, covered there.",
-    "url": "https://docs.perplexity.ai/changelog"
-  },
-  {
-    "at": "2026-11-05",
-    "source": "Claude Release Notes",
-    "title": "Claude Platform release notes — November 3, 2026",
-    "why": "Text watermarking on generated output; no search or citation surface.",
-    "url": "https://platform.claude.com/docs/en/release-notes/overview#november-3-2026"
-  },
-  {
-    "at": "2026-11-04",
-    "source": "Google — Ranking updates log",
-    "title": "Documentation changed: Google — Ranking updates log",
-    "why": "Ranking log edited, but diff shows only historical entries; no new update visible.",
-    "url": "https://developers.google.com/search/updates/ranking?hl=en"
-  },
-  {
-    "at": "2026-11-04",
-    "source": "OpenAI News",
-    "title": "How Cisco defends at machine speed with OpenAI",
-    "why": "Customer case study on security; no search or crawling surface.",
-    "url": "https://openai.com/index/cisco-cyber"
-  },
-  {
-    "at": "2026-11-04",
-    "source": "arXiv — AI search & citation research",
-    "title": "Behavioral Prior Elicitation via LLM for Heterogeneous-Agent Bitcoin Flash-Crash Simulation",
-    "why": "Bitcoin flash-crash simulation; unrelated to AI search visibility.",
-    "url": "https://arxiv.org/abs/2611.03660"
-  },
-  {
-    "at": "2026-11-04",
-    "source": "OpenAI News",
-    "title": "Accelerating engineering for the physical world",
-    "why": "OpenAI engineering-design capabilities; no retrieval or search surface.",
-    "url": "https://openai.com/index/accelerating-engineering-for-the-physical-world"
-  },
-  {
-    "at": "2026-11-04",
-    "source": "OpenAI News",
-    "title": "Heimstaden is changing residential real estate management with AI",
-    "why": "Customer story on property management; no search or citation relevance.",
-    "url": "https://openai.com/index/heimstaden"
   }
 ]
