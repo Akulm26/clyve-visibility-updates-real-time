@@ -107,7 +107,18 @@
     "ed38327cf7d5a3da84338ed733586a8632da3e995574ed7611e9d89ecf06ae71": 1797309338729,
     "2b44b92715703ee387cd28653b1979fd2283b58e8f8068452cd5e5de88ca88df": 1797309338729,
     "61d830a0bb176e934ff4887bd02fc1243651ef171b6f170a0aea6ea15db7d684": 1797488956019,
-    "96f8bf6d33fdb01cfa8b63840bbfbc15fd3a175f4475289fb1ef9901fb16dad6": 1797488956019
+    "96f8bf6d33fdb01cfa8b63840bbfbc15fd3a175f4475289fb1ef9901fb16dad6": 1797488956019,
+    "d322efb4f671fd93b09b44cdadbc3228f9fc0ca2cc63cd523e9dfaa15ef6ddb3": 1797911936415,
+    "5957b3644d970aa0f3025637d23dcebd43c0a5afe5d2c0ba8b42e3434ada262c": 1797911997330,
+    "3a7a5040df9b2cb6358aa323c81ab1527579675ac5f715772a48189a1b7c143e": 1797911997330,
+    "6b3fb6140099ec2aaf82567fa8c7d5519d5abf27d901f9f7f887bc98a0e9e966": 1797911997330,
+    "6effb8dd6d71395f649393a36c023d623aedfe4fb7f196b4ca1c404a162f3198": 1797911997330,
+    "cd11d667bb281b7e5a26aeb95f7e8e58ebb215c99ef5726f4dfd76ebef3b81f4": 1797911997330,
+    "72744bf8a540c2414704ce7166861c3dc0d0e0b79e38ae8a527eeb62068fe6f0": 1797911997330,
+    "f7cb75d3294db3ecc6a790a525c03e15280a203d835067250d560330f9d89dfc": 1797911997330,
+    "2219114c04c8ef9dcfa110ed2e8806965835116f46af7fc415f63c4a441739f1": 1797911997330,
+    "06b0d7b2be08c54b9bf87a17e732e4c48ea6b0ed0af06722f1df4d99e7c2c595": 1797911997330,
+    "c44969e7eede1c380bfed45ff90a899336cb9de4bf23bf4bc349399d11ffe5e3": 1797911997330
   },
   "urls": {
     "blog.cloudflare.com/accountable-mixed-use-ai-crawlers": 1790683636693,
@@ -194,15 +205,26 @@
     "arxiv.org/abs/2612.18447": 1797309338729,
     "arxiv.org/abs/2602.16942": 1797309338729,
     "arxiv.org/abs/2602.05205": 1797309338729,
-    "status.search.google.com/incidents/fu879n8nogsgvaqh2dqp": 1797488956019
+    "status.search.google.com/incidents/fu879n8nogsgvaqh2dqp": 1797488956019,
+    "redditinc.com/news/data-licensing-update": 1797911997330,
+    "blog.cloudflare.com/crawler-waste-freshness": 1797911997330,
+    "blog.cloudflare.com/radar-2026-year-in-review": 1797911997330,
+    "arxiv.org/abs/2612.20318": 1797911997330,
+    "arxiv.org/abs/2612.22548": 1797911997330
   },
   "last": {
-    "subject": "⚡ AEO radar · Breaking · 2 items · Dec 16, 10:28 PM",
-    "at": "2026-12-17T06:29:16.019Z",
-    "kind": "breaking alert",
+    "subject": "AEO radar · Weekly digest · week of December 21, 2026",
+    "at": "2026-12-22T03:59:57.330Z",
+    "kind": "weekly digest",
     "headlines": [
-      "Documentation changed: Google — Ranking updates log",
-      "Google Search: January 2027 core update"
+      "Data Licensing Update",
+      "So much crawling goes to waste. We looked at how to make it smarter.",
+      "A year in milliseconds: 2026 Radar Year in Review",
+      "What Does an AI Visibility Score Measure? Separating the Brand from the Noise in GEO",
+      "Documentation changed: Microsoft — How Copilot accesses the public web",
+      "Documentation changed: Microsoft — How Copilot accesses the public web",
+      "Documentation changed: OpenAI — Web search & citation behaviour",
+      "Documentation changed: OpenAI — Web search & citation behaviour"
     ]
   }
 }

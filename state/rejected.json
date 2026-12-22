@@ -1,5 +1,82 @@
 [
   {
+    "at": "2026-12-22",
+    "source": "Google — The Keyword (Search)",
+    "title": "70 of our most helpful tips and prompts of 2026",
+    "why": "Marketing tips roundup; no search or citation change.",
+    "url": "https://blog.google/innovation-and-ai/technology/ai/google-ai-tips-2026/"
+  },
+  {
+    "at": "2026-12-22",
+    "source": "OpenAI News",
+    "title": "From better models to faster inference with Etched",
+    "why": "Model kernel optimization on Etched hardware; no retrieval surface.",
+    "url": "https://openai.com/index/faster-inference-with-etched"
+  },
+  {
+    "at": "2026-12-22",
+    "source": "Google — The Keyword (AI)",
+    "title": "70 of our most helpful tips and prompts of 2026",
+    "why": "Duplicate of the Google tips roundup; no search change.",
+    "url": "https://blog.google/innovation-and-ai/technology/ai/google-ai-tips-2026/"
+  },
+  {
+    "at": "2026-12-22",
+    "source": "Google — The Keyword (Gemini)",
+    "title": "70 of our most helpful tips and prompts of 2026",
+    "why": "Duplicate of the Google tips roundup; no search change.",
+    "url": "https://blog.google/innovation-and-ai/technology/ai/google-ai-tips-2026/"
+  },
+  {
+    "at": "2026-12-22",
+    "source": "OpenAI News",
+    "title": "Introducing OpenAI Voyager",
+    "why": "Access program for researchers and companies; no search surface.",
+    "url": "https://openai.com/index/voyager"
+  },
+  {
+    "at": "2026-12-22",
+    "source": "OpenAI News",
+    "title": "Introducing GPT‑6.2 Cyber and cyber-critical models in Daybreak",
+    "why": "Cybersecurity model launch; no search or crawling surface.",
+    "url": "https://openai.com/index/introducing-gpt-6-2-cyber"
+  },
+  {
+    "at": "2026-12-22",
+    "source": "OpenAI News",
+    "title": "Staying in the loop: Measuring human oversight of agent-mediated AI research",
+    "why": "Internal AI-agent oversight research; no content surfacing.",
+    "url": "https://openai.com/index/human-oversight-of-ai-research"
+  },
+  {
+    "at": "2026-12-22",
+    "source": "Anthropic News",
+    "title": "Expanding Safeguards Ai Research",
+    "why": "Blocks AI research use; no search, citation, or crawling effect.",
+    "url": "https://www.anthropic.com/news/expanding-safeguards-ai-research"
+  },
+  {
+    "at": "2026-12-22",
+    "source": "Google — The Keyword (AI)",
+    "title": "Google’s 2026 year in review: Research breakthroughs for the agentic era",
+    "why": "Year-in-review recap; no product change.",
+    "url": "https://blog.google/innovation-and-ai/technology/ai/2026-google-year-in-review/"
+  },
+  {
+    "at": "2026-12-22",
+    "source": "Google — The Keyword (Gemini)",
+    "title": "Introducing Gemini Helium",
+    "why": "Model launch for high-volume workloads; no retrieval or citation surface.",
+    "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-helium/"
+  },
+  {
+    "at": "2026-12-22",
+    "source": "Perplexity Changelog",
+    "title": "Claude Opus 5.6 and Claude Sonnet 5.6 on the Agent API and Orchestrator API",
+    "why": "Model availability and pricing on API; no search surface change.",
+    "url": "https://docs.perplexity.ai/changelog"
+  },
+  {
     "at": "2026-12-18",
     "source": "arXiv — AI search & citation research",
     "title": "LR-AI: Evaluating an End-to-End LLM Pipeline from Search to Reading List for Systematic Reviews",
@@ -2021,82 +2098,5 @@
     "title": "Documentation changed: Anthropic — ClaudeBot, Claude-User & Claude-SearchBot",
     "why": "Timestamp-only doc churn; no substantive crawler or robots.txt change described.",
     "url": "https://support.claude.com/en/articles/8896518-does-anthropic-crawl-data-from-the-web-and-how-can-site-owners-block-the-crawler"
-  },
-  {
-    "at": "2026-11-08",
-    "source": "OpenAI — ChatGPT release notes",
-    "title": "GPT-6-Cyber for authorized vulnerability research",
-    "why": "Model capability news for vulnerability research; no search, crawl, or citation surface.",
-    "url": "https://openai.com/products/release-notes/"
-  },
-  {
-    "at": "2026-11-06",
-    "source": "Anthropic — ClaudeBot, Claude-User & Claude-SearchBot",
-    "title": "Documentation changed: Anthropic — ClaudeBot, Claude-User & Claude-SearchBot",
-    "why": "Date-stamp-only docs edit; no substantive crawler change.",
-    "url": "https://support.claude.com/en/articles/8896518-does-anthropic-crawl-data-from-the-web-and-how-can-site-owners-block-the-crawler"
-  },
-  {
-    "at": "2026-11-06",
-    "source": "Perplexity — Crawlers",
-    "title": "Documentation changed: Perplexity — Crawlers",
-    "why": "Layout-only docs edit; no crawler behaviour change.",
-    "url": "https://docs.perplexity.ai/guides/bots"
-  },
-  {
-    "at": "2026-11-06",
-    "source": "arXiv — AI search & citation research",
-    "title": "Beyond Risk Cues: A Mechanism-Level Benchmark and Verifiable Debate for Scam Video Detection on the Web",
-    "why": "Scam video detection benchmark; no search or citation surface.",
-    "url": "https://arxiv.org/abs/2611.06110"
-  },
-  {
-    "at": "2026-11-06",
-    "source": "OpenAI News",
-    "title": "Setting a new standard for responsible AI infrastructure",
-    "why": "Community and policy commitments; no search surface.",
-    "url": "https://openai.com/index/setting-new-standard-responsible-ai-infrastructure"
-  },
-  {
-    "at": "2026-11-06",
-    "source": "OpenAI News",
-    "title": "Franklin Templeton uses OpenAI to support investment research",
-    "why": "Enterprise customer story; no search surface.",
-    "url": "https://openai.com/index/franklin-templeton"
-  },
-  {
-    "at": "2026-11-06",
-    "source": "Google — The Keyword (AI)",
-    "title": "Gemini Omni 1.2 Flash: Fast and cost-effective with longer clips",
-    "why": "Video model release; no retrieval or citation change.",
-    "url": "https://blog.google/innovation-and-ai/technology/developers-tools/introducing-gemini-omni-1-2-flash/"
-  },
-  {
-    "at": "2026-11-06",
-    "source": "Google — The Keyword (Gemini)",
-    "title": "Gemini Omni 1.2 Flash: Fast and cost-effective with longer clips",
-    "why": "Duplicate of id 5, Gemini Omni video model release.",
-    "url": "https://blog.google/innovation-and-ai/technology/developers-tools/introducing-gemini-omni-1-2-flash/"
-  },
-  {
-    "at": "2026-11-06",
-    "source": "Google — The Keyword (Gemini)",
-    "title": "Transform a quick drawing into a live app with Gemini.",
-    "why": "Canvas sketch-to-app feature; no search surface.",
-    "url": "https://blog.google/innovation-and-ai/products/gemini-app/turn-drawings-into-apps-gemini/"
-  },
-  {
-    "at": "2026-11-06",
-    "source": "Reddit Inc. Blog",
-    "title": "The People's Fashion Index",
-    "why": "Reddit fashion trends report; no AI visibility impact.",
-    "url": "https://redditinc.com/news/the-peoples-fashion-index"
-  },
-  {
-    "at": "2026-11-06",
-    "source": "Cloudflare Blog (AI)",
-    "title": "Agents aren’t humans (but they kinda are)",
-    "why": "Early proposal for agent identification; no shipped change.",
-    "url": "https://blog.cloudflare.com/trusted-agent-delegation/"
   }
 ]
