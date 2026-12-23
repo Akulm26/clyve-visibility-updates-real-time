@@ -1,5 +1,103 @@
 [
   {
+    "at": "2026-12-23",
+    "source": "arXiv — AI search & citation research",
+    "title": "Beyond solution scores: formally verified mathematics from records of unsuccessful AI searches",
+    "why": "Math research on AI search records; no AI visibility or citation surface.",
+    "url": "https://arxiv.org/abs/2612.35106"
+  },
+  {
+    "at": "2026-12-23",
+    "source": "OpenAI News",
+    "title": "The new ChatGPT for Financial Services gets smarter with GPT-6.3 Astra",
+    "why": "Enterprise financial product update using licensed data; not public web search.",
+    "url": "https://openai.com/index/chatgpt-financial-services-updates"
+  },
+  {
+    "at": "2026-12-23",
+    "source": "OpenAI News",
+    "title": "Market beyond your means",
+    "why": "Marketing plugin product launch; no search, crawling, or citation change.",
+    "url": "https://openai.com/index/market-beyond-your-means"
+  },
+  {
+    "at": "2026-12-23",
+    "source": "OpenAI News",
+    "title": "How a small wealth firm puts ChatGPT, Codex, and dots to work",
+    "why": "Customer story; no search, crawling, or citation change.",
+    "url": "https://openai.com/business/customer-stories/abundance-wealth-counselors"
+  },
+  {
+    "at": "2026-12-23",
+    "source": "Google — The Keyword (Gemini)",
+    "title": "How we got Gemini back to the frontier",
+    "why": "Interview on Gemini post-training; no search or citation surface.",
+    "url": "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/gemini-post-training-qa-melvin-johnson/"
+  },
+  {
+    "at": "2026-12-23",
+    "source": "Perplexity Changelog",
+    "title": "Agent API: medium effort uses medium@2026-11-11.0 again",
+    "why": "Perplexity model routing change; no retrieval or citation surface change.",
+    "url": "https://docs.perplexity.ai/changelog"
+  },
+  {
+    "at": "2026-12-23",
+    "source": "Perplexity Changelog",
+    "title": "GPT Image 2 sunsets on February 10, 2027",
+    "why": "Image model deprecation in Perplexity API; not search or citation related.",
+    "url": "https://docs.perplexity.ai/changelog"
+  },
+  {
+    "at": "2026-12-23",
+    "source": "Perplexity Changelog",
+    "title": "Orchestrator API: amazon/ergo-1.0 turns strict mode off above its strict function tool limits",
+    "why": "Tool-calling strict mode limits; no search or citation relevance.",
+    "url": "https://docs.perplexity.ai/changelog"
+  },
+  {
+    "at": "2026-12-23",
+    "source": "Perplexity Changelog",
+    "title": "Agent API: medium effort now uses Hydra 1 Flash",
+    "why": "Model version routing for medium effort; no search or citation change.",
+    "url": "https://docs.perplexity.ai/changelog"
+  },
+  {
+    "at": "2026-12-23",
+    "source": "Cloudflare Blog (AI)",
+    "title": "Introducing Autonomous WAF: The attack is in the pattern",
+    "why": "Cloudflare security WAF beta; no content surfacing or crawler impact.",
+    "url": "https://blog.cloudflare.com/autonomous-waf/"
+  },
+  {
+    "at": "2026-12-23",
+    "source": "arXiv — AI search & citation research",
+    "title": "A Fold Within a Fold: Protecting Sensitive Biomolecular Designs via Protein Steganography",
+    "why": "Protein steganography paper; unrelated to AI search or content visibility.",
+    "url": "https://arxiv.org/abs/2612.32021"
+  },
+  {
+    "at": "2026-12-23",
+    "source": "Perplexity Changelog",
+    "title": "Gemini Helium on the Agent API and Orchestrator API",
+    "why": "Model availability and pricing on Perplexity API; no search surface change.",
+    "url": "https://docs.perplexity.ai/changelog"
+  },
+  {
+    "at": "2026-12-23",
+    "source": "Perplexity Changelog",
+    "title": "Orchestrator API: image and video generation",
+    "why": "Image and video generation API addition; no search or citation relevance.",
+    "url": "https://docs.perplexity.ai/changelog"
+  },
+  {
+    "at": "2026-12-23",
+    "source": "Perplexity Changelog",
+    "title": "Orchestrator API: none turns off reasoning on DeepSeek V4.1 Flash",
+    "why": "Reasoning effort mapping for DeepSeek model; no search or citation relevance.",
+    "url": "https://docs.perplexity.ai/changelog"
+  },
+  {
     "at": "2026-12-22",
     "source": "Google — The Keyword (Search)",
     "title": "70 of our most helpful tips and prompts of 2026",
@@ -2000,103 +2098,5 @@
     "title": "Work at the Frontier: AI’s effect on freelance work",
     "why": "Freelance labour market report; no AI visibility relevance.",
     "url": "https://openai.com/index/ai-effect-on-freelance-work"
-  },
-  {
-    "at": "2026-11-10",
-    "source": "Google — The Keyword (Gemini)",
-    "title": "Introducing the Multimodal Knowledge Agent benchmark",
-    "why": "Model benchmark announcement; no retrieval or citation surface.",
-    "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/multimodal-knowledge-agent-benchmark/"
-  },
-  {
-    "at": "2026-11-10",
-    "source": "Google — The Keyword (Gemini)",
-    "title": "Gemini 4 Carbon is now available",
-    "why": "Model availability news; no search, crawling, or citation change.",
-    "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-4-carbon-now-available/"
-  },
-  {
-    "at": "2026-11-10",
-    "source": "Reddit Inc. Blog",
-    "title": "Introducing Reddit Reviews",
-    "why": "Reddit shopping ad product; no crawling, search, or citation change.",
-    "url": "https://redditinc.com/news/introducing-reddit-reviews"
-  },
-  {
-    "at": "2026-11-10",
-    "source": "Google — The Keyword (AI)",
-    "title": "We’re bringing Adobe’s creative and productivity tools closer to your everyday Google apps.",
-    "why": "Google-Adobe tool integration; no search or content-surfacing change.",
-    "url": "https://blog.google/company-news/inside-google/company-announcements/adobe-google-partnership-integration/"
-  },
-  {
-    "at": "2026-11-10",
-    "source": "Google — The Keyword (Gemini)",
-    "title": "We’re bringing Adobe’s creative and productivity tools closer to your everyday Google apps.",
-    "why": "Duplicate of Google-Adobe integration announcement.",
-    "url": "https://blog.google/company-news/inside-google/company-announcements/adobe-google-partnership-integration/"
-  },
-  {
-    "at": "2026-11-10",
-    "source": "Google — The Keyword (AI)",
-    "title": "Google Cloud launches Gemini for healthcare.",
-    "why": "Healthcare enterprise product launch; no search or citation surface.",
-    "url": "https://blog.google/innovation-and-ai/infrastructure-and-cloud/google-cloud/gemini-for-healthcare/"
-  },
-  {
-    "at": "2026-11-10",
-    "source": "IETF — AI Preferences working group",
-    "title": "Documentation changed: IETF — AI Preferences working group",
-    "why": "Trivial status-label edit on draft listing; no operational change.",
-    "url": "https://datatracker.ietf.org/wg/aipref/documents/"
-  },
-  {
-    "at": "2026-11-10",
-    "source": "arXiv — AI search & citation research",
-    "title": "MUSES: A Benchmark for Prospective Intellectual-Roots Retrieval",
-    "why": "Scientific literature retrieval benchmark; not about AI visibility of brands.",
-    "url": "https://arxiv.org/abs/2609.00313"
-  },
-  {
-    "at": "2026-11-10",
-    "source": "arXiv — AI search & citation research",
-    "title": "TS-GEAR: Taobao Shangou GEnerative Ad Retrieval",
-    "why": "Food delivery ad retrieval model; no web search or citation relevance.",
-    "url": "https://arxiv.org/abs/2611.12180"
-  },
-  {
-    "at": "2026-11-10",
-    "source": "OpenAI News",
-    "title": "CodeRabbit scales agentic software development and ships 20x more",
-    "why": "Customer case study about OpenAI's own product; no search, crawling, or citation surface.",
-    "url": "https://openai.com/index/coderabbit-codex-daybreak"
-  },
-  {
-    "at": "2026-11-10",
-    "source": "OpenAI News",
-    "title": "Control Room: A central system to track and stop model workloads across our research infrastructure",
-    "why": "Internal safety infrastructure for stopping research workloads; no content surfacing involved.",
-    "url": "https://openai.com/index/control-room"
-  },
-  {
-    "at": "2026-11-10",
-    "source": "OpenAI News",
-    "title": "Kuken Industries searches 70 years of drawings in minutes",
-    "why": "Customer case study on internal drawing search; not AI visibility.",
-    "url": "https://openai.com/index/kuken"
-  },
-  {
-    "at": "2026-11-09",
-    "source": "arXiv — AI search & citation research",
-    "title": "FOSCAR: Accelerating Decode Attention over 2- and 4-Bit KV Caches through Affine Folding",
-    "why": "GPU kernel performance paper; no retrieval, crawling, citation, or search surface involved.",
-    "url": "https://arxiv.org/abs/2611.09722"
-  },
-  {
-    "at": "2026-11-08",
-    "source": "Anthropic — ClaudeBot, Claude-User & Claude-SearchBot",
-    "title": "Documentation changed: Anthropic — ClaudeBot, Claude-User & Claude-SearchBot",
-    "why": "Timestamp-only doc churn; no substantive crawler or robots.txt change described.",
-    "url": "https://support.claude.com/en/articles/8896518-does-anthropic-crawl-data-from-the-web-and-how-can-site-owners-block-the-crawler"
   }
 ]
