@@ -1,5 +1,54 @@
 [
   {
+    "at": "2026-12-24",
+    "source": "OpenAI — ChatGPT release notes",
+    "title": "ChatGPT Enterprise and Edu release notes: meeting follow-along (desktop)",
+    "why": "Desktop meeting-notes feature for enterprise users; no search, crawl, or citation impact.",
+    "url": "https://help.openai.com/en/articles/10128477-chatgpt-enterprise-and-edu-release-notes"
+  },
+  {
+    "at": "2026-12-24",
+    "source": "OpenAI — ChatGPT release notes",
+    "title": "ChatGPT Enterprise and Edu release notes: financial research data additions",
+    "why": "Financial data additions; second-hand search summary, unopened, and not about AI visibility.",
+    "url": "https://help.openai.com/en/articles/10128477-chatgpt-enterprise-and-edu-release-notes"
+  },
+  {
+    "at": "2026-12-24",
+    "source": "Perplexity Changelog",
+    "title": "Higher token limits for DeepSeek V4.1 Flash and GLM 5.3 Flash",
+    "why": "Model token rate-limit change; no retrieval, citation, or crawling surface.",
+    "url": "https://docs.perplexity.ai/changelog"
+  },
+  {
+    "at": "2026-12-24",
+    "source": "Perplexity Changelog",
+    "title": "DeepSeek V4.1 Flash 1214 has a 1,048,576-token context window",
+    "why": "Changelog page repeat of the image/video search item; no separate event.",
+    "url": "https://docs.perplexity.ai/changelog"
+  },
+  {
+    "at": "2026-12-24",
+    "source": "Perplexity Changelog",
+    "title": "Orchestrator API: thinking.display accepts updates on /messages",
+    "why": "Orchestrator API parameter update; no search or citation surface involved.",
+    "url": "https://docs.perplexity.ai/changelog"
+  },
+  {
+    "at": "2026-12-24",
+    "source": "Perplexity Changelog",
+    "title": "Seedance 2.6 on the Orchestrator API",
+    "why": "Video generation model on API; no search or content-surfacing impact.",
+    "url": "https://docs.perplexity.ai/changelog"
+  },
+  {
+    "at": "2026-12-24",
+    "source": "Perplexity Changelog",
+    "title": "flex service tier on Google Gemini models",
+    "why": "Gemini flex pricing tier on API; pricing news with no search surface.",
+    "url": "https://docs.perplexity.ai/changelog"
+  },
+  {
     "at": "2026-12-23",
     "source": "Perplexity Changelog",
     "title": "GPT-6.1 Terra on the Agent API models page",
@@ -2049,54 +2098,5 @@
     "title": "Documentation changed: Google — Ranking updates log",
     "why": "Duplicate of id 1: same November 2026 core update, from a changelog page.",
     "url": "https://developers.google.com/search/updates/ranking?hl=en"
-  },
-  {
-    "at": "2026-11-11",
-    "source": "Google — The Keyword (AI)",
-    "title": "Gemini Intelligence: New features, on more devices",
-    "why": "Android Gemini device feature rollout; no search, citation, or crawl surface.",
-    "url": "https://blog.google/products-and-platforms/platforms/android/gemini-intelligence-november-features-devices/"
-  },
-  {
-    "at": "2026-11-11",
-    "source": "Google — The Keyword (Gemini)",
-    "title": "Gemini Intelligence: New features, on more devices",
-    "why": "Duplicate of id 2: same Gemini Intelligence device announcement.",
-    "url": "https://blog.google/products-and-platforms/platforms/android/gemini-intelligence-november-features-devices/"
-  },
-  {
-    "at": "2026-11-11",
-    "source": "Perplexity Changelog",
-    "title": "Gemini 4 Carbon",
-    "why": "Model addition and API pricing only; no retrieval or citation surface.",
-    "url": "https://docs.perplexity.ai/changelog"
-  },
-  {
-    "at": "2026-11-11",
-    "source": "arXiv — AI search & citation research",
-    "title": "RoadState: A Domain-Prior-Enhanced Vision-Language System for Industrial-Grade Lane-Level Map Updating",
-    "why": "Lane-level map updating VLM paper; no AI search visibility relevance.",
-    "url": "https://arxiv.org/abs/2611.10746"
-  },
-  {
-    "at": "2026-11-11",
-    "source": "arXiv — AI search & citation research",
-    "title": "Unified Framework with Convex-Concave Decomposition and Sparse Topological Learning for Skeleton-Based Clinical Assessment",
-    "why": "Clinical skeleton-based assessment model; unrelated to AI search visibility.",
-    "url": "https://arxiv.org/abs/2611.10758"
-  },
-  {
-    "at": "2026-11-11",
-    "source": "arXiv — AI search & citation research",
-    "title": "Marginal utility, matrix factorization, and the Key-Value (KV) cache: a unified information-economic framework for sovereign geo-mining inference",
-    "why": "Economic theory of KV cache and geo-mining extraction; not about AI citation.",
-    "url": "https://arxiv.org/abs/2609.20068"
-  },
-  {
-    "at": "2026-11-10",
-    "source": "arXiv — AI search & citation research",
-    "title": "From User Behaviors to Satisfaction Judgments: Reasoning about User Satisfaction with AI Overviews",
-    "why": "Satisfaction-prediction method for search providers; no content-strategy change.",
-    "url": "https://arxiv.org/abs/2611.10715"
   }
 ]
