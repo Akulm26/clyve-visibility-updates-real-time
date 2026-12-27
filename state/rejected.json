@@ -1,5 +1,12 @@
 [
   {
+    "at": "2026-12-27",
+    "source": "IETF — AI Preferences working group",
+    "title": "Documentation changed: IETF — AI Preferences working group",
+    "why": "Silent listing edit swapping two drafts; no substantive AI preference change.",
+    "url": "https://datatracker.ietf.org/wg/aipref/documents/"
+  },
+  {
     "at": "2026-12-24",
     "source": "OpenAI — ChatGPT release notes",
     "title": "ChatGPT Enterprise and Edu release notes: meeting follow-along (desktop)",
@@ -2091,12 +2098,5 @@
     "title": "Experience the art and legacy of Dr. Esther Mahlangu",
     "why": "Arts archive announcement; no AI visibility relevance",
     "url": "https://blog.google/company-news/outreach-and-initiatives/arts-culture/esther-mahlangu/"
-  },
-  {
-    "at": "2026-11-11",
-    "source": "Google — Ranking updates log",
-    "title": "Documentation changed: Google — Ranking updates log",
-    "why": "Duplicate of id 1: same November 2026 core update, from a changelog page.",
-    "url": "https://developers.google.com/search/updates/ranking?hl=en"
   }
 ]
