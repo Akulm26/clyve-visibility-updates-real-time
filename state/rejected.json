@@ -1,5 +1,19 @@
 [
   {
+    "at": "2026-12-28",
+    "source": "Perplexity Changelog",
+    "title": "DeepSeek V4.1 Flash 1214 supports up to 393,216 output tokens",
+    "why": "Model output-token limit change; no retrieval, citation, or crawling surface.",
+    "url": "https://docs.perplexity.ai/changelog"
+  },
+  {
+    "at": "2026-12-28",
+    "source": "Perplexity Changelog",
+    "title": "Orchestrator API: amazon/ergo-1.0 accepts earlier function calls whose arguments are not a JSON object",
+    "why": "Orchestrator function-call argument handling; no search or citation surface.",
+    "url": "https://docs.perplexity.ai/changelog"
+  },
+  {
     "at": "2026-12-27",
     "source": "Perplexity Changelog",
     "title": "Orchestrator API: amazon/ergo-1.0 turns strict mode off above its limits",
@@ -2084,19 +2098,5 @@
     "title": "Automatic output-token limits",
     "why": "Output-token API default change; no retrieval or citation surface.",
     "url": "https://docs.perplexity.ai/changelog"
-  },
-  {
-    "at": "2026-11-11",
-    "source": "OpenAI News",
-    "title": "Singapore Airlines elevates travel & work with OpenAI technology",
-    "why": "Customer case study; no retrieval, citation, or crawling surface involved",
-    "url": "https://openai.com/index/singapore-airlines-travel-work"
-  },
-  {
-    "at": "2026-11-11",
-    "source": "OpenAI News",
-    "title": "Cogent and OpenAI build cyber defense factories for enterprises",
-    "why": "Customer case study on security remediation; no search or citation surface",
-    "url": "https://openai.com/index/cogent-security"
   }
 ]
