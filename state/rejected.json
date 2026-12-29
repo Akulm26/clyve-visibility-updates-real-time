@@ -1,6 +1,41 @@
 [
   {
     "at": "2026-12-29",
+    "source": "OpenAI — Web search & citation behaviour",
+    "title": "Documentation changed: OpenAI — Web search & citation behaviour",
+    "why": "Docs page edit only touches code samples; no citation or search behaviour change.",
+    "url": "https://platform.openai.com/docs/guides/tools-web-search"
+  },
+  {
+    "at": "2026-12-29",
+    "source": "Google Search Central Blog",
+    "title": "Thank you, 2026! (With extra confetti and rubber chickens!)",
+    "why": "Year-end recap of already-announced items; recaps excluded.",
+    "url": "https://developers.google.com/search/blog/2026/12/thank-you-2026"
+  },
+  {
+    "at": "2026-12-29",
+    "source": "Perplexity Changelog",
+    "title": "Orchestrator API: amazon/ergo-1.0 is not available with strict zero data retention",
+    "why": "Perplexity API model and ZDR changes; no retrieval or citation surface.",
+    "url": "https://docs.perplexity.ai/changelog"
+  },
+  {
+    "at": "2026-12-29",
+    "source": "arXiv — AI search & citation research",
+    "title": "Predicting Annotators' Offensive Judgments Using Moral Profiles, Demographic, and In-Context Exemplars",
+    "why": "Offensiveness labeling study; no search, crawling or citation relevance.",
+    "url": "https://arxiv.org/abs/2612.41598"
+  },
+  {
+    "at": "2026-12-29",
+    "source": "arXiv — AI search & citation research",
+    "title": "Geo-Scenic Affect Coding: A Music Recommendation Method That Estimates the Atmosphere of a Scene from Location and Time",
+    "why": "Music recommendation method; unrelated to AI search visibility.",
+    "url": "https://arxiv.org/abs/2612.41899"
+  },
+  {
+    "at": "2026-12-29",
     "source": "Google — The Keyword (Search)",
     "title": "6 ways to stick to your 2027 resolutions with Search",
     "why": "Consumer marketing post on resolutions; no change to AI visibility or site behaviour.",
@@ -2063,40 +2098,5 @@
     "title": "Google Search gets a major upgrade with Gemini 4 Hydrogen",
     "why": "Duplicate of id 2.",
     "url": "https://blog.google/products-and-platforms/products/search/gemini-4-hydrogen-search-upgrade/"
-  },
-  {
-    "at": "2026-11-13",
-    "source": "Google — The Keyword (Gemini)",
-    "title": "Google Search gets a major upgrade with Gemini 4 Hydrogen",
-    "why": "Duplicate of id 2.",
-    "url": "https://blog.google/products-and-platforms/products/search/gemini-4-hydrogen-search-upgrade/"
-  },
-  {
-    "at": "2026-11-13",
-    "source": "Google — The Keyword (Gemini)",
-    "title": "Gemini 4 Hydrogen: everyday coding and agentic workflows for developers",
-    "why": "Developer coding model launch; no retrieval or search surface.",
-    "url": "https://blog.google/innovation-and-ai/technology/developers-tools/build-with-gemini-4-hydrogen/"
-  },
-  {
-    "at": "2026-11-13",
-    "source": "Google — The Keyword (Gemini)",
-    "title": "Introducing Gemini 4 Hydrogen",
-    "why": "Model launch announcement; search rollout covered by id 2.",
-    "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-4-hydrogen/"
-  },
-  {
-    "at": "2026-11-13",
-    "source": "Anthropic Status",
-    "title": "Elevated errors affecting the Microsoft 365 connector",
-    "why": "Claude M365 connector outage; not a search or crawling surface change.",
-    "url": "https://status.claude.com/incidents/sqn3fg1l96dl"
-  },
-  {
-    "at": "2026-11-12",
-    "source": "Anthropic — ClaudeBot, Claude-User & Claude-SearchBot",
-    "title": "Documentation changed: Anthropic — ClaudeBot, Claude-User & Claude-SearchBot",
-    "why": "Cosmetic doc edit; no crawler, robots, or opt-out change described.",
-    "url": "https://support.claude.com/en/articles/8896518-does-anthropic-crawl-data-from-the-web-and-how-can-site-owners-block-the-crawler"
   }
 ]
