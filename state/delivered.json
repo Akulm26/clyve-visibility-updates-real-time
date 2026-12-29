@@ -118,7 +118,8 @@
     "f7cb75d3294db3ecc6a790a525c03e15280a203d835067250d560330f9d89dfc": 1797911997330,
     "2219114c04c8ef9dcfa110ed2e8806965835116f46af7fc415f63c4a441739f1": 1797911997330,
     "06b0d7b2be08c54b9bf87a17e732e4c48ea6b0ed0af06722f1df4d99e7c2c595": 1797911997330,
-    "c44969e7eede1c380bfed45ff90a899336cb9de4bf23bf4bc349399d11ffe5e3": 1797911997330
+    "c44969e7eede1c380bfed45ff90a899336cb9de4bf23bf4bc349399d11ffe5e3": 1797911997330,
+    "f3086c31d64be00e0587f6074f66bef185753cfcc57eb19a36a4596e9f60528f": 1798515680184
   },
   "urls": {
     "blog.cloudflare.com/accountable-mixed-use-ai-crawlers": 1790683636693,
@@ -213,17 +214,10 @@
     "arxiv.org/abs/2612.22548": 1797911997330
   },
   "last": {
-    "subject": "AEO radar · Weekly digest · week of December 21, 2026",
-    "at": "2026-12-22T03:59:57.330Z",
+    "subject": "AEO radar · Weekly digest · week of December 28, 2026",
+    "at": "2026-12-29T03:41:20.184Z",
     "kind": "weekly digest",
     "headlines": [
-      "Data Licensing Update",
-      "So much crawling goes to waste. We looked at how to make it smarter.",
-      "A year in milliseconds: 2026 Radar Year in Review",
-      "What Does an AI Visibility Score Measure? Separating the Brand from the Noise in GEO",
-      "Documentation changed: Microsoft — How Copilot accesses the public web",
-      "Documentation changed: Microsoft — How Copilot accesses the public web",
-      "Documentation changed: OpenAI — Web search & citation behaviour",
       "Documentation changed: OpenAI — Web search & citation behaviour"
     ]
   }
