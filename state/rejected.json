@@ -1,5 +1,61 @@
 [
   {
+    "at": "2026-12-30",
+    "source": "OpenAI — Web search & citation behaviour",
+    "title": "Documentation changed: OpenAI — Web search & citation behaviour",
+    "why": "Docs edit adds only a code example; no web-search behaviour change.",
+    "url": "https://platform.openai.com/docs/guides/tools-web-search"
+  },
+  {
+    "at": "2026-12-30",
+    "source": "Google — The Keyword (Search)",
+    "title": "60 of our biggest announcements in 2026",
+    "why": "Year-end recap of announcements; not a primary change.",
+    "url": "https://blog.google/innovation-and-ai/technology/ai/google-announcements-recap-2026/"
+  },
+  {
+    "at": "2026-12-30",
+    "source": "Google — The Keyword (AI)",
+    "title": "60 of our biggest announcements in 2026",
+    "why": "Duplicate recap of 2026 announcements; no visibility change.",
+    "url": "https://blog.google/innovation-and-ai/technology/ai/google-announcements-recap-2026/"
+  },
+  {
+    "at": "2026-12-30",
+    "source": "Google — The Keyword (AI)",
+    "title": "The latest AI news we announced in December 2026",
+    "why": "Monthly AI news roundup; recap, not a visibility change.",
+    "url": "https://blog.google/innovation-and-ai/technology/ai/google-ai-updates-december-2026/"
+  },
+  {
+    "at": "2026-12-30",
+    "source": "Google — The Keyword (Gemini)",
+    "title": "60 of our biggest announcements in 2026",
+    "why": "Duplicate recap of 2026 announcements; no visibility change.",
+    "url": "https://blog.google/innovation-and-ai/technology/ai/google-announcements-recap-2026/"
+  },
+  {
+    "at": "2026-12-30",
+    "source": "Google — The Keyword (Gemini)",
+    "title": "The latest AI news we announced in December 2026",
+    "why": "Duplicate monthly roundup; recap, not a visibility change.",
+    "url": "https://blog.google/innovation-and-ai/technology/ai/google-ai-updates-december-2026/"
+  },
+  {
+    "at": "2026-12-30",
+    "source": "Perplexity Changelog",
+    "title": "Orchestrator API: \"5m\" cache lifetime on Anthropic models, and \"30m\" deprecated there",
+    "why": "API prompt-cache TTL change; no retrieval or citation surface.",
+    "url": "https://docs.perplexity.ai/changelog"
+  },
+  {
+    "at": "2026-12-30",
+    "source": "Perplexity Changelog",
+    "title": "Orchestrator API: the request size limit is 128 MiB",
+    "why": "API request size limit; no retrieval, crawling, or citation surface.",
+    "url": "https://docs.perplexity.ai/changelog"
+  },
+  {
     "at": "2026-12-29",
     "source": "OpenAI — Web search & citation behaviour",
     "title": "Documentation changed: OpenAI — Web search & citation behaviour",
@@ -2042,61 +2098,5 @@
     "title": "Gemini 4 Hydrogen; older Gemini Flash models removed from the model docs",
     "why": "API model pricing and doc removals; no retrieval or citation surface.",
     "url": "https://docs.perplexity.ai/changelog"
-  },
-  {
-    "at": "2026-11-13",
-    "source": "arXiv — AI search & citation research",
-    "title": "AI has its own style in mathematical proving",
-    "why": "LLM proof citation style; no web search, retrieval, or citation surface",
-    "url": "https://arxiv.org/abs/2611.16527"
-  },
-  {
-    "at": "2026-11-13",
-    "source": "arXiv — AI search & citation research",
-    "title": "Do people apply different norms to humans and large language models acting on their behalf? Evidence from norm elicitations in two canonical economic games",
-    "why": "Human norms for LLM economic-game behavior; no AI search surface",
-    "url": "https://arxiv.org/abs/2601.15312"
-  },
-  {
-    "at": "2026-11-13",
-    "source": "Perplexity Changelog",
-    "title": "Decisions API: pplx-decider-v1.3, pplx-decider-flash-v1.3, and `locate` questions",
-    "why": "Decisions API model and pricing changes; no search or citation surface",
-    "url": "https://docs.perplexity.ai/changelog"
-  },
-  {
-    "at": "2026-11-13",
-    "source": "arXiv — AI search & citation research",
-    "title": "Provably Optimal HBT Legalization in Seconds: Certified Optima Reveal Where the Headroom Really Lies",
-    "why": "Chip placement legalization research; unrelated to AI visibility",
-    "url": "https://arxiv.org/abs/2611.14928"
-  },
-  {
-    "at": "2026-11-13",
-    "source": "arXiv — AI search & citation research",
-    "title": "MarsRetrieval: Benchmarking Vision-Language Models for Planetary-Scale Geospatial Retrieval on Mars",
-    "why": "Planetary image-text retrieval benchmark; no web search or citation relevance",
-    "url": "https://arxiv.org/abs/2602.13961"
-  },
-  {
-    "at": "2026-11-13",
-    "source": "OpenAI News",
-    "title": "How Amplitude ships product improvements in 1–2 days with OpenAI",
-    "why": "Customer story on OpenAI product use; no AI visibility impact.",
-    "url": "https://openai.com/business/customer-stories/amplitude"
-  },
-  {
-    "at": "2026-11-13",
-    "source": "OpenAI News",
-    "title": "Supporting research on AI and children’s safety",
-    "why": "Child-safety funding and research pledge; no search or content surface.",
-    "url": "https://openai.com/index/children-first-declaration"
-  },
-  {
-    "at": "2026-11-13",
-    "source": "Google — The Keyword (AI)",
-    "title": "Google Search gets a major upgrade with Gemini 4 Hydrogen",
-    "why": "Duplicate of id 2.",
-    "url": "https://blog.google/products-and-platforms/products/search/gemini-4-hydrogen-search-upgrade/"
   }
 ]
