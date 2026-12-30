@@ -1,6 +1,20 @@
 [
   {
     "at": "2026-12-30",
+    "source": "arXiv — AI search & citation research",
+    "title": "What Models Leave Behind: Building Richer CoT Traces from Answers and Actions",
+    "why": "Reasoning-trace supervision for LLM training; no retrieval, citation, or crawling surface.",
+    "url": "https://arxiv.org/abs/2612.46337"
+  },
+  {
+    "at": "2026-12-30",
+    "source": "arXiv — AI search & citation research",
+    "title": "CARVE-Q: Quantum-Proposed, Classically Certified Interactive Driving Repair",
+    "why": "Driving-safety quantum repair algorithm; unrelated to AI search visibility.",
+    "url": "https://arxiv.org/abs/2606.06531"
+  },
+  {
+    "at": "2026-12-30",
     "source": "OpenAI — Web search & citation behaviour",
     "title": "Documentation changed: OpenAI — Web search & citation behaviour",
     "why": "Docs edit adds only a code example; no web-search behaviour change.",
@@ -2084,19 +2098,5 @@
     "title": "Our new blog for science",
     "why": "Science blog launch; no AI search, retrieval, or citation surface.",
     "url": "https://openai.com/index/our-new-blog-for-science"
-  },
-  {
-    "at": "2026-11-16",
-    "source": "Google — The Keyword (Gemini)",
-    "title": "Connect Google Wallet to Gemini for personal finance insights",
-    "why": "Gemini personal finance feature; no web search or citation change.",
-    "url": "https://blog.google/innovation-and-ai/products/gemini-app/google-wallet-gemini-app/"
-  },
-  {
-    "at": "2026-11-16",
-    "source": "Perplexity Changelog",
-    "title": "Gemini 4 Hydrogen; older Gemini Flash models removed from the model docs",
-    "why": "API model pricing and doc removals; no retrieval or citation surface.",
-    "url": "https://docs.perplexity.ai/changelog"
   }
 ]
