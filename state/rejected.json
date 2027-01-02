@@ -1,5 +1,47 @@
 [
   {
+    "at": "2027-01-02",
+    "source": "Perplexity Changelog",
+    "title": "Orchestrator API: Create Response accepts request bodies up to 499 MiB",
+    "why": "Orchestrator API request body limit only; no search, crawl, or citation surface.",
+    "url": "https://docs.perplexity.ai/changelog"
+  },
+  {
+    "at": "2027-01-02",
+    "source": "Perplexity Changelog",
+    "title": "Orchestrator API: '5m' cache lifetime on Anthropic models, '30m' deprecated",
+    "why": "API prompt-cache TTL parameter change; no retrieval or citation impact.",
+    "url": "https://docs.perplexity.ai/changelog"
+  },
+  {
+    "at": "2027-01-02",
+    "source": "Perplexity Changelog",
+    "title": "Orchestrator API: request size limit is 128 MiB",
+    "why": "API request size limit change; no search or content-visibility effect.",
+    "url": "https://docs.perplexity.ai/changelog"
+  },
+  {
+    "at": "2027-01-02",
+    "source": "Perplexity Changelog",
+    "title": "Decisions API: pplx-decider-flash-v1.2 removed from model lists",
+    "why": "Decisions API model sunset and pricing; no retrieval or citation surface.",
+    "url": "https://docs.perplexity.ai/changelog"
+  },
+  {
+    "at": "2027-01-02",
+    "source": "Perplexity Changelog",
+    "title": "Orchestrator API: amazon/ergo-1.0 accepts earlier function calls with non-object arguments",
+    "why": "Same Perplexity API changelog page; no search or citation change.",
+    "url": "https://docs.perplexity.ai/changelog"
+  },
+  {
+    "at": "2027-01-02",
+    "source": "Perplexity Changelog",
+    "title": "DeepSeek V4.1 Flash 1017 sunsets January 15, 2027",
+    "why": "Model sunset for DeepSeek endpoint; no search or citation surface.",
+    "url": "https://docs.perplexity.ai/changelog"
+  },
+  {
     "at": "2026-12-30",
     "source": "arXiv — AI search & citation research",
     "title": "What Models Leave Behind: Building Richer CoT Traces from Answers and Actions",
@@ -2056,47 +2098,5 @@
     "title": "Regional voices are rolling out in the Gemini app.",
     "why": "Gemini voice options; no search or citation surface.",
     "url": "https://blog.google/innovation-and-ai/products/gemini-app/regional-voices/"
-  },
-  {
-    "at": "2026-11-17",
-    "source": "Google — The Keyword (AI)",
-    "title": "New Ask Maps features to help with holiday travel and prep",
-    "why": "Maps travel features; no web content surfacing change.",
-    "url": "https://blog.google/products-and-platforms/products/maps/ask-maps-holiday-travel-features-2026/"
-  },
-  {
-    "at": "2026-11-17",
-    "source": "Meta Newsroom",
-    "title": "An Update on the Content We Recommend on Instagram in India",
-    "why": "Instagram feed recommendations in India; not AI visibility.",
-    "url": "https://about.fb.com/news/2026/11/an-update-on-the-content-we-recommend-on-instagram-in-india/"
-  },
-  {
-    "at": "2026-11-17",
-    "source": "Claude Release Notes",
-    "title": "Claude Platform release notes — November 16, 2026",
-    "why": "Watermark on generated text; no retrieval or citation surface.",
-    "url": "https://platform.claude.com/docs/en/release-notes/overview#text-watermark-claude-opus-4-6-and-4-5-models"
-  },
-  {
-    "at": "2026-11-16",
-    "source": "Google — Ranking updates log",
-    "title": "Documentation changed: Google — Ranking updates log",
-    "why": "Unannounced edit; visible content is only historical update listings, no new change described.",
-    "url": "https://developers.google.com/search/updates/ranking?hl=en"
-  },
-  {
-    "at": "2026-11-16",
-    "source": "Perplexity — Crawlers",
-    "title": "Documentation changed: Perplexity — Crawlers",
-    "why": "Doc edit is cosmetic; WAF section text identical, only zero-width char changed.",
-    "url": "https://docs.perplexity.ai/guides/bots"
-  },
-  {
-    "at": "2026-11-16",
-    "source": "OpenAI News",
-    "title": "Our new blog for science",
-    "why": "Science blog launch; no AI search, retrieval, or citation surface.",
-    "url": "https://openai.com/index/our-new-blog-for-science"
   }
 ]
